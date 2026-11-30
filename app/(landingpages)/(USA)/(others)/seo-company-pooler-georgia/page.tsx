@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -20,28 +21,10 @@ import ImageContent from "@/components/Landingpage/Imagecontent";
 import { Goalscontent } from "./const/Goals";
 import { Measure } from "./const/Measure";
 
-const PUBLISHED_DATE = "2026-10-10T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoPoolerGA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Pooler GA | Local SEO | Get Free Audit",
-  description:
-    "Grow your business with a Pooler SEO Georgia company offering local SEO, technical SEO, content, and strategies built to increase visibility and leads.",
-  alternates: {
-    canonical: "/seo-company-pooler-georgia",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Pooler GA | Local SEO | Get Free Audit",
-    description:
-      "Grow your business with a Pooler SEO Georgia company offering local SEO, technical SEO, content, and strategies built to increase visibility and leads.",
-    url: "https://thegeekonomy.com/seo-company-pooler-georgia",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

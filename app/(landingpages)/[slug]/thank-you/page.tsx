@@ -1,7 +1,7 @@
 // app/(landing-page)/[slug]/thank-you/page.tsx
 import type { Metadata } from "next";
 import LandingThankYou from "@/components/shared/LandingThankYou";
-import { ThankYou_PAGE_SLUGS } from "@/lib/constants/LandingThankYouPages";
+import landingPageSlugs from "@/lib/landingpage/landingpageslug.json";
 
 export const metadata: Metadata = {
     title: "Thank You | Geekonomy",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-    return ThankYou_PAGE_SLUGS.map((slug) => ({ slug }));
+    return landingPageSlugs.map((slug) => ({ slug }));
 }
 
 export default async function ThankYouPage({

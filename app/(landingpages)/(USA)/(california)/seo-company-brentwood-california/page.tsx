@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -21,28 +22,10 @@ import { ctaContent } from "./const/cta";
 import { ourProcessContent } from "./const/Ourprocess";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoBrentwoodCA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Brentwood, California | Get Free SEO Audit",
-  description:
-    "Grow your Brentwood business with an expert seo company brentwood california. Geekonomy boosts local visibility, rankings, traffic, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-brentwood-california",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Brentwood, California | Get Free SEO Audit",
-    description:
-      "Grow your Brentwood business with an expert seo company brentwood california. Geekonomy boosts local visibility, rankings, traffic, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-brentwood-california",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

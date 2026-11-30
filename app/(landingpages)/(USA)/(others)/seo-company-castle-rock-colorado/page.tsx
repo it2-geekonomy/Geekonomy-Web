@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -21,28 +22,10 @@ import StepSection from "@/components/Landingpage/Stepcardlayout";
 import { ourProcessContent } from "./const/Ourprocess";
 import { GrowingBusinesses } from "./const/Growingbusiness";
 
-const PUBLISHED_DATE = "2026-10-27T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoCastleRockCO;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Castle Rock CO | Local SEO | Get Free Audit",
-  description:
-    "Looking for an SEO company in Castle Rock, Colorado? Geekonomy helps local businesses improve Google visibility, and generate leads.",
-  alternates: {
-    canonical: "/seo-company-castle-rock-colorado",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Castle Rock CO | Local SEO | Get Free Audit",
-    description:
-      "Looking for an SEO company in Castle Rock, Colorado? Geekonomy helps local businesses improve Google visibility, and generate leads.",
-    url: "https://thegeekonomy.com/seo-company-castle-rock-colorado",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

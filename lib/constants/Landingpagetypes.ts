@@ -1,13 +1,6 @@
-import { LucideIcon } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 /* ---------- Hero ---------- */
-export interface HeroBadge {
-  icon: LucideIcon;
-  title: string;
-  subtitle: string;
-  position: string;
-}
-
 export interface HeroStat {
   value: string;
   label: string;
@@ -22,7 +15,6 @@ export interface HeroContent {
   image: string;
   imageAlt: string;
   aspect?: string;
-  badges: HeroBadge[];
   stats: HeroStat[];
   bannerText: string;
   keywords: string[];

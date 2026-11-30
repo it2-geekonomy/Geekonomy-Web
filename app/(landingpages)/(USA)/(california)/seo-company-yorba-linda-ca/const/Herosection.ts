@@ -1,19 +1,5 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 
-export const badges = [
-    {
-        icon: TrendingUp,
-        title: "+ Qualified Leads",
-        subtitle: "Calls & quote requests up",
-        position: "left-6 top-6",
-    },
-    {
-        icon: Search,
-        title: "#1 Local Visibility",
-        subtitle: "Google Search & Maps",
-        position: "bottom-6 right-6",
-    },
-];
 
 
 export const stats = [
@@ -35,7 +21,7 @@ export const HeroKeywords =[
 ];
 
 export const heroContent = {
-  updatedDateSlug: "seo-company-yorba-linda-ca",
+  updatedDateSlug: landingPageSEO.seoYorbaLindaCA.slug,
   label: "Yorba Linda SEO Agency",
   headingMain: "Yorba Linda SEO Company",
   headingHighlight: "That Helps Local Businesses Grow",
@@ -46,7 +32,6 @@ export const heroContent = {
   buttonText: "Get Your Free SEO Audit",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/Yorba-Linda.webp",
   imageAlt: "Yorba Linda",
-  badges,
   stats,
   bannerText: "DATA-DRIVEN SEO THAT TURNS Yorba Linda SEARCHES INTO CUSTOMERS",
   keywords: HeroKeywords,

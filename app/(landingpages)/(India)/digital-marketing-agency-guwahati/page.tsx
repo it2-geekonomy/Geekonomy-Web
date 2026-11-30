@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -22,28 +23,10 @@ import { ctaContent } from "./const/cta";
 import { whyGeekonomyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-02T08:00:00.000Z";
+const pageSEO = landingPageSEO.DMGuwahati;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Guwahati | Get Free Plan",
-  description:
-    "Grow your business with a results-driven digital marketing agency in Guwahati offering SEO, PPC, social media and lead generation services.",
-  alternates: {
-    canonical: "/digital-marketing-agency-guwahati",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing Agency in Guwahati | Get Free Plan",
-    description:
-      "Grow your business with a results-driven digital marketing agency in Guwahati offering SEO, PPC, social media and lead generation services.",
-    url: "https://thegeekonomy.com/digital-marketing-agency-guwahati",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
