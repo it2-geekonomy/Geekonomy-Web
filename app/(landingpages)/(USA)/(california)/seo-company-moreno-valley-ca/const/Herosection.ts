@@ -1,8 +1,8 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import type { HeroContent } from "@/lib/constants/Landingpagetypes";
 
 export const heroContent: HeroContent = {
-  updatedDateSlug: "seo-company-moreno-valley-ca",
+  updatedDateSlug: landingPageSEO.seoMorenoValleyCA.slug,
   label: "Moreno Valley SEO Agency",
   headingMain: "Moreno Valley SEO Company",
   headingHighlight: "That Helps Businesses Grow Revenue",
@@ -13,20 +13,6 @@ export const heroContent: HeroContent = {
   buttonText: "Get Free SEO Audit",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/Moreno-Valley.webp",
   imageAlt: "Moreno Valley SEO Agency",
-  badges: [
-    {
-      icon: TrendingUp,
-      title: "+ Qualified Leads",
-      subtitle: "Calls & quote requests up",
-      position: "left-6 top-6",
-    },
-    {
-      icon: Search,
-      title: "#1 Local Visibility",
-      subtitle: "Google Search & Maps",
-      position: "bottom-6 right-6",
-    },
-  ],
   stats: [
     { value: "11+", label: "Businesses Helped Grow" },
     { value: "Visibility → Conversion", label: "From Search to Customers" },

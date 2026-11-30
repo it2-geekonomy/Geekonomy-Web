@@ -1,19 +1,5 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 
-export const badges = [
-    {
-        icon: TrendingUp,
-        title: "+ Qualified Leads",
-        subtitle: "Calls & quote requests up",
-        position: "left-6 top-6",
-    },
-    {
-        icon: Search,
-        title: "#1 Local Visibility",
-        subtitle: "Google Search & Maps",
-        position: "bottom-6 right-6",
-    },
-];
 
 
 export const stats = [
@@ -33,7 +19,7 @@ export const HeroKeywords =[
 ];
 
 export const heroContent = {
-  updatedDateSlug: "seo-company-davis-ca",
+  updatedDateSlug: landingPageSEO.seoDavisCA.slug,
   label: "Davis SEO Agency",
   headingMain: "Davis SEO Company",
   headingHighlight: "That Helps Businesses Grow Online",
@@ -45,7 +31,6 @@ export const heroContent = {
   buttonText: "Get Your Free SEO Strategy",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/davis-city.png",
   imageAlt: "Company in Davis",
-  badges,
   stats,
   bannerText: "DATA-DRIVEN SEO THAT TURNS DAVIS SEARCHES INTO CUSTOMERS",
   keywords: HeroKeywords,

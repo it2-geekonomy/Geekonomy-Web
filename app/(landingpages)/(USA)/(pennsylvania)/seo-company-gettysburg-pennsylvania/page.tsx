@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -21,28 +22,10 @@ import { ourProcessContent } from "./const/Ourprocess";
 import { GrowBusiness } from "./const/Growbusiness";
 import { Compete } from "./const/Compete";
 
-const PUBLISHED_DATE = "2026-10-26T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoGettysburgPA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Gettysburg PA | Local SEO Services",
-  description:
-    "Get more local customers with a Gettysburg SEO Company focused on higher rankings, targeted traffic, and qualified leads for your business.",
-  alternates: {
-    canonical: "/seo-company-gettysburg-pennsylvania",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Gettysburg PA | Local SEO Services",
-    description:
-      "Get more local customers with a Gettysburg SEO Company focused on higher rankings, targeted traffic, and qualified leads for your business.",
-    url: "https://thegeekonomy.com/seo-company-gettysburg-pennsylvania",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

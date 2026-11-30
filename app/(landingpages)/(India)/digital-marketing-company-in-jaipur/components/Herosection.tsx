@@ -1,10 +1,11 @@
 import { ArrowRight } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import { Typography } from "@/components/ui/Typography";
 import { badges, HeroKeywords, stats } from "../const/Herosection";
 import { handleScrollToContact } from "@/components/Scrolltosection/Scrolltocontact";
 import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 
-const UPDATED_DATE = getLandingUpdatedDate("digital-marketing-company-in-jaipur");
+const UPDATED_DATE = getLandingUpdatedDate(landingPageSEO.DMJaipur.slug);
 
 export default function Hero() {
     return (

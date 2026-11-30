@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -20,28 +21,10 @@ import { SeoStrategy } from "./const/Seostrategy";
 import { LocalSeo } from "./const/Localseo";
 import { SeoLeads } from "./const/Leads";
 
-const PUBLISHED_DATE = "2026-10-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoRedmondWA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Redmond WA | Get Free SEO Audit",
-  description:
-    "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
-  alternates: {
-    canonical: "/seo-company-redmond-washington",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Redmond WA | Get Free SEO Audit",
-    description:
-      "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
-    url: "https://thegeekonomy.com/seo-company-redmond-washington",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

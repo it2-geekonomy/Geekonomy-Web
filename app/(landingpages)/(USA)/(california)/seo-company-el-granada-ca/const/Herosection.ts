@@ -1,8 +1,8 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import type { HeroContent } from "@/lib/constants/Landingpagetypes";
 
 export const heroContent: HeroContent = {
-  updatedDateSlug: "seo-company-el-granada-ca",
+  updatedDateSlug: landingPageSEO.seoElGranadaCA.slug,
   label: "El Granada SEO Agency",
   headingMain: "El Granada SEO Company",
   headingHighlight: "Helping Local Businesses Grow Online",
@@ -15,20 +15,6 @@ export const heroContent: HeroContent = {
   buttonText: "Get Free SEO Audit",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/El-Granada.webp",
   imageAlt: "El Granada SEO Agency",
-  badges: [
-    {
-      icon: TrendingUp,
-      title: "+ Qualified Leads",
-      subtitle: "Calls & quote requests up",
-      position: "left-6 top-6",
-    },
-    {
-      icon: Search,
-      title: "#1 Local Visibility",
-      subtitle: "Google Search & Maps",
-      position: "bottom-6 right-6",
-    },
-  ],
   stats: [
     { value: "12+", label: "Businesses Helped Grow" },
     { value: "Visibility → Conversion", label: "From Search to Customers" },

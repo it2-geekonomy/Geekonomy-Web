@@ -1,15 +1,15 @@
 import type { LucideIcon } from "lucide-react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Search, TrendingUp } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { Typography } from "@/components/ui/Typography";
 import { Boldtext } from "./Boldtext";
 import { handleScrollToContact } from "@/components/Scrolltosection/Scrolltocontact";
-import { HeroProps } from "@/lib/constants/Landingpagetypes";
+import type { HeroProps } from "@/lib/constants/Landingpagetypes";
 import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 
 export default function Hero({ content }: Readonly<HeroProps>) {
-  const { label, headingMain, headingHighlight, paragraphs, buttonText, image, imageAlt, badges, stats, bannerText, keywords, updatedDateSlug, } = content;
+  const { label, headingMain, headingHighlight, paragraphs, buttonText, image, imageAlt, stats, bannerText, keywords, updatedDateSlug } = content;
   const updatedDate = getLandingUpdatedDate(updatedDateSlug);
 
   return (
@@ -76,24 +76,34 @@ export default function Hero({ content }: Readonly<HeroProps>) {
                 className="object-cover"
               />
 
-              {badges.map((badge) => (
-                <div
-                  key={badge.title}
-                  className={`absolute ${badge.position} flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl`}
-                >
-                  <div className="flex size-9 items-center justify-center rounded-xl bg-[#69AE44]/10 text-[#69AE44]">
-                    <badge.icon className="size-5" />
-                  </div>
-                  <div className="flex flex-col">
-                    <Typography variant="body-sm" className="font-bold text-black">
-                      {badge.title}
-                    </Typography>
-                    <Typography variant="caption" className="text-black/50">
-                      {badge.subtitle}
-                    </Typography>
-                  </div>
+              <div className="absolute left-6 top-6 flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl">
+                <div className="flex size-9 items-center justify-center rounded-xl bg-[#69AE44]/10 text-[#69AE44]">
+                  <TrendingUp className="size-5" />
                 </div>
-              ))}
+                <div className="flex flex-col">
+                  <Typography variant="body-sm" className="font-bold text-black">
+                    + Qualified Leads
+                  </Typography>
+                  <Typography variant="caption" className="text-black/50">
+                    Calls & quote requests up
+                  </Typography>
+                </div>
+              </div>
+              <div className="absolute bottom-6 right-6 flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl">
+                <div
+                  className="flex size-9 items-center justify-center rounded-xl bg-[#69AE44]/10 text-[#69AE44]"
+                >
+                  <Search className="size-5" />
+                </div>
+                <div className="flex flex-col">
+                  <Typography variant="body-sm" className="font-bold text-black">
+                    #1 Local Visibility
+                  </Typography>
+                  <Typography variant="caption" className="text-black/50">
+                    Google Search & Maps
+                  </Typography>
+                </div>
+              </div>
             </div>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -20,28 +21,10 @@ import StepSection from "@/components/Landingpage/Stepcardlayout";
 import { ourProcessContent } from "./const/Ourprocess";
 import { LocalSeo } from "./const/LocalSeo";
 
-const PUBLISHED_DATE = "2026-10-26T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoSecanePA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in Secane PA | Local SEO | Get Free Audit",
-  description:
-    "Grow your Secane business with expert local SEO. Geekonomy helps businesses improve Google visibility, attract local customers, and generate leads.",
-  alternates: {
-    canonical: "/seo-company-secane-pennsylvania",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Secane PA | Local SEO | Get Free Audit",
-    description:
-      "Grow your Secane business with expert local SEO. Geekonomy helps businesses improve Google visibility, attract local customers, and generate leads.",
-    url: "https://thegeekonomy.com/seo-company-secane-pennsylvania",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

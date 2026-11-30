@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -24,28 +25,10 @@ import { ctaContent } from "./const/cta";
 import { ourApproachContent } from "./const/Ourapproach";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-01T08:00:00.000Z";
+const pageSEO = landingPageSEO.DMGhaziabad;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing Company in Ghaziabad | Get Free Plan",
-  description:
-    "Choose a trusted digital marketing company in Ghaziabad to grow online visibility, generate qualified leads, and turn more searches into customers.",
-  alternates: {
-    canonical: "/digital-marketing-company-in-ghaziabad",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing Company in Ghaziabad | Get Free Plan",
-    description:
-      "Choose a trusted digital marketing company in Ghaziabad to grow online visibility, generate qualified leads, and turn more searches into customers.",
-    url: "https://thegeekonomy.com/digital-marketing-company-in-ghaziabad",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

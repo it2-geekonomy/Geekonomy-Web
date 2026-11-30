@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -26,28 +27,10 @@ import ServingNearby from "@/components/Landingpage/NearbyArea";
 import { GrowingBusinesses } from "./const/Growingbusiness";
 import LocationList from "@/components/landingpagelocations/Locationlist";
 
-const PUBLISHED_DATE = "2026-10-26T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoLynchburgVA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Lynchburg VA | Local SEO | Get Free Audit",
-  description:
-    "Looking for an SEO company in Lynchburg, Virginia? Geekonomy helps Lynchburg businesses improve rankings, attract local customers, and generate more leads.",
-  alternates: {
-    canonical: "/seo-company-lynchburg-virginia",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Lynchburg VA | Local SEO | Get Free Audit",
-    description:
-      "Looking for an SEO company in Lynchburg, Virginia? Geekonomy helps Lynchburg businesses improve rankings, attract local customers, and generate more leads.",
-    url: "https://thegeekonomy.com/seo-company-lynchburg-virginia",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

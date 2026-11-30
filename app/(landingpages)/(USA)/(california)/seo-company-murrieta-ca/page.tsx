@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -22,28 +23,10 @@ import { ctaContent } from "./const/cta";
 import { measureContent } from "./const/Mesure";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-08T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoMurrietaCA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-  description:
-    "Choose an SEO Company Murrieta CA businesses trust for local visibility, qualified traffic, leads, and sustainable organic growth.",
-  alternates: {
-    canonical: "/seo-company-murrieta-ca",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-    description:
-      "Choose an SEO Company Murrieta CA businesses trust for local visibility, qualified traffic, leads, and sustainable organic growth.",
-    url: "https://thegeekonomy.com/seo-company-murrieta-ca",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (

@@ -3,6 +3,7 @@ import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
 import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -24,28 +25,10 @@ import { ctaContent } from "./const/cta";
 import { differenceContent } from "./const/Difference";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-30T08:00:00.000Z";
-const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
+const pageSEO = landingPageSEO.seoJpNagar;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in JP Nagar Bangalore | Get Free SEO Audit",
-  description:
-    "Grow your online visibility with Geekonomy, a results-driven SEO company in JP Nagar Bangalore offering SEO, Local SEO, and AI/GEO strategies.",
-  alternates: {
-    canonical: "/seo-company-in-jp-nagar-bangalore",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in JP Nagar Bangalore | Get Free SEO Audit",
-    description:
-      "Grow your online visibility with Geekonomy, a results-driven SEO company in JP Nagar Bangalore offering SEO, Local SEO, and AI/GEO strategies.",
-    url: "https://thegeekonomy.com/seo-company-in-jp-nagar-bangalore",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -56,7 +39,7 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company in JP Nagar Bangalore | Get Free SEO Audit",
+            headline: pageSEO.title,
             dateModified: MODIFIED_DATE,
           }),
         }}
@@ -77,7 +60,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={differenceContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-in-jp-nagar-bangalore" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="Jp_Nagar" />
       </main>
   );

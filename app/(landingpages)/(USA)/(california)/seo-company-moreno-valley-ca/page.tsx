@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
@@ -23,28 +24,10 @@ import { LocalSeo } from "./const/Localseo";
 import LocationList from "@/components/landingpagelocations/Locationlist";
 import { Nearby } from "./const/Nearby";
 
-const PUBLISHED_DATE = "2026-10-23T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoMorenoValleyCA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Moreno Valley, CA | Get Free SEO Audit",
-  description:
-    "Looking for an SEO company in Moreno Valley, California? Geekonomy helps local businesses improve Google visibility, attract leads, and grow online.",
-  alternates: {
-    canonical: "/seo-company-moreno-valley-ca",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Moreno Valley, CA | Get Free SEO Audit",
-    description:
-      "Looking for an SEO company in Moreno Valley, California? Geekonomy helps local businesses improve Google visibility, attract leads, and grow online.",
-    url: "https://thegeekonomy.com/seo-company-moreno-valley-ca",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
