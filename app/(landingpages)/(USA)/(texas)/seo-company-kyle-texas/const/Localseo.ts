@@ -21,3 +21,14 @@ export const Items = [
     ]
   },
 ]
+
+export const localSeoContent = {
+  label: "Local SEO Services",
+  heading: "Why Local SEO Matters for Businesses in Kyle, TX",
+  intro: [
+    "When consumers are searching for a product/service within their local area, they turn to Google to find local listings for that service/product. To ensure your company is seen to the maximum extent, Local SEO optimizes your presence when consumers in Kyle search for the services you offer, they compare local providers or seek businesses they can visit or phone.",
+    "Can local search results be a part of an effective strategy to continually draw relevant visitors and inquiries to your website? If your business operates with a local scope, getting listed in appropriate local search results can be part of an effective marketing plan. A solid local SEO campaign links your business details, website, Google Business Profile and other local signals to the areas and services you wish to emphasize.",
+  ],
+  items: Items,
+  columns: 3 as const,
+};

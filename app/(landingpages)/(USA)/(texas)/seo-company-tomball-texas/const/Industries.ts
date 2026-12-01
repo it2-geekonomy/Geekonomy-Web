@@ -26,3 +26,11 @@ export const Lists = [
     desc: "Auto repair advertisers, dealerships, car detailing businesses, and other auto-industry businesses can place ads on searches for particular services, brands, drivers needs and more. An Auto SEO campaign can help connect local people to the type of auto-industry service they are actively researching.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Tomball Industries",
+  intro: [],
+  items: Lists,
+  columns: 3 as const,
+};

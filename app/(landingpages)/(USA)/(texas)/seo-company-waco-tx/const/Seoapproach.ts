@@ -59,3 +59,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoApproachContent = {
+  label: "SEO Approach",
+  heading: "What Makes Our Waco SEO Approach Different",
+  intro: [
+    "Seo is not a collection of unconnected techniques; it should be a transparent plan that links search visibility to business objectives.",
+  ],
+  card: Items,
+  bottom: [
+    "By using this method, Geekonomy can function as a strategic **Waco SEO company** where each optimization is directly linked to its visibility, relevance, and business building.",
+  ],
+};

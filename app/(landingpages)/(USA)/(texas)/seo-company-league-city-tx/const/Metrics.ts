@@ -43,3 +43,15 @@ export const Items = [
     ]
   },
 ];
+
+export const metricsContent = {
+  label: "Metrics",
+  heading: "Measure the SEO Metrics That Matter",
+  intro: [
+    "Search Engine Optimization should be gauged by more than your ranking. We monitor those metrics that show you if the search visibility you are paying for is bringing the right people to your League City business.",
+  ],
+  card: Items,
+  bottom: [
+    "Connecting the results from search performance to enquiries and leads shows you how your SEO activity is contributing to growth within League City.",
+  ],
+};

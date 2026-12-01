@@ -43,3 +43,21 @@ export const Items = [
     ]
   },
 ];
+
+export const seoMattersContent = {
+  label: "SEO Matters",
+  heading: "Why SEO Matters for Fredericksburg, VA Businesses",
+  intro: [
+    "Consumers turn to a search engine to find a product or service. Local businesses will have a better chance of getting to the first page of Google for people searching for your type of service in Fredericksburg, VA if you have a good organic ranking.",
+    "SEO is all about helping your company get in front of local visitors before they decide. Customers who are searching online, comparing providers and making up their mind want to discover your business when they look for products or services you offer not after.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description: "We help Fredericksburg businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+  bottom: [
+    "SEO can be an effective channel to continuously reach out to customers looking for your services in and around Fredericksburg if it is done the right way.",
+  ],
+};

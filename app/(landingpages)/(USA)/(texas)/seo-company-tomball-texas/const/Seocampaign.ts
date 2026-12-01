@@ -52,3 +52,9 @@ export const MetricsItems = [
     ],
   },
 ];
+
+export const seoCampaignContent = {
+  label: "Seo Campaign",
+  heading: "What Makes a Successful SEO Campaign?",
+  card: MetricsItems,
+};
