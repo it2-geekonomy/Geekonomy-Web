@@ -42,3 +42,16 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works",
+  intro: [
+    "Effective SEO isn‘t just about stuffing keywords onto a site. It includes knowing where you‘re already ranked, finding gaps, optimising the site and content and monitoring success.",
+    "Geekonomy implements a systematic SEO methodology that enables us to develop a focused plan of action to maximize organic search traffic and improve visibility.",
+  ],
+  steps,
+  bottom: [
+    "This will enable Geekonomy to continuously improve strategy in real time, according to your website‘s performance, search opportunities and business goals.",
+  ],
+};

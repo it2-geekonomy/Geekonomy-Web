@@ -2,6 +2,7 @@ import Image from "next/image";
 import { MapPin } from "lucide-react";
 import { Typography } from "@/components/ui/Typography";
 import { ServingNearbyProps } from "@/lib/constants/Landingpagetypes";
+import { Boldtext } from "./Boldtext";
 
 export default function ServingNearby({ content }: Readonly<ServingNearbyProps>) {
   const { label, heading, intro, image, imageAlt, areas, subheading, bottom } = content;
@@ -25,7 +26,7 @@ export default function ServingNearby({ content }: Readonly<ServingNearbyProps>)
             <div className="flex w-full flex-col gap-4">
               {intro.map((paragraph, i) => (
                 <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
-                  {paragraph}
+                  {Boldtext(paragraph)}
                 </Typography>
               ))}
             </div>

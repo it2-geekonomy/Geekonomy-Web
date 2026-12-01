@@ -2,7 +2,6 @@ import {
   Eye,
   MapPin,
   Search,
-  TrendingUp,
   FileText,
   ChartColumnIncreasing,
   Settings,
@@ -60,3 +59,17 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for SEO in Winchester?",
+  intro: [
+    "You need an approach to SEO that will evolve with your business, your clients and the rapidly changing online world. Geekonomy offers that by balancing a technical approach, local solutions, content and engagement planning, and optimization for conversions creating a more integrated approach to organic growth.",
+    "Ask yourself if the **Winchester SEO Company** strategy takes into account all aspects of the customer journey or just rankings.",
+    "With Geekonomy, you get:",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Create an SEO foundation upon which a sustainable organic visibility can be established that also provides potential customers with a clear ladder of search entry to your business.",
+  ],
+};

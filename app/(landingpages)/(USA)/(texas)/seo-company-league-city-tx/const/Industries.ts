@@ -21,3 +21,13 @@ export const Lists = [
     desc: "Local retailers, restaurants, and other customer-facing companies can thrive when any one of your consumers searches for your product, service, or store location. We utilize local SEO, Google Maps optimization, relevant website copy and reputation indicators to enable a local company to vie for local discovery.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different League City Businesses",
+  intro: [
+    "Your League City business will attract different customers, face different competition and be searched for by different keywords, depending on your type of business. Your SEO Campaign is personalized depending on your type of business and your most frequented local searches.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+};

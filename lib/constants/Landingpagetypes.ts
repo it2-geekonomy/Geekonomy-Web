@@ -125,6 +125,7 @@ export interface ImageContentList {
   heading: string;
   intro: string[];
   bullets?: string[];
+  cards?: CardContent[];
   flow?: string[];
   image: string;
   imageAlt: string;

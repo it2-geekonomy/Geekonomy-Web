@@ -36,3 +36,17 @@ export const Lists = [
     desc: "It doesn‘t matter what field you‘re working in, the basics stay the same: know your customers, find relevant search opportunities, optimize your website, provide the useful content, and measure your results.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Kyle TX SEO Company for Different Industries",
+  intro: [
+    "The approach will also be vastly different depending on business type, customer journey, service offerings,and geographic service area. A local contractor would have a different search strategy than a healthcare practice, law firm, or professional service.",
+    "Crafts SEO campaigns according to each industry search behavior and respective business goal.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "Geekonomy can create a personalized plan for businesses seeking to grow there to Kyle and find customers online.",
+  ],
+};

@@ -36,3 +36,9 @@ export const faqs = [
     a: ["A localized SEO approach would include the market area, the customer search preferences, service areas and how your business is positioned against your competitors. They offer a full search plan by blending a local SEO approach with technical, content and conversion optimizations."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+};

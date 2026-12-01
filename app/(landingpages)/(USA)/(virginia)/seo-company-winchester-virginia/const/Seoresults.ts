@@ -1,9 +1,7 @@
 import {
   MapPin,
-  Eye,
   FileText,
   Search,
-  Settings,
   MousePointer2,
   Phone,
   Funnel,
@@ -85,3 +83,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "SEO Results We Track",
+  intro: [
+    "The effectiveness of SEO should be measured by more than position. While rankings are useful as a benchmark, effective SEO measurement takes into account whether the appropriate people are finding your website and committing to the right actions.",
+    "Geekonomy can track metrics such as:",
+  ],
+  card: Items,
+  bottom: [
+    "These indicators reveal more precisely the role of SEO in your long-term marketing plans. By analyzing results on a daily basis, we will be able to track a system that produces positive results, continually discover new possibilities and adapt your approach.",
+  ],
+};

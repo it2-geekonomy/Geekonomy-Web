@@ -5,6 +5,7 @@ type LandingPageSEO = {
   title: string;
   description: string;
   publishedDate: string;
+  keywords?: string[];
 };
 
 export const landingPageSEO = {
@@ -141,6 +142,13 @@ export const landingPageSEO = {
       "Grow your online visibility with Geekonomy, a results-driven SEO company in JP Nagar Bangalore offering SEO, Local SEO, and AI/GEO strategies.",
     publishedDate: "2026-09-30T08:00:00.000Z",
   },
+  seoKyleTX: {
+    slug: "seo-company-kyle-texas",
+    title: "SEO Company Kyle Texas | Local SEO | Get Free SEO Audit",
+    description:
+      "Looking for an SEO company Kyle Texas? Geekonomy provides local SEO services to help Kyle businesses improve visibility, traffic, and leads.",
+    publishedDate: "2026-09-22T08:00:00.000Z",
+  },
   seoLichfieldUK: {
     slug: "seo-company-lichfield-uk",
     title: "SEO Company in Lichfield UK | Local SEO Services",
@@ -211,6 +219,42 @@ export const landingPageSEO = {
       "Get more local leads with SEO Company in Woodstock, Georgia. Improve Google rankings, increase website traffic, and attract more customers.",
     publishedDate: "2026-10-27T08:00:00.000Z",
   },
+  seoWinchesterVA: {
+    slug: "seo-company-winchester-virginia",
+    title: "SEO Company Winchester VA | Local SEO | Get Free Audit",
+    description:
+      "Get expert SEO services in Winchester, Virginia to improve local visibility, attract qualified traffic, and generate more leads from Google.",
+    publishedDate: "2026-09-18T08:00:00.000Z",
+  },
+  seoTomballTX: {
+    slug: "seo-company-tomball-texas",
+    title: "SEO Company Tomball Texas | Local SEO | Get Free Audit",
+    description:
+      "Grow your local visibility with a Tomball SEO company Texas offering local SEO, technical SEO, content, and strategies to generate qualified leads.",
+    publishedDate: "2026-10-01T08:00:00.000Z",
+    keywords: ["seo company tomball tx", "tomball seo company"],
+  },
+  seoLeagueCityTX: {
+    slug: "seo-company-league-city-tx",
+    title: "SEO Company League City TX | Local SEO | Free SEO Audit",
+    description:
+      "Expert SEO services from a trusted SEO company in League City Texas. Improve local visibility, attract qualified leads, and grow your business.",
+    publishedDate: "2026-09-10T08:00:00.000Z",
+  },
+  seoWacoTX: {
+    slug: "seo-company-waco-tx",
+    title: "SEO Company Waco TX | Local SEO | Get Free SEO Audit",
+    description:
+      "Get expert SEO services in Waco, Texas to improve search visibility, attract qualified traffic, and generate more leads for your business.",
+    publishedDate: "2026-09-10T08:00:00.000Z",
+  },
+  seoFredericksburgVA: {
+    slug: "seo-company-in-fredericksburg-virginia",
+    title: "SEO Company in Fredericksburg Virginia | Get Free Audit",
+    description:
+      "Grow your business with an SEO company in Fredericksburg Virginia. Get local SEO, technical SEO, content, and lead-focused strategies from Geekonomy.",
+    publishedDate: "2026-09-24T08:00:00.000Z",
+  },
   seoYorbaLindaCA: {
     slug: "seo-company-yorba-linda-ca",
     title: "SEO Company Yorba Linda CA | Local SEO | Get Free Audit",
@@ -226,6 +270,7 @@ export function createLandingPageMetadata(page: LandingPageSEO): Metadata {
   return {
     title: page.title,
     description: page.description,
+    keywords: page.keywords,
     alternates: {
       canonical: canonicalPath,
     },

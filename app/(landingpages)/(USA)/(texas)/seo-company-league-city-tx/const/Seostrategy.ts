@@ -35,3 +35,17 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A League City SEO Strategy Built Around Your Market",
+  intro: [
+    "Any effective SEO campaign for your League City area business should be based on your local market, your own services, and on how your customers search, pre-selecting your business. Rather than simply using broad keywords we can find search phrases that will attract the right customers to you.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description: "We help League City businesses build a stronger online presence with SEO strategies tailored to their goals. From improving search rankings to attracting local customers, we guide you toward better visibility, more qualified traffic, and steady business growth.",
+    buttonText: "Get a Free Plan",
+  },
+};

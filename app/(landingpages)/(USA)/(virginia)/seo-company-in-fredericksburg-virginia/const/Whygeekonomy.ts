@@ -59,3 +59,15 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Fredericksburg SEO Company?",
+  intro: [
+    "You need to be careful when selecting someone to be your SEO partner, since it’s not just your website you’re handing over; it’s your content, your business, and your presence online. Geekonomy approaches SEO from a strategic perspective. We bring a combination of tech skills, content, local searches, and conversion strategies.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Looking for a **Fredericksburg SEO business?** Geekonomy can develop you with a structured plan of action that will optimize your search rankings and drive your larger marketing and lead generation objectives.",
+  ],
+};

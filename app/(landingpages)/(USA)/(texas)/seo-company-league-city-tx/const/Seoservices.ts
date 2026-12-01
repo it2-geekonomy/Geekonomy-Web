@@ -51,3 +51,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for League City Businesses",
+  intro: [
+    "League City companies and organizations compete for customers across the web in Google Search, Google Maps, and local search. Our SEO services are built around how residents of League City search for local businesses & services in order to help your website attain visibility for relevant, high-intent searches.",
+  ],
+  card: Items,
+};

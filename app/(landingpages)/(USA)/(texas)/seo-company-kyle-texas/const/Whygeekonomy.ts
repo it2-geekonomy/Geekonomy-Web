@@ -51,3 +51,16 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Company in Kyle, TX?",
+  intro: [
+    "Selecting an SEO partner isn‘t about finding someone who can optimize a handful of pages on your website. Your SEO approach should link together your site‘s technical enhancements, valuable content, local search optimization and quantifiable business objectives.",
+    "Geekonomy embraces all aspects of SEO. It starts by enabling companies to lay a more effective platform for organic search visibility while simultaneously providing a better experience to prospective customers.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "For an SEO agency Kyle TX businesses may want an SEO strategy that is structured and long term, Geekonomy can assist in finding opportunities to build a plan around your business goals.",
+  ],
+};

@@ -1,10 +1,16 @@
 import Image from "next/image";
 import { Typography } from "@/components/ui/Typography";
 import { Boldtext } from "./Boldtext";
-import { ImageContentProps } from "@/lib/constants/Landingpagetypes";
+import type { ImageContentProps } from "@/lib/constants/Landingpagetypes";
 
 export default function ImageContent({ content }: Readonly<ImageContentProps>) {
-  const { label, heading, intro, bullets, flow, image, imageAlt } = content;
+  const { label, heading, intro, bullets, cards, flow, image, imageAlt } = content;
+  const cardColumns =
+    cards?.length === 2
+      ? "md:grid-cols-2"
+      : cards && cards.length >= 3
+        ? "md:grid-cols-2 lg:grid-cols-3"
+        : "md:grid-cols-1";
 
   return (
     <section id="strategy" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -55,6 +61,41 @@ export default function ImageContent({ content }: Readonly<ImageContentProps>) {
             </div>
           </div>
         </div>
+
+        {!!cards?.length && (
+          <div className={`mt-11 grid grid-cols-1 gap-5 ${cardColumns}`}>
+            {cards.map(({ icon: Icon, title, desc }) => (
+              <div
+                key={title}
+                className="flex w-full flex-col gap-4 rounded-2xl border border-white/10 bg-[#111111] p-7 transition-all hover:-translate-y-1 hover:border-[#69AE44]/40"
+              >
+                <div className="flex size-9 items-center justify-center rounded-xl bg-[#69AE44]/10 text-[#69AE44] sm:size-12">
+                  <Icon className="size-4.5 sm:size-6" strokeWidth={1.8} />
+                </div>
+
+                <div className="flex flex-col">
+                  <Typography variant="h3" as="h3" className="mb-2 text-white font-semibold">
+                    {title}
+                  </Typography>
+
+                  {Array.isArray(desc) ? (
+                    <div className="flex flex-col gap-2">
+                      {desc.map((line, i) => (
+                        <Typography key={i} variant="body-lg" className="leading-relaxed text-white/90">
+                          {line}
+                        </Typography>
+                      ))}
+                    </div>
+                  ) : (
+                    <Typography variant="body-lg" className="leading-relaxed text-white/90">
+                      {desc}
+                    </Typography>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
 
         {!!flow?.length && (
           <div className="mt-11 overflow-x-auto rounded-2xl border border-[#69AE44] bg-[#69AE44]/10 p-7 lg:overflow-visible">

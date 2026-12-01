@@ -52,3 +52,9 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Partner?",
+  card: WhyGeekonomyItems,
+};

@@ -51,3 +51,16 @@ export const Lists = [
     desc: "What are the benefits of local search engine optimization for retail companies? Retail companies can allow local SEO to be seen by people who are looking for them. Local search signals, business info, relevant landing pages, and useful content.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Industries We Help With SEO",
+  intro: [
+    "SEOs are optimized for specific industries. Customer shopping experiences, search buyer intent, demand, and conversions are all different. Geekonomy creates a strategy based on how customers are looking up and finding your business.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "No matter your sector, Geekonomy can craft an SEO plan that is always tailored to the specific market, competitors, name, services and location, as effectively as your vision for your organization.",
+  ],
+};

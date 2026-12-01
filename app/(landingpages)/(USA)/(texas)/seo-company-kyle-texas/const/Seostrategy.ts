@@ -39,3 +39,22 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies Built for Kyle Businesses",
+  intro: [
+    "There is no one way for two businesses to fight for search. Your particular industry, services, target customers, website, competition and current search presence will all determine what search terms make sense for your website. Geekonomy creates a tailored campaign to match your situation.",
+    "Knowing how to market your website locally is our expertise since we are a **Kyle TX SEO company**. We can assess your current organic position and see where your website can optimize to gain more exposure on local and related service related searches.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Kyle, Texas businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+  bottom: [
+    "To embark on a new website building enterprise or to optimize an established one, find an **SEO company Kyle TX** companies rely on which plans an approach that tie search exposure to the reality of business.",
+  ],
+};

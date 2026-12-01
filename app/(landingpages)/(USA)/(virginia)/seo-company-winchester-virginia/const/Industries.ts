@@ -36,3 +36,16 @@ export const Lists = [
     desc: "E-commerce search engine optimization. For e-commerce sites, SEO is about visibility in searches for the right categories and products. Site architecture, product descriptions, keyword optimized internal links, technical SEO, and search intent are all equally important.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies for Different Winchester Businesses",
+  intro: [
+    "Each business draws new visitors in its own unique way, so your SEO strategy should be customized to include your offer, the competition in your niche, and what your target audience is searching for. Geekonomy creates SEO strategies that are based on the search intention and the conversion opportunities in your industry.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "Whatever that business is, the approach should relate customers’ searches to pages that exist for that purpose and can motivate them to do the next thing.",
+  ],
+};

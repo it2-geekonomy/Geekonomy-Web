@@ -35,3 +35,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our Winchester SEO Strategy Works",
+  intro: [
+    "Your SEO strategy is most effective when it‘s designed to achieve a single business goal. Rather than following a generic checklist, Geekonomy tailors your SEO campaign based on your website, your rivals, your potential clients, and opportunities in the Winchester area.",
+  ],
+  steps,
+};

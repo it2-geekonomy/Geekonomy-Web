@@ -51,3 +51,15 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Waco SEO Company?",
+  intro: [
+    "Selecting the SEO can be the difference between a successful campaign and one that flounders. It is not just about selecting a company that can improve keyword rank, it needs to develop a campaign that understands your business and what you want to achieve, is relevant to the searches that are relevant to you and constantly evolves with changing markets and search trends.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "When selecting a top **SEO company Waco TX** business owners have confidence in, don‘t get caught up in the rankings. Find an SEO company with a strategic plan in place, benchmarks along the way and bottom line results in mind.",
+  ],
+};
