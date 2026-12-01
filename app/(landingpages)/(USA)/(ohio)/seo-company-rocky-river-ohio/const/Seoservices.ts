@@ -27,3 +27,14 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Local SEO Services Built for Rocky River Businesses",
+  intro: [
+    "Each local business is unique with different customers, services, competitors and search terms. So Geekonomy creates custom local SEO strategy based on your business objectives and the search terms current and future customers use to find your business locally.",
+    "Each component from your website and Google Business Profile to local content, citations, reviews and technical SEO integrate and overlap to build a stronger online platform for your business. We find areas for capturing high intent searches to help convert visitors into customers.",
+    "As an SEO Company Rocky River OH, Geekonomy leverages both local search optimization and overall SEO best practices in order to help develop greater relevance, authority and standing. This strategy can be easily scaled as needed once your business begins to expand, whether you have a physical location, serve multiple areas of operation or compete in a niche local market area.",
+  ],
+  card: Items,
+};

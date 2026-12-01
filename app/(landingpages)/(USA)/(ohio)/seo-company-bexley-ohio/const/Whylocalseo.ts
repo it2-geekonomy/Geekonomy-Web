@@ -35,3 +35,17 @@ export const Items = [
     ]
   }
 ];
+
+export const whyLocalSeoContent = {
+  label: "Why Local SEO Services",
+  heading: "Why Local SEO Matters for Bexley-Focused SEO Strategy",
+  intro: [
+    "Customers in the local Bexley Ohio area searching for businesses to provide the services to them are more likely to be searching for your website if you deploy an effective Bexley SEO campaign. An effective local Bexley SEO campaign also enhances your website‘s visibility to relevant local searches and develops your presence within your served communities.",
+    "Instead of just targeting broad, competitive keywords, Geekonomy concentrates on location, service requirement, and customer behavior, providing us with the opportunity to tap into searches for products and services.",
+  ],
+  items: Items,
+  columns: 3 as const,
+  bottom: [
+    "Geekonomy creates targeted Bexley SEO campaigns that are specific to your local geographic areas, service requirements, customer needs & business goals, establishing your ongoing presence in organic search channels throughout Bexley and beyond.",
+  ],
+};

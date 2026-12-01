@@ -43,3 +43,16 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy for SEO",
+  intro: [
+    "What to look for when choosing an SEO partner is not just someone who will help rank keywords. Your overall SEO approach should match your business needs, attract the most appropriate customers, and deliver more stable organic presence.",
+    "Geekonomy applies a holistic SEO strategy incorporating local search engine optimization (SEO), website enhancements, content strategy, and continual results analysis.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "We, as a **Mentor SEO Company**, Sum all these together into a targeted SEO campaign working towards enhancing your presence on the web and opening new doors for your customers to find you.",
+  ],
+};

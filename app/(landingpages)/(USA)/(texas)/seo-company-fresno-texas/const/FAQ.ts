@@ -32,3 +32,9 @@ export const faqs = [
     a: ["Yes. The ideas and concepts are flexible and can be adapted to fit different business models and geographical locations. Such as different cities, regions or capture areas. Even National or International markets."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+};

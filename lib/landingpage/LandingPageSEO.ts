@@ -44,12 +44,43 @@ export const landingPageSEO = {
       "Grow your business with a digital marketing company in JP Nagar Bangalore offering SEO, PPC, social media, AI SEO, GEO, and lead generation.",
     publishedDate: "2026-09-30T08:00:00.000Z",
   },
+  seoAtascocitaTX: {
+    slug: "seo-company-atascocita-texas",
+    title: "SEO Company Atascocita Texas | Local SEO Free Audit",
+    description:
+      "Get expert SEO services from a trusted SEO company in Atascocita Texas. Improve rankings, local visibility, traffic, and qualified leads.",
+    publishedDate: "2026-10-06T08:00:00.000Z",
+    keywords: [
+      "seo company atascocita texas",
+      "atascocita seo company",
+      "seo company in atascocita texas",
+    ],
+  },
   seoAuburnAL: {
     slug: "seo-company-auburn-alabama",
     title: "SEO Company Auburn AL | Local SEO | Get Free Audit",
     description:
       "Looking for an SEO company in Auburn Alabama? Geekonomy helps Auburn businesses improve rankings, attract local customers, and generate more leads.",
     publishedDate: "2026-10-09T08:00:00.000Z",
+  },
+  seoBeeCaveTX: {
+    slug: "seo-company-bee-cave-texas",
+    title: "SEO Company Bee Cave Tx | Local SEO | Get Free SEO Audit",
+    description:
+      "Grow your local visibility with a Bee Cave Texas SEO company focused on qualified traffic, stronger rankings, and more leads for your business.",
+    publishedDate: "2026-09-22T08:00:00.000Z",
+  },
+  seoBexleyOH: {
+    slug: "seo-company-bexley-ohio",
+    title: "SEO Company Bexley OH | Local SEO | Get Free Audit",
+    description:
+      "Grow your local visibility, attract more qualified traffic, and generate leads with a Bexley SEO Company Ohio focused on measurable results.",
+    publishedDate: "2026-10-05T08:00:00.000Z",
+    keywords: [
+      "seo company bexley ga",
+      "bexley seo company",
+      "seo company in bexley georgia",
+    ],
   },
   seoBrentwoodCA: {
     slug: "seo-company-brentwood-california",
@@ -170,6 +201,13 @@ export const landingPageSEO = {
       "Looking for an SEO company in Moreno Valley, California? Geekonomy helps local businesses improve Google visibility, attract leads, and grow online.",
     publishedDate: "2026-10-23T08:00:00.000Z",
   },
+  seoMentorOH: {
+    slug: "seo-company-mentor-oh",
+    title: "SEO Company Mentor OH | Local SEO Services | Get Free Audit",
+    description:
+      "Get expert SEO services in Mentor, OH to improve local visibility, attract qualified traffic, and generate more leads for your business.",
+    publishedDate: "2026-09-18T08:00:00.000Z",
+  },
   seoMurrietaCA: {
     slug: "seo-company-murrieta-ca",
     title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
@@ -197,6 +235,13 @@ export const landingPageSEO = {
     description:
       "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
     publishedDate: "2026-10-24T08:00:00.000Z",
+  },
+  seoRockyRiverOH: {
+    slug: "seo-company-rocky-river-ohio",
+    title: "SEO Company Rocky River Ohio | Get Free SEO Audit",
+    description:
+      "Grow local visibility and generate more leads with a local SEO company in Rocky River Ohio. Get a customized SEO strategy from Geekonomy.",
+    publishedDate: "2026-09-25T08:00:00.000Z",
   },
   seoSecanePA: {
     slug: "seo-company-secane-pennsylvania",
@@ -254,6 +299,20 @@ export const landingPageSEO = {
     description:
       "Grow your business with an SEO company in Fredericksburg Virginia. Get local SEO, technical SEO, content, and lead-focused strategies from Geekonomy.",
     publishedDate: "2026-09-24T08:00:00.000Z",
+  },
+  seoFresnoTX: {
+    slug: "seo-company-fresno-texas",
+    title: "SEO Company Fresno TX | Local SEO | Get Free SEO Audit",
+    description:
+      "Looking for an SEO company in Fresno Texas? Geekonomy helps local businesses grow Google visibility, attract qualified traffic, and generate leads.",
+    publishedDate: "2026-10-01T08:00:00.000Z",
+  },
+  seoGeorgetownTX: {
+    slug: "seo-company-georgetown-texas",
+    title: "SEO Company Georgetown Tx | Local SEO | Get Free Audit",
+    description:
+      "Grow your business with a Georgetown Texas SEO company focused on local rankings, qualified traffic, leads, and sustainable organic growth.",
+    publishedDate: "2026-09-25T08:00:00.000Z",
   },
   seoYorbaLindaCA: {
     slug: "seo-company-yorba-linda-ca",

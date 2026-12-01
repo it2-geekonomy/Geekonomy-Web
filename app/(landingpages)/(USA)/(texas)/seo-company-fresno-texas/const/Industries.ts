@@ -36,3 +36,13 @@ export const Lists = [
     desc: "Local business owners have the option to expand their website listings through utilizing location specific pages, business information, reviews, relevant content, and search engine optimization related to their products and services.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies for Fresno Businesses Across Different Industries",
+  intro: [
+    "Each industry has its own favorite search behavior. Service organizations crave directions and telephone calls. Ecommerce doesn‘t need directions; it needs its product to be found and it needs a content build that supports commerce online. That‘s why Geekonomy handles search engine optimization differently for each company and customer base.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+};

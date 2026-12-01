@@ -51,3 +51,15 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services in Bexley Ohio",
+  intro: [
+    "You need to bring together numerous SEO services to form a successful search strategy. Geekonomy has the expertise that will target your website, your content, your local visibility, your technical factors, and your authority all tailored to your defined business objectives and existing search footprint.",
+  ],
+  card: Items,
+  bottom: [
+    "A full Bexley Ohio SEO Company strategy would integrate such services instead of treating every SEO activity separately.",
+  ],
+};

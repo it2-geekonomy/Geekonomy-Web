@@ -67,3 +67,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies That Help Bexley Businesses Get Found",
+  intro: [
+    "The beginning point for SEO is knowing where you are and what your customers need. Geekonomy starts with a step by step approach:Links between research, optimization, content, local visibility and measurement of results.",
+  ],
+  card: Items,
+};

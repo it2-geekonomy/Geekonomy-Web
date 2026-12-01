@@ -51,3 +51,15 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Company in Georgetown, Texas?",
+  intro: [
+    "Selecting an SEO partner is not just a function to earn keyword positions. Your SEO help to what you want your business to achieve can connect the right kind of visitors to your site so they can support your customers and grow your organic business.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "When assessing a **seo company georgetown texas**, Geekonomy can shape a plan for your website, industry, target customer, and local growth plans.",
+  ],
+};

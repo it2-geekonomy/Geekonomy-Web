@@ -1,44 +1,31 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import SeoServices from "./components/Seoservices";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import SeoStrategy from "./components/Seostrategy";
-import SeoResults from "./components/Seoresults";
-import WhyLocalSeo from "./components/Whylocalseo";
-import OurProcess from "./components/Ourprocess";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { seoServicesContent } from "./const/Seoservices";
+import { whyLocalSeoContent } from "./const/Whylocalseo";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { ourProcessContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/cta";
+import { seoResultsContent } from "./const/Seoresults";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-10-06T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoAtascocitaTX;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Atascocita Texas | Local SEO Free Audit",
-  description:
-    "Get expert SEO services from a trusted SEO company in Atascocita Texas. Improve rankings, local visibility, traffic, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-atascocita-texas",
-  },
-  keywords: [
-    "seo company atascocita texas",
-    "atascocita seo company",
-    "seo company in atascocita texas",
-  ],
-  openGraph: {
-    type: "article",
-    title: "SEO Company Atascocita Texas | Local SEO Free Audit",
-    description:
-      "Get expert SEO services from a trusted SEO company in Atascocita Texas. Improve rankings, local visibility, traffic, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-atascocita-texas",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -49,25 +36,27 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Atascocita Texas | Local SEO Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <SeoServices /> 
-      <WhyLocalSeo/>  
-      <SeoStrategy /> 
-      <Industries/> 
-      <WhyGeekonomy/>
-      <OurProcess/>
-      <CTA/>
-      <SeoResults/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-atascocita-texas" />
+      <Hero content={heroContent} />
+      <CardSection content={seoServicesContent} />
+      <ImageCardSection content={whyLocalSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoStrategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={whyGeekonomyContent} />
+      <StepSection content={ourProcessContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoResultsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="atascocita" />
-      <LocationList region="texas" HidecurrentSlug="seo-company-atascocita-texas"/>
-      </main>
+      <LocationList region="texas" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

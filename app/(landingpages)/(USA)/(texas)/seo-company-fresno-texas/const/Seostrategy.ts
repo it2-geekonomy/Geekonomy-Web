@@ -35,3 +35,18 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A Customized SEO Strategy for Your Fresno Business",
+  intro: [
+    "Every organization has its own client base, sells unique services, in direct competition with others, and has different aspirations for growth. That is why the SEO campaign that is appropriate for one business should not be clichéd as the same process for every website. Geekonomy creates a unique plan for your business deriving from its current search visibility, website health, marketplace options and company‘s goals.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Fresno businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+};

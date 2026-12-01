@@ -26,3 +26,13 @@ export const Lists = [
     desc: "B2B companies, specialized service providers, and niche markets may have a more narrow, highly targeted local audience. We identify the high-yield search opportunities, and create the content to help your business connect with local decision makers and customers.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Company Rocky River OH for Different Industries",
+  intro: [
+    "Because businesses differ across various markets, every industry should show a unique strategy that caters for the products and services it provides, the unique type of customer it targets and their personal search behavior. For this reason Geekonomy produces tailored campaigns related to the type of business you run within your community.",
+  ],
+  items: Lists,
+  columns: 3 as const,
+};

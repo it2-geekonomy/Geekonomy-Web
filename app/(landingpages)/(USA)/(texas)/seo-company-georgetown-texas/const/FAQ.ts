@@ -40,3 +40,9 @@ export const faqs = [
     a: ["Geekonomy concerns tailored tactics blending technical SEO, content, local optimization, search intent, authority finding, and conversion implementations into an arsenal for creating lengthy search existences for your company."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+};

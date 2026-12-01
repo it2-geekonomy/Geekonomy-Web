@@ -35,3 +35,16 @@ export const Lists = [
     desc: "Create focused content and dedicated service pages to link your company to your prospective buyer who is researching a particular product or service.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Industries We Serve in Bexley Ohio",
+  intro: [
+    "Every industry has a different set of customers, competitors, search habits and conversion objectives. Geekonomy creates SEO strategies customized to these distinctions in order for your site to rank for the most appropriate searches and express your value proposition.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "No matter if you're a small, local business or cater to customers in various regions, which can be customized specifically to your industry, niche and like to achieve your growth goals.",
+  ],
+};

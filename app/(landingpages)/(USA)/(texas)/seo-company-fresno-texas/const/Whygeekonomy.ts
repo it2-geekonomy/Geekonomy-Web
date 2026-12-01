@@ -51,3 +51,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for SEO?",
+  intro: [
+    "Picking an SEO agency isn’t just about comparing a menu of services. Your agency needs to want to understand your business goals, be able to translate them into communication strategies, and be flexible enough to adapt those strategies to the ongoing changes your website will experience. Geekonomy is a comprehensive process which integrates technical SEO, content strategy, local focus and measurement.",
+  ],
+  card: WhyGeekonomyItems,
+};

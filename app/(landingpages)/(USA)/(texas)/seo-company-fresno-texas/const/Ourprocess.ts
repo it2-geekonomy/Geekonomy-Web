@@ -42,3 +42,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our SEO Process",
+  intro: [
+    "The process that Geekonomy uses to guide the SEO though the growth of a site helps track opportunities and prioritise areas to improve, providing clear measurement over time. The process is contained in the following five stages.",
+  ],
+  steps,
+};
