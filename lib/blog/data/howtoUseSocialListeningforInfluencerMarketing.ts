@@ -115,6 +115,7 @@ p("Leverage social media listening prior to reaching out to an influencer and le
 p("On social media channels like TikTok, you have the ability to analyze social media listening data to get insights about your brand and social media monitoring."),
 p("Learn a language that contextualizes your industry or niche by listening to online conversations that drive traffic to your content or product."),
 p("With this information in hand, you will have the ability to make the most effective influencer content in collaboration with an influencer."),
+p('Influencers and brands can use an <a href="https://predis.ai/instagram-reels-maker" target="_blank" rel="noopener noreferrer" class="hover:underline text-[#6FAF4E]">Instagram Reel maker</a> like Predis.ai to create engaging Reels that showcase campaign ideas and connect with their target audience.'),
 p("You should also consider what interests your audience when it comes to developing your message so that it will match your brand‘s expectations and will not annoy your audience.  You can implement social media listening in the whole influencer discovery process."),
 p("By applying social media listening in this approach, your social media listening campaign will be able to find audience preferences more effectively and achieve a more successful outcome."),
 
