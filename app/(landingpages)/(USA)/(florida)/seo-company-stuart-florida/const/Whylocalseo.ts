@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Items = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/Improve-Visibility-in-Local-Search.webp",
@@ -28,3 +30,15 @@ export const Items = [
     ]
   }
 ];
+
+export const whyLocalSeoContent = {
+  label: "Why Local SEO Services",
+  heading: "Why Local SEO Matters for Stuart Businesses",
+  intro: [
+    "If consumers are looking for products or services locally, search engines will take into account location and relevancy factors in terms of connecting them with companies that could provide what they are looking for. Local search rank positions will provide your business a greater chance of being found by possible clients searching for alternatives in close proximity.",
+    "Achieving effective local SEO is not just about including a city name on your website. Instead, it‘s about optimizing your site, business data, local search profiles, content and all other signals to deliver very clear and consistent signals to the search engines.",
+    "For the business premising itself in the Stuart area and communities adjacent to thereto, local optimization can serve the attainment of objectives such as:",
+  ],
+  items: Items,
+  columns: 4,
+} satisfies ImageCardContent;

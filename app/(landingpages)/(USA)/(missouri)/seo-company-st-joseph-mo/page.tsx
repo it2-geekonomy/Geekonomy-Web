@@ -1,38 +1,31 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoStrategy from "./components/Seostrategy";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import ServingNearby from "./components/Nearby";
-import Measure from "./components/Measure";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { ctaContent } from "./const/cta";
+import { faqContent } from "./const/FAQ";
+import { heroContent } from "./const/Herosection";
+import { industriesContent } from "./const/Industries";
+import { measureContent } from "./const/Measure";
+import { nearbyContent } from "./const/Nearby";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
 
-const PUBLISHED_DATE = "2026-09-15T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoStJosephMO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company St. Joseph, MO | Local SEO | Get Free Audit",
-  description:
-    "Get expert SEO services in St. Joseph, Missouri to improve Google rankings, local visibility, website traffic, and qualified leads for your business.",
-  alternates: {
-    canonical: "/seo-company-st-joseph-mo",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company St. Joseph, MO | Local SEO | Get Free Audit",
-    description:
-      "Get expert SEO services in St. Joseph, Missouri to improve Google rankings, local visibility, website traffic, and qualified leads for your business.",
-    url: "https://thegeekonomy.com/seo-company-st-joseph-mo",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -43,24 +36,26 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company St. Joseph, MO | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            datePublished: pageSEO.publishedDate,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <SeoServices/>
-      <SeoStrategy/>
-      <Industries/>
-      <ServingNearby/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <Measure/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-st-joseph-mo" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d98147.9043762702!2d-94.90432528220467!3d39.75936888529064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c01a4e932e2571%3A0xe67596795bd371a8!2sSt%20Joseph%2C%20MO%2C%20USA!5e0!3m2!1sen!2sin!4v1789446546040!5m2!1sen!2sin" />
-      </main>
+      <Hero content={heroContent} />
+      <CardSection content={seoServicesContent} />
+      <CardSection content={seoStrategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ServingNearby content={nearbyContent} />
+      <StepSection content={ourProcessContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <CardSection content={measureContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="st_joseph" />
+    </main>
   );
 }

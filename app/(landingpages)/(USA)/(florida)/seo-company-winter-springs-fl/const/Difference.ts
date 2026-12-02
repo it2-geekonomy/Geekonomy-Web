@@ -4,6 +4,7 @@ import {
   MapPin,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,15 @@ export const Items = [
     ]
   }
 ];
+
+export const differenceContent = {
+  label: "Difference",
+  heading: "What Makes Our SEO Approach Different?",
+  intro: [
+    "Combining a technical review and optimization, targeted content, local relevance and on-site conversion strategy is when SEO really excels. Geekonomy develops an effective, practical search strategy with your business, not just individual tactics.",
+  ],
+  card: Items,
+  bottom: [
+    "Being a Winter Springs seo firm Geekonomy is committed to developing an SEO system to match your business objectives while maintaining relevance, right experience and long-term organic growth.",
+  ],
+} satisfies IconCardLayout;

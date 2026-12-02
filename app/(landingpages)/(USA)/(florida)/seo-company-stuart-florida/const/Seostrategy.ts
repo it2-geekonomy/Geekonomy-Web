@@ -4,6 +4,7 @@ import {
   Target,
   BarChart3,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies Built Around Your Business Goals",
+  intro: [
+    "Search engine optimization is most effective when it is tied to the particular goals of the business. Rather than uniform application of one plan to all sites, Geekonomy creates a campaign tailored to your business, services, potential customers, competitors, existing website, and organic opportunities.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

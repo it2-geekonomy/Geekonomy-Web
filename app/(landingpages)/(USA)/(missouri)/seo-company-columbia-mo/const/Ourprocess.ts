@@ -1,4 +1,6 @@
 
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -43,3 +45,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works",
+  intro: [
+    "The starting point for great SEO is to understand your business, your prospects and your competition. The process of Geekonomy is designed to play to your key strengths to maximize the organic visibility and drive quality leads in Columbia MO.",
+  ],
+  steps,
+} satisfies OurProcessContent;

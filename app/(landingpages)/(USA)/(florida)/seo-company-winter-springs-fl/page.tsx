@@ -1,41 +1,34 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoStrategy from "./components/Seostrategy";
-import Difference from "./components/Difference";
-import SeoResults from "./components/Seoresults";
-import LocalSeo from "./components/Localseo";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { builtAroundContent } from "./const/Builtaround";
+import { ctaContent } from "./const/cta";
+import { faqContent } from "./const/FAQ";
+import { heroContent } from "./const/Herosection";
+import { industriesContent } from "./const/Industries";
+import { localSeoContent } from "./const/Localseo";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoResultsContent } from "./const/Seoresults";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { differenceContent } from "./const/Difference";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
 
-const PUBLISHED_DATE = "2026-10-06T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoWinterSpringsFL;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Winter Springs FL | Get Free SEO Audit",
-  description:
-    "Grow your business with Geekonomy, a trusted SEO company in Winter Springs. Get local SEO, technical SEO, content, and lead-focused strategies.",
-  alternates: {
-    canonical: "/seo-company-winter-springs-fl",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Winter Springs FL | Get Free SEO Audit",
-    description:
-      "Grow your business with Geekonomy, a trusted SEO company in Winter Springs. Get local SEO, technical SEO, content, and lead-focused strategies.",
-    url: "https://thegeekonomy.com/seo-company-winter-springs-fl",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -46,27 +39,30 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Winter Springs FL | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            datePublished: pageSEO.publishedDate,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <SeoServices /> 
-      <BuiltAround/> 
-      <OurProcess/>
-      <WhyGeekonomy/>
-      <Industries/> 
-      <LocalSeo/> 
-      <SeoStrategy /> 
-      <Difference/>
-      <CTA/>
-      <SeoResults/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-winter-springs-fl" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55997.92298848654!2d-81.30896048706563!3d28.693529553630444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e76c22bd12c755%3A0x17f5edd5ef3578f5!2sWinter%20Springs%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1791267695524!5m2!1sen!2sin" />
-      <LocationList region="florida" HidecurrentSlug="seo-company-winter-springs-fl"/>
-      </main>
+      <Hero content={heroContent} />
+      <CardSection content={seoServicesContent} />
+      <ImageContent content={builtAroundContent} />
+      <StepSection content={ourProcessContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={whyGeekonomyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={localSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoStrategyContent} />
+      <CardSection content={differenceContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoResultsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="winter_springs" />
+      <LocationList region="florida" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

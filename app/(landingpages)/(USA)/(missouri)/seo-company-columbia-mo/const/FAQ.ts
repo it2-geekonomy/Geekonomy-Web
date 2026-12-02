@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "How much does SEO cost in Columbia, MO?",
@@ -30,3 +32,9 @@ export const faqs = [
     ]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

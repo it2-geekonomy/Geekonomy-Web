@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
 {
   q: "What does a Miramar SEO company do for local businesses?",
@@ -48,3 +50,9 @@ export const faqs = [
   ]
 }
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

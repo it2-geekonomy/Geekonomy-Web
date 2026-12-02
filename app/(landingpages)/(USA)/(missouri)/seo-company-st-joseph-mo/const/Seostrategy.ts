@@ -3,6 +3,7 @@ import {
   Target,
   Eye,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -27,3 +28,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "St. Joseph SEO Strategy Focused on Local Customers",
+  intro: [
+    "Getting found for broad keywords is just one of many factors that will lead to a successful search engine optimization campaign. Your site will also need to rank when consumers in St. Joseph are searching for the products & services you offer.",
+    "Our approach integrates local search indicators, context-relevant content, and technical optimization to bring your business in front of high buying intent customers.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

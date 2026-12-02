@@ -4,6 +4,7 @@ import {
   Target,
   Search,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,13 @@ export const Items = [
     ]
   },
 ];
+
+export const whySeoMatterContent = {
+  label: "Why SEO Matters",
+  heading: "Why SEO Matters for Businesses in Miramar",
+  intro: [
+    "Having a solid organic search presence allows a company to become more visible to consumers when they search for their product or service. SEO provides the basis for attracting visitors through non-paid search traffic gradually in a second step, rather than relying solely on paid advertising on the first step.",
+    "When it comes to seo services in miramar fl, the approach can be customized based on the specific searches performed by local customers, the purpose they are seeking, and the offerings that are valued by the business.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

@@ -7,6 +7,7 @@ import {
   Star,
   FileText,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const MetricsItems = [
   {
@@ -52,3 +53,14 @@ export const MetricsItems = [
     ]
   }
 ];
+
+export const localSeoContent = {
+  label: "Local SEO",
+  heading: "Local SEO That Helps You Get Found in Stuart",
+  intro: [
+    "Having a strong local search presence allows your business to serve customers looking for products and services close to them. Geekonomy will create a local SEO plan to optimize your visibility in local search results and ensure consistency through the user experience.",
+    "At a stuart seo company, we work on all the factors affecting local visibility Google Business Profile optimization, on page content with a focus on the location, location specific landing pages, consistency of citations, site internal linking, and local signals.",
+  ],
+  subheading: "Our strategy can include:",
+  card: MetricsItems,
+} satisfies IconCardLayout;

@@ -6,6 +6,7 @@ import {
   MousePointerClick,
   DollarSign
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,15 @@ export const Items = [
     ]
   }
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Measure SEO by Business Growth",
+  intro: [
+    "When measuring SEO, focus on the right business and website metrics, not just rankings. If you monitor the correct data, you‘ll know what is bringing visibility, engagement and improvement to the brand.",
+  ],
+  card: Items,
+  bottom: [
+    "The aim is to use these metrics for opportunity analysis, campaign refinement, and planning of future SEO activities.",
+  ],
+} satisfies IconCardLayout;
