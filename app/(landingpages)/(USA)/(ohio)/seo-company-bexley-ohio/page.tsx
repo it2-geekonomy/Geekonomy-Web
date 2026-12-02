@@ -1,44 +1,32 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import ServingNearby from "./components/Nearby";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import SeoStrategy from "./components/Seostrategy";
-import SeoResults from "./components/Seoresults";
-import WhyLocalSeo from "./components/Whylocalseo";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import { heroContent } from "./const/Herosection";
+import { builtAroundContent } from "./const/Builtaround";
+import { nearbyContent } from "./const/Nearby";
+import { whyLocalSeoContent } from "./const/Whylocalseo";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { ctaContent } from "./const/cta";
+import { seoResultsContent } from "./const/Seoresults";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-10-05T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoBexleyOH;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Bexley OH | Local SEO | Get Free Audit",
-  description:
-    "Grow your local visibility, attract more qualified traffic, and generate leads with a Bexley SEO Company Ohio focused on measurable results.",
-  alternates: {
-    canonical: "/seo-company-bexley-ohio",
-  },
-  keywords: [
-    "seo company bexley ga",
-    "bexley seo company",
-    "seo company in bexley georgia",
-  ],
-  openGraph: {
-    type: "article",
-    title: "SEO Company Bexley OH | Local SEO | Get Free Audit",
-    description:
-      "Grow your local visibility, attract more qualified traffic, and generate leads with a Bexley SEO Company Ohio focused on measurable results.",
-    url: "https://thegeekonomy.com/seo-company-bexley-ohio",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -49,25 +37,27 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Bexley OH | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/>  
-      <ServingNearby/> 
-      <WhyLocalSeo/>  
-      <WhyGeekonomy/>
-      <SeoServices /> 
-      <SeoStrategy /> 
-      <Industries/> 
-      <CTA/>
-      <SeoResults/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-bexley-ohio" />
+      <Hero content={heroContent} />
+      <ImageContent content={builtAroundContent} />
+      <ServingNearby content={nearbyContent} />
+      <ImageCardSection content={whyLocalSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={whyGeekonomyContent} />
+      <CardSection content={seoServicesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoStrategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoResultsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="bexley" />
-      </main>
+    </main>
   );
 }

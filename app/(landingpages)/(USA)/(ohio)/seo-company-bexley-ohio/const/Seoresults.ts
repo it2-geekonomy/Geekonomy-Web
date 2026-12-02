@@ -51,3 +51,17 @@ export const Items = [
     ]
   }
 ];
+
+export const seoResultsContent = {
+  label: "SEO Metrics",
+  heading: "Track Your SEO Growth With Transparent Reporting",
+  intro: [
+    "SEO is most effective when tracking is consistent and the strategy is modified accordingly. Geekonomy offers clear reporting so you can see how your website is performing and where further opportunities exist.",
+    "Working with a seo company bexley ohio should mean more than solely seeing your keyword position. We look at a variety of performance measures to give you a wider view of your growth in organic search.",
+  ],
+  subheading: "Key SEO Metrics We Track",
+  card: Items,
+  bottom: [
+    "Updated reporting enables us to see how the campaign is progressing and makes sure that all SEO activities are targeted at meeting your business goal.",
+  ],
+};

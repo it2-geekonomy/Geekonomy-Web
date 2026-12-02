@@ -28,3 +28,9 @@ export const faqs = [
     a: ["Performance can be measured through the following: organic traffic, where are you appearing in local search, Google Business Profile insights, website interactions, phone calls, form submissions and other conversions that are relevant. The most valuable metrics will depend on the business."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+};

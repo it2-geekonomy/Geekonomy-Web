@@ -67,3 +67,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoMetricsContent = {
+  label: "SEO Metrics",
+  heading: "Measure the SEO Metrics That Matter",
+  intro: [
+    "To evaluate SEO you should consider factors that will give you a good indication of overall visibility, website performance and revenues. Besides rankings Geekonomy also measures various indicators of performance so that you will be able to have an idea of the health of your organic search strategy.",
+  ],
+  card: Items,
+  bottom: [
+    "Given the variety of approaches to this discipline, a professional seo company georgetown strategy should look to measure progress beyond the simple ranking and concentrate on the measurable metrics providing meaningful insight into visibility, engagement, leads and business growth.",
+  ],
+};

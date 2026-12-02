@@ -36,3 +36,17 @@ export const Lists = [
     desc: "Larger organizations more easily have the resources to implement the strategic initiatives necessary to map a sustainable organic presence. However, small organizations may also achieve this advantage through SEO if they devote their marketing resources toward finding the most relevant service, search intent and market.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Types of Businesses in Mentor",
+  intro: [
+    "Different businesses come with different search behaviors. A local contractor may need to be found for search on services, whereas a professional practice may need to be used to answer informational questions prior to a customer getting in touch.",
+    "Geekonomy Onsite creates SEO strategies for companies in multiple industries, increasing their web rankings for related searches and in turn increasing their standing in the Mentor market.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "No matter what your industry, your SEO strategy should always begin with your customers and the search terms they use to find companies like yours. Based on this, we can formulate a tightly targeted plan for your services, your market and your growth.",
+  ],
+};

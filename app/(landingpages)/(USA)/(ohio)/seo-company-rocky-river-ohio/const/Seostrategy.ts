@@ -30,3 +30,18 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A Complete SEO Strategy for Rocky River Businesses",
+  intro: [
+    "Local visibility is achieved through more than one optimization. Geekonomy develops a comprehensive SEO approach that optimizes your:website local directories content authority technical framework.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Rocky River businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+};

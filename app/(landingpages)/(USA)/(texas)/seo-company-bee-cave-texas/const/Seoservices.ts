@@ -35,3 +35,18 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for Bee Cave Businesses",
+  intro: [
+    "Every business has different customers, competitors, and potential search opportunities. Our SEO services only target aspects that lead to improved visibility, relevance and ability to generate targeted local leads.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Bee Cave businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+};

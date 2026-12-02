@@ -51,3 +51,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies Built for Georgetown, TX Businesses",
+  intro: [
+    "No two Georgetown businesses have the exact same customers, services, competitors or growth goals. For this reason, your SEO strategy needs to be tailored to your target market‘s search habits, and should not simply be a universal one size fits all approach.",
+  ],
+  card: Items,
+  bottom: [
+    "If done correctly, a seo company georgetown texas campaign can aim both at rankings and a positive experience after the click.",
+  ],
+};

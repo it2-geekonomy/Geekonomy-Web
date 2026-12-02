@@ -28,3 +28,13 @@ export const Items = [
     ]
   }
 ];
+
+export const whyLocalSeoContent = {
+  label: "Why Local SEO Services",
+  heading: "Why Local SEO Matters for Atascocita Businesses",
+  intro: [
+    "When people go looking for local services, they are usually looking for a business that is convenient, reliable and able to fulfill their needs quickly. An effective local search campaign makes your business more visible when consumers are searching with a high purchase intent and makes it easier for potential customers to find, research and get in touch with you.",
+  ],
+  items: Items,
+  columns: 4 as const,
+};

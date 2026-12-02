@@ -75,3 +75,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for Businesses in Mentor, OH",
+  intro: [
+    "Effective SEO takes more than keyword stuffing. Your website must be technically crawled, relevant to search queries and organized in a way that search engines can comprehend your services and locations. Our SEO services integrate these components to boost your business’ organic reach.",
+    "No matter what kind of local service business, professional practice, retail business, contractor business, or other organization you run, we can create an SEO plan tailored to your audience and business goals.",
+  ],
+  card: Items,
+  bottom: [
+    "As a **Mentor SEO Company** they combine these services into a plan based on your company, market and search opportunities. A plan that builds a stronger natural presence to provide lasting visibility and business growth.",
+  ],
+};

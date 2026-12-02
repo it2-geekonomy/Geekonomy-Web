@@ -6,7 +6,7 @@ import { Boldtext } from "./Boldtext";
 import { SectionProps } from "@/lib/constants/Landingpagetypes";
 
 export default function CardSection({ content }: Readonly<SectionProps>) {
-  const { heading, intro, card, label, bottom, cta, flow } = content;
+  const { heading, subheading, intro, card, label, bottom, cta, flow } = content;
 
   return (
     <section id="iconcard" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -31,6 +31,12 @@ export default function CardSection({ content }: Readonly<SectionProps>) {
                 </Typography>
               ))}
             </div>
+          )}
+
+          {subheading && (
+            <Typography variant="h3" as="h3" className="leading-relaxed text-white/90 font-semibold">
+              {subheading}
+            </Typography>
           )}
         </div>
 

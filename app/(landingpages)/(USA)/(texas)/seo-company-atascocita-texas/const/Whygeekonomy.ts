@@ -43,3 +43,12 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for SEO in Atascocita?",
+  intro: [
+    "Selecting an SEO partner involves more than just working to achieve higher rankings on specific keywords or phrases. Instead, businesses should seek an SEO firm that develops a campaign strategy integrating search visibility with real-world web traffic, leads, and sustainable growth. Geekonomy merges technical SEO, local optimization, content marketing, and analytics into a result driven campaign focused on tangible business objectives.",
+  ],
+  card: WhyGeekonomyItems,
+};

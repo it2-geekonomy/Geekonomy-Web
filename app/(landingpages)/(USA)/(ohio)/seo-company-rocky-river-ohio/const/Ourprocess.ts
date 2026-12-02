@@ -35,3 +35,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our Rocky River Local SEO Process",
+  intro: [
+    "A well-rounded local SEO campaign requires a defined process. The Geekonomy process takes a systematic approach to reviewing your current online presence, identifying areas for improvement, making changes and tracking results.",
+  ],
+  steps,
+};

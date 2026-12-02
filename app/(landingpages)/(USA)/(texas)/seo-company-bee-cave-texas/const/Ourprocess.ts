@@ -35,3 +35,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our SEO Process for Bee Cave Businesses",
+  intro: [
+    "Successful SEO must begin with a wide knowledge of your website, market, competitors and customers. We follow a process to assist in finding opportunities, as well as making your website more findable through the search engines, and continually adapting your strategy.",
+  ],
+  steps,
+};

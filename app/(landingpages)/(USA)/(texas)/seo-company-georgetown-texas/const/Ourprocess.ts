@@ -49,3 +49,15 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works",
+  intro: [
+    "Great SEO is about the right process of linking research, technical optimisation, content, your local visibility and keeping track. Geekonomy has a step-by-step process that builds on each stage so that your strategy develops as your website and search data does.",
+  ],
+  steps,
+  bottom: [
+    "This formalized process helps the Georgetown seo company strategy so that it doesn’t get lost within a one-time optimization.",
+  ],
+};

@@ -35,3 +35,12 @@ export const Items = [
     ]
   },
 ];
+
+export const localBusinessContent = {
+  label: "Local Business",
+  heading: "Why Local Businesses Need More Than Basic SEO",
+  intro: [
+    "Succeeding in local search is more than just securing a few keywords. Customers research local businesses using a variety of search phrases, sources and devices, so it‘s important to ensure your online visibility communicates relevant and coherent information all the way through.",
+  ],
+  card: Items,
+};

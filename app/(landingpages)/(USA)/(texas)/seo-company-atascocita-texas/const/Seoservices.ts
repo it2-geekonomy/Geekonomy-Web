@@ -67,3 +67,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for Atascocita Businesses",
+  intro: [
+    "To attract customers searching for your business there is more to it than just a website. A comprehensive SEO campaign will boost your visibility, target the right audience, and generate more leads for inquiries and sales. As an seo services atascocita, Geekonomy customizes SEO campaigns for your business goals, competition, audience, and local area.",
+  ],
+  card: Items,
+};

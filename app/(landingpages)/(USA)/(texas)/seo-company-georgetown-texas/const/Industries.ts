@@ -36,3 +36,16 @@ export const Lists = [
     desc: "E-com and hybrid businesses should optimize: product pages, category pages, information pages, local landing pages to introduce customers at each stage of the buying cycle.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Industries We Help With SEO in Georgetown",
+  intro: [
+    "However, each industry has different needs for SEO because people search different keywords, compare companies in different ways and follow different processes before getting in touch. Geekonomy designs SEO strategies specific to an industry to make sure that your website‘s content matches your service offering and the type of customer you‘re targeting.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "Every strategy is built around your business. Geekonomy doesn‘t use one-size-fits-all models. This will ensure you develop the right SEO foundation from which to build on as your Georgetown market expands.",
+  ],
+};
