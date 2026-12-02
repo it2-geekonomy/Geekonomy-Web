@@ -7,6 +7,7 @@ import {
   DollarSign,
   Funnel,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -59,3 +60,12 @@ export const Items = [
     ]
   },
 ];
+
+export const measureContent = {
+  label: "Measure",
+  heading: "Measure What Your SEO Investment Produces",
+  intro: [
+    "Data, Customers, and ROI. SEO should facilitate quantifiable business development, not just higher search rankings. We monitor the data that demonstrates your site‘s search performance and illustrates how this visibility leads to genuine opportunities for your business in St. Joseph.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

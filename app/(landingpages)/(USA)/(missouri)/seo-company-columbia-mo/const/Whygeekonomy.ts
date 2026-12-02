@@ -10,6 +10,7 @@ import {
   Brain,
   Search,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -85,3 +86,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Columbia SEO Company That Understands Market",
+  intro: [
+    "Choosing an SEO partner is about more than hiring someone who will up your ranks. Your SEO campaign should be geared by the needs of your market, your customers, your competitors and the services you want to expand. Geekonomy combines these factors into an intensive campaign for Columbia,MO-based businesses.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

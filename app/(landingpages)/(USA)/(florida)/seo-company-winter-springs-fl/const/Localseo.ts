@@ -6,6 +6,7 @@ import {
   MapPin,
   Code
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,16 @@ export const Items = [
     ]
   }
 ];
+
+export const localSeoContent = {
+  label: "Local SEO",
+  heading: "Local SEO for Winter Springs Businesses",
+  intro: [
+    "Local search visibility enables businesses to reach consumers actively searching for products and services in their local region. An effective local SEO plan incorporates precise business details, appropriate on-site content, location indicators and a fully optimized web presence.",
+    "Geekonomy allows brands to reinforce the local signals to their relevance on geographically targeted searches. This can be made using a mix of Google Business Profile optimization, local citations, review management, location pages, local schema and location-tailored content.",
+  ],
+  card: Items,
+  bottom: [
+    "The objective of a seo company winter springs florida strategy is to establish a stable local existence that ties your website and business information to targeted searches in the markets you are currently servicing.",
+  ],
+} satisfies IconCardLayout;

@@ -6,6 +6,7 @@ import {
   Funnel,
   MapPin,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,16 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as a Palm Harbor SEO Company?",
+  intro: [
+    "Deciding on an SEO provider is deciding on a strategy that can develop in parallel with your business. Geekonomy employs a cost effective, business-oriented mix of local presence, technical SEO, content and authority building rather than any single technique.",
+    "Our approach is built around:",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Find out how Geekonomy can make your search engine marketing campaign focus solely on achieving long-lasting search results, rather than on the larger concerns of your business.",
+  ],
+} satisfies IconCardLayout;

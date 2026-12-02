@@ -1,4 +1,6 @@
 
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.png",
@@ -26,3 +28,13 @@ export const Lists = [
     desc: "B2B companies- Our focus is on commercial search intent for service pages, industry based content and relevant keywords that can draw decision makers and prospective clients.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Columbia Businesses",
+  intro: [
+    "Since each business in Colombia has unique customers, competitors, and search opportunities. Geekonomy develops search engine optimization strategies based on your industry, services, location, and objectives rather than a one-size-fits-all approach.",
+  ],
+  items: Lists,
+  columns: 3,
+} satisfies ImageCardContent;

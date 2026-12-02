@@ -6,6 +6,7 @@ import {
   FileText,
   BarChart,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,13 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Partner?",
+  intro: [
+    "How do you know you’ve found the right team to partner with? You need a partner capable of understanding how search comes into play and the SEO strategy for your business. Geekonomy utilizes a custom approach to SEO.",
+    "For SEO winter springs fl company, we take the time to research who your target audience is, what services you offer, who your competitors are and the search opportunities to put together a solid SEO plan of attack. We build our SEO strategies on a combination of local SEO, technical improvements, content enrichments, keyword analysis and conversion based suggestions depending on your needs.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;
