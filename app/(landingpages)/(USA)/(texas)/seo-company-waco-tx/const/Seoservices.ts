@@ -59,3 +59,20 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services in Waco, Texas",
+  intro: [
+    "Our SEO services will help Waco companies increase search visibility, connect with the right customers and increase more relevant leads.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description: "We help Waco businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+  bottom: [
+    "Whether it is dominating local search, or building organic proliferation, our SEO campaigns are designed around your business objectives and the customers you are looking to attract.",
+  ],
+};

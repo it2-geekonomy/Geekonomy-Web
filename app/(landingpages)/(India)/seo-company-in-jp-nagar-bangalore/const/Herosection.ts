@@ -1,19 +1,4 @@
-import { Search, TrendingUp } from "lucide-react";
-
-export const badges = [
-    {
-        icon: TrendingUp,
-        title: "+ Qualified Leads",
-        subtitle: "Calls & quote requests up",
-        position: "left-6 top-6",
-    },
-    {
-        icon: Search,
-        title: "#1 Local Visibility",
-        subtitle: "Google Search & Maps",
-        position: "bottom-6 right-6",
-    },
-];
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 
 
 export const stats = [
@@ -34,6 +19,7 @@ export const HeroKeywords =[
 ];
 
 export const heroContent = {
+  updatedDateSlug: landingPageSEO.seoJpNagar.slug,
   label: "JP Nagar SEO Agency",
   headingMain: "JP Nagar SEO Company",
   headingHighlight: "For Sustainable Online Growth for Local Businesses",
@@ -45,7 +31,6 @@ export const heroContent = {
   buttonText: "Get Free SEO Audit",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/JP-Nagar-seo.webp",
   imageAlt: "JP Nagar",
-  badges,
   stats,
   bannerText: "DATA-DRIVEN SEO THAT TURNS JP Nagar SEARCHES INTO CUSTOMERS",
   keywords: HeroKeywords,

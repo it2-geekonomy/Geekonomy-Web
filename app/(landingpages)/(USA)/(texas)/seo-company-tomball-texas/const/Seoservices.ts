@@ -43,3 +43,14 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services for Tomball Businesses",
+  intro: [
+    "Each business has unique customers, services, competitors, and standards for growth. Being an SEO company tomball Texas, Geekonomy offers a total SEO method that takes these factors into consideration to improve your web-pages’ search visibility and lead conversion rate.",
+    "We offer services across the board, from technical SEO and on-page optimization to local search, content marketing, keyword research and authority building; all of which work harmoniously to strengthen your organic presence. We work on strengthening your website‘s foundation whilst targeting the searches which are relevant to your business.",
+    "This combination aims at affording us long-term developments along with ecological optimization. Our services to search engine optimization and work with the purpose to optimize usability and the conversion rate.",
+  ],
+  card: Items,
+};

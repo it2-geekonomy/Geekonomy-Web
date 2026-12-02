@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import CTA from "@/components/Landingpage/CTA";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import FAQ from "@/components/Landingpage/FAQ";
@@ -23,27 +25,10 @@ import { ctaContent } from "./const/cta";
 import { whyGeekonomyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-17T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoStIvesUK;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company St Ives, Cornwall UK | Get Free SEO Audit",
-  description:
-    "Looking for an SEO Company St Ives, Cornwall UK? Get tailored SEO services to improve search visibility, attract qualified traffic, and generate more leads.",
-  alternates: {
-    canonical: "/seo-company-st-ives-cornwall-uk",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company St Ives, Cornwall UK | Get Free SEO Audit",
-    description:
-      "Looking for an SEO Company St Ives, Cornwall UK? Get tailored SEO services to improve search visibility, attract qualified traffic, and generate more leads.",
-    url: "https://thegeekonomy.com/seo-company-st-ives-cornwall-uk",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -55,7 +40,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company St Ives, Cornwall UK | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />

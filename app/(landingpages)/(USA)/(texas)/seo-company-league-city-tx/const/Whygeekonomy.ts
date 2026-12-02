@@ -44,3 +44,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as League City SEO Company",
+  intro: [
+    "Selecting an SEO company isn‘t just about identifying someone who can move your rankings. Your approach must be driven by your desired business outcomes, your customers, and the nature of competitive search in League City. As a **League City SEO company**, that‘s precisely what we aim to achieve.",
+  ],
+  card: WhyGeekonomyItems,
+};

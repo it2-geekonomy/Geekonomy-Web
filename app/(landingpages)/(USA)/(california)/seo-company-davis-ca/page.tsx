@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -20,27 +22,10 @@ import { ctaContent } from "./const/cta";
 import { whyGeekonomyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-04T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoDavisCA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Davis CA | Local SEO Services | Free Audit",
-  description:
-    "Looking for an SEO Company Davis CA? Get local SEO strategies designed to improve rankings, search visibility, traffic, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-davis-ca",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Davis CA | Local SEO Services | Free Audit",
-    description:
-      "Looking for an SEO Company Davis CA? Get local SEO strategies designed to improve rankings, search visibility, traffic, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-davis-ca",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -52,7 +37,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Davis CA | Local SEO Services | Free Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />

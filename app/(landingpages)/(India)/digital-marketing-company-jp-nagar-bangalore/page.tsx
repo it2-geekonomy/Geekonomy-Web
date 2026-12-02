@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import { heroContent } from "./const/Herosection";
 import CTAButton from "@/components/Landingpage/CTAbutton";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
@@ -21,27 +23,10 @@ import StepSection from "@/components/Landingpage/Stepcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
 import { industriesContent } from "./const/Industries";
 
-const PUBLISHED_DATE = "2026-09-30T08:00:00.000Z";
+const pageSEO = landingPageSEO.DMJpNagar;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing Company in JP Nagar | 100% Growth",
-  description:
-    "Grow your business with a digital marketing company in JP Nagar Bangalore offering SEO, PPC, social media, AI SEO, GEO, and lead generation.",
-  alternates: {
-    canonical: "/digital-marketing-company-jp-nagar-bangalore",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing Company in JP Nagar | 100% Growth",
-    description:
-      "Grow your business with a digital marketing company in JP Nagar Bangalore offering SEO, PPC, social media, AI SEO, GEO, and lead generation.",
-    url: "https://thegeekonomy.com/digital-marketing-company-jp-nagar-bangalore",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -52,11 +37,11 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing Company in JP Nagar | 100% Growth",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
-        />
+      />
 
       <Hero content={heroContent} />
       <CardSection content={DigiServices} />
@@ -72,7 +57,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={Measure} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-company-jp-nagar-bangalore" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="Jp_Nagar"  />
       </main>
   );

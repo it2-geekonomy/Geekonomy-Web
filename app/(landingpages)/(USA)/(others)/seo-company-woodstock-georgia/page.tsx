@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import CTA from "@/components/Landingpage/CTA";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import FAQ from "@/components/Landingpage/FAQ";
@@ -16,27 +18,10 @@ import { SeoStrategy } from "./const/Seostrategy";
 import { SeoMatters } from "./const/Seomatters";
 import { GrowBusiness } from "./const/Growbusiness";
 
-const PUBLISHED_DATE = "2026-10-27T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoWoodstockGA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in Woodstock, GA | Local SEO | Free Audit",
-  description:
-    "Get more local leads with SEO Company in Woodstock, Georgia. Improve Google rankings, increase website traffic, and attract more customers.",
-  alternates: {
-    canonical: "/seo-company-woodstock-georgia",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Woodstock, GA | Local SEO | Free Audit",
-    description:
-      "Get more local leads with SEO Company in Woodstock, Georgia. Improve Google rankings, increase website traffic, and attract more customers.",
-    url: "https://thegeekonomy.com/seo-company-woodstock-georgia",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -48,10 +33,10 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company in Woodstock, GA | Local SEO | Free Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
-        />
+      />
 
       <Hero content={heroContent} />
       <ImageCardSection content={GrowBusiness} /> 

@@ -1,39 +1,31 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import OurProcess from "./components/Ourprocess";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoResults from "./components/Seoresults";
-import SeoMatters from "./components/Seomatters";
-import WhatHolding from "./components/Whatsholding";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { seoResultsContent } from "./const/Seoresults";
+import { seoMattersContent } from "./const/Seomatters";
+import { industriesContent } from "./const/Industries";
+import { seoServicesContent } from "./const/Seoservices";
+import { ourProcessContent } from "./const/Ourprocess";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/cta";
+import { whatHoldingContent } from "./const/Whatsholding";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoFredericksburgVA;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in Fredericksburg Virginia | Get Free Audit",
-  description:
-    "Grow your business with an SEO company in Fredericksburg Virginia. Get local SEO, technical SEO, content, and lead-focused strategies from Geekonomy.",
-  alternates: {
-    canonical: "/seo-company-in-fredericksburg-virginia",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Fredericksburg Virginia | Get Free Audit",
-    description:
-      "Grow your business with an SEO company in Fredericksburg Virginia. Get local SEO, technical SEO, content, and lead-focused strategies from Geekonomy.",
-    url: "https://thegeekonomy.com/seo-company-in-fredericksburg-virginia",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -44,25 +36,26 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company in Fredericksburg Virginia | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <SeoResults/>
-      <SeoMatters/>
-      <Industries/>
-      <SeoServices/>
-      <OurProcess/>
-      <WhyGeekonomy/>
-      <CTA/>
-      <WhatHolding/>
-      <FAQ /> 
-      <LandingPageForm landingPageSlug="seo-company-in-fredericksburg-virginia" />
+      <Hero content={heroContent} />
+      <CardSection content={seoResultsContent} />
+      <CardSection content={seoMattersContent} />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={seoServicesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={ourProcessContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whatHoldingContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="fredericksburg" />
-      <LocationList region="virginia" HidecurrentSlug="seo-company-in-fredericksburg-virginia"/>
+      <LocationList region="virginia" HidecurrentSlug={pageSEO.slug}/>
       </main>
   );
 }

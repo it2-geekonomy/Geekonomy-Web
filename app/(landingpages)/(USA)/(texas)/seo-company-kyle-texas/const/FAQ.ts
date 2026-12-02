@@ -32,3 +32,9 @@ export const faqs = [
     a: ["A location dedicated SEO strategy can help businesses adapt to the search habits and Competition of their prospective Market. Geekonomy integrates local Search Engine Optimization with wider organic optimization to create a strategy that is based upon your business objectives and target customer base."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Kyle, TX",
+  faqs,
+};

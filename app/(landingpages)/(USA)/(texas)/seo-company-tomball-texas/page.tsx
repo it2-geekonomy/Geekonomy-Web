@@ -1,43 +1,34 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import ServingNearby from "./components/Nearby";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import SeoCampaign from "./components/Seocampaign";
-import SeoStrategy from "./components/Seostrategy";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { builtAroundContent } from "./const/Builtaround";
+import { nearbyContent } from "./const/Nearby";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { seoCampaignContent } from "./const/Seocampaign";
+import { ourProcessContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/cta";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { industriesContent } from "./const/Industries";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-10-01T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoTomballTX;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Tomball Texas | Local SEO | Get Free Audit",
-  description:
-    "Grow your local visibility with a Tomball SEO company Texas offering local SEO, technical SEO, content, and strategies to generate qualified leads.",
-  alternates: {
-    canonical: "/seo-company-tomball-texas",
-  },
-  keywords: ["seo company tomball tx",
-    "tomball seo company",
-  ],
-  openGraph: {
-    type: "article",
-    title: "SEO Company Tomball Texas | Local SEO | Get Free Audit",
-    description:
-      "Grow your local visibility with a Tomball SEO company Texas offering local SEO, technical SEO, content, and strategies to generate qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-tomball-texas",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -48,27 +39,28 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Tomball Texas | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-
-      <Hero /> 
-      <BuiltAround/>  
-      <ServingNearby/>
-      <SeoServices /> 
-      <SeoStrategy /> 
-      <SeoCampaign/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <Industries/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-tomball-texas" />
+      <Hero content={heroContent} />
+      <ImageContent content={builtAroundContent} />
+      <ServingNearby content={nearbyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <CardSection content={seoStrategyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoCampaignContent} />
+      <StepSection content={ourProcessContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <ImageCardSection content={industriesContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="tomball" />
-      <LocationList region="texas" HidecurrentSlug="seo-company-tomball-texas"/>
+      <LocationList region="texas" HidecurrentSlug={pageSEO.slug}/>
       </main>
   );
 }

@@ -1,19 +1,5 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 
-export const badges = [
-    {
-        icon: TrendingUp,
-        title: "+ Qualified Leads",
-        subtitle: "Calls & quote requests up",
-        position: "left-6 top-6",
-    },
-    {
-        icon: Search,
-        title: "#1 Local Visibility",
-        subtitle: "Google Search & Maps",
-        position: "bottom-6 right-6",
-    },
-];
 
 
 export const stats = [
@@ -34,6 +20,7 @@ export const HeroKeywords =[
 ];
 
 export const heroContent = {
+  updatedDateSlug: landingPageSEO.DMGhaziabad.slug,
   label: "Ghaziabad Digital Marketing Agency",
   headingMain: "Digital Marketing Company in Ghaziabad",
   headingHighlight: "That Drives Real Business Growth",
@@ -44,7 +31,6 @@ export const heroContent = {
   buttonText: "Get a Free Digital Marketing Strategy",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/heroGhaziabad.png",
   imageAlt: "Digital Marketing Company in Ghaziabad",
-  badges,
   stats,
   bannerText: "Full-Funnel growth across every customer touchpoint",
   keywords: HeroKeywords,

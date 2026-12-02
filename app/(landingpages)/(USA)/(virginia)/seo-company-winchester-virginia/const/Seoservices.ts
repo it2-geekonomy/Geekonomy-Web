@@ -3,12 +3,7 @@ import {
   Settings,
   FileText,
   Link,
-  Funnel,
-  ALargeSmall,
-  CircleUser,
   StickyNote,
-  Search,
-  ShoppingCart,
 } from "lucide-react";
 
 export const Items = [
@@ -48,3 +43,20 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for Winchester, VA Businesses",
+  intro: [
+    "To be considered a strong SEO strategy, a website requires more than strategic keywords. It must also communicate the nature of your company to search engines while creating trust so visitors will locate, contact and transact with you. Geekonomy merges a number of SEO services to establish a stronger organic presence for businesses in search of customers around Winchester, VA.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description: "We help Winchester businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+  bottom: [
+    "These activities collectively form a unified search strategy, rather than unrelated, departmental activities. Whether you are looking for a local search visibility strategy or an overall organic growth plan, Geekonomy can develop a solution tailored to your business and target audience.",
+  ],
+};

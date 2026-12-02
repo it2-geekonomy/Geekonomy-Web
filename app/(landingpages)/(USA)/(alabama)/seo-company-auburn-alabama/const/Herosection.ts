@@ -1,19 +1,5 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 
-export const badges = [
-    {
-        icon: TrendingUp,
-        title: "+ Qualified Leads",
-        subtitle: "Calls & quote requests up",
-        position: "left-6 top-6",
-    },
-    {
-        icon: Search,
-        title: "#1 Local Visibility",
-        subtitle: "Google Search & Maps",
-        position: "bottom-6 right-6",
-    },
-];
 
 
 export const stats = [
@@ -35,6 +21,7 @@ export const HeroKeywords =[
 ];
 
 export const heroContent = {
+  updatedDateSlug: landingPageSEO.seoAuburnAL.slug,
   label: "Auburn SEO Agency",
   headingMain: "Auburn SEO Company",
   headingHighlight: "Helping Local Businesses Get More Customers",
@@ -46,7 +33,6 @@ export const heroContent = {
   buttonText: "Get Free SEO Audit",
   image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/Auburn.webp",
   imageAlt: "Auburn SEO Company",
-  badges,
   stats,
   bannerText: "DATA-DRIVEN SEO THAT TURNS Auburn SEARCHES INTO CUSTOMERS",
   keywords: HeroKeywords,

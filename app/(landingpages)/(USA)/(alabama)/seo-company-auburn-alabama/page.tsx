@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
 import StepSection from "@/components/Landingpage/Stepcardlayout";
@@ -25,27 +27,10 @@ import { ctaContent } from "./const/cta";
 import { whyGeekonomyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-10-09T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoAuburnAL;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Auburn AL | Local SEO | Get Free Audit",
-  description:
-    "Looking for an SEO company in Auburn Alabama? Geekonomy helps Auburn businesses improve rankings, attract local customers, and generate more leads.",
-  alternates: {
-    canonical: "/seo-company-auburn-alabama",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Auburn AL | Local SEO | Get Free Audit",
-    description:
-      "Looking for an SEO company in Auburn Alabama? Geekonomy helps Auburn businesses improve rankings, attract local customers, and generate more leads.",
-    url: "https://thegeekonomy.com/seo-company-auburn-alabama",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -57,7 +42,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Auburn AL | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />

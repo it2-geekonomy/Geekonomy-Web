@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import CTA from "@/components/Landingpage/CTA";
 import CTAButton from "@/components/Landingpage/CTAbutton";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
@@ -19,27 +21,10 @@ import { SeoStrategy } from "./const/Seostrategy";
 import { LocalSeo } from "./const/Localseo";
 import { SeoLeads } from "./const/Leads";
 
-const PUBLISHED_DATE = "2026-10-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoRedmondWA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Redmond WA | Get Free SEO Audit",
-  description:
-    "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
-  alternates: {
-    canonical: "/seo-company-redmond-washington",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Redmond WA | Get Free SEO Audit",
-    description:
-      "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
-    url: "https://thegeekonomy.com/seo-company-redmond-washington",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -51,10 +36,10 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Redmond WA | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
-        />
+      />
 
       <Hero content={heroContent} />
       <ImageCardSection content={SeoStrategy} /> 

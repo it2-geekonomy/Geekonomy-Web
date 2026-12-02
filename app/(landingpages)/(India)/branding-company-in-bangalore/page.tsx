@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import CTA from "@/components/Landingpage/CTA";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import FAQ from "@/components/Landingpage/FAQ";
@@ -22,27 +24,10 @@ import { whenHireContent } from "./const/Whenhire";
 import { faqContent } from "./const/FAQ";
 import { ctaContent } from "./const/cta";
 
-const PUBLISHED_DATE = "2026-09-03T08:00:00.000Z";
+const pageSEO = landingPageSEO.brandingInBangalore;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "Branding Company in Bangalore | Free Branding Strategy",
-  description:
-    "Build a stronger brand with a branding company in Bangalore offering strategy, identity, positioning, and creative branding services for growing businesses.",
-  alternates: {
-    canonical: "/branding-company-in-bangalore",
-  },
-  openGraph: {
-    type: "article",
-    title: "Branding Company in Bangalore | Free Branding Strategy",
-    description:
-      "Build a stronger brand with a branding company in Bangalore offering strategy, identity, positioning, and creative branding services for growing businesses.",
-    url: "https://thegeekonomy.com/branding-company-in-bangalore",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -54,7 +39,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "Branding Company in Bangalore | Free Branding Strategy",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />

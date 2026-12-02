@@ -20,3 +20,17 @@ export const Items = [
     desc: "Local search is not just about the organic rankings. Your potential customers can find you through Google Maps, local listings, reviews and other search elements, all of which we take into account to provide a more comprehensive local search strategy.",
   },
 ]
+
+export const localSeoContent = {
+  label: "Local SEO Services",
+  heading: "Why Waco Businesses Need a Local SEO Strategy",
+  intro: [
+    "Your presence when people make a service search in Waco means you are there when someone is 020ready to compare 020 and call, request a quote, or get directions on the way to the business.",
+    "Local SEO targets these high intent searches. We make sure your business gets found for the keywords, services, and locations that matter for your customers, rather than just general broad keyword based searches.",
+  ],
+  items: Items,
+  columns: 4 as const,
+  bottom: [
+    "Geekonomy is the most qualified SEO Waco TX has available to them, simply because they take a strategic approach rather than just increasing the points, keywords, and traffic to a web site.",
+  ],
+};

@@ -1,7 +1,8 @@
-import { Search, TrendingUp } from "lucide-react";
+import { landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import type { HeroContent } from "@/lib/constants/Landingpagetypes";
 
 export const heroContent: HeroContent = {
+  updatedDateSlug: landingPageSEO.brandingInBangalore.slug,
   label: "Bangalore Branding Agency",
   headingMain: "Bangalore Branding Company",
   headingHighlight: "That Builds Brands People Remember",
@@ -14,20 +15,6 @@ export const heroContent: HeroContent = {
   image:
     "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/bangalorehcity.png",
   imageAlt: "Bangalore city",
-  badges: [
-    {
-      icon: TrendingUp,
-      title: "+ Qualified Leads",
-      subtitle: "Calls & quote requests up",
-      position: "left-6 top-6",
-    },
-    {
-      icon: Search,
-      title: "#1 Local Visibility",
-      subtitle: "Google Search & Maps",
-      position: "bottom-6 right-6",
-    },
-  ],
   stats: [
     { value: "50+", label: "Brands Built for Growth" },
     { value: "Strategy → Identity", label: "From Positioning to Recognition" },
