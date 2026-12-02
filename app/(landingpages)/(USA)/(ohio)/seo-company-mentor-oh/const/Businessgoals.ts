@@ -43,3 +43,15 @@ export const Items = [
     ]
   },
 ];
+
+export const businessGoalsContent = {
+  label: "Business Goals",
+  heading: "SEO Services Built Around Your Business Goals",
+  intro: [
+    "SEO needs to be aligned to your wider business goals and not just driving more traffic to your website. We work to make the link between search visibility and the behaviours that matter to your business – more enquiries, more customers in your local area, or raising awareness of your services and offerings.",
+  ],
+  card: Items,
+  bottom: [
+    "Attached is a situation and business goal, by following those can help to associate SEO activities with measurable business goals to plan processes that aim on getting targeted visitors and using search visibility to convert the opportunity.",
+  ],
+};

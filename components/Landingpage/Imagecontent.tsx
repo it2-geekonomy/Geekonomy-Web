@@ -4,7 +4,7 @@ import { Boldtext } from "./Boldtext";
 import type { ImageContentProps } from "@/lib/constants/Landingpagetypes";
 
 export default function ImageContent({ content }: Readonly<ImageContentProps>) {
-  const { label, heading, intro, bullets, cards, flow, image, imageAlt } = content;
+  const { label, heading, intro, bulletIntro, bullets, cards, flow, bottom, image, imageAlt } = content;
   const cardColumns =
     cards?.length === 2
       ? "md:grid-cols-2"
@@ -37,16 +37,23 @@ export default function ImageContent({ content }: Readonly<ImageContentProps>) {
             </div>
 
             {!!bullets?.length && (
-              <ul className="flex w-full flex-col gap-4 pt-1 pl-5 text-left">
-                {bullets.map((bullet) => (
-                  <li key={bullet} className="flex gap-4">
-                    <span className="mt-2.5 inline-block size-2.5 shrink-0 rounded-full bg-[#69AE44]" />
-                    <Typography variant="body-xl" className="leading-relaxed text-white/90">
-                      {Boldtext(bullet)}
-                    </Typography>
-                  </li>
-                ))}
-              </ul>
+              <div className="flex w-full flex-col gap-4">
+                {bulletIntro && (
+                  <Typography variant="body-xl" className="leading-relaxed text-white/90">
+                    {Boldtext(bulletIntro)}
+                  </Typography>
+                )}
+                <ul className="flex w-full flex-col gap-4 pl-5 text-left">
+                  {bullets.map((bullet) => (
+                    <li key={bullet} className="flex gap-4">
+                      <span className="mt-2.5 inline-block size-2.5 shrink-0 rounded-full bg-[#69AE44]" />
+                      <Typography variant="body-xl" className="leading-relaxed text-white/90">
+                        {Boldtext(bullet)}
+                      </Typography>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             )}
           </div>
 
@@ -115,6 +122,16 @@ export default function ImageContent({ content }: Readonly<ImageContentProps>) {
                 </div>
               ))}
             </div>
+          </div>
+        )}
+
+        {!!bottom?.length && (
+          <div className="mt-7 flex w-full flex-col gap-4">
+            {bottom.map((paragraph, i) => (
+              <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
+                {Boldtext(paragraph)}
+              </Typography>
+            ))}
           </div>
         )}
       </div>

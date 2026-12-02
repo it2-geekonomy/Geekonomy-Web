@@ -43,3 +43,22 @@ export const Items = [
     ]
   }
 ];
+
+export const localSearchContent = {
+  label: "Local SEO Services",
+  heading: "Local SEO That Connects You With Customers in Mentor",
+  intro: [
+    "Local search is the means by which local searches for a business, service or product are connected to the relevant business. Local SEO levels the playing field by providing an effective means for your potential customers in the Mentor, Ohio, area to find your business.",
+    "Local SEO Expert UK As a local seo agency in Mentor OH, we excel in creating local search signals that link your business to pertinent searches like Optimizing your website, Google Business Profile, location info and all other local business listings.",
+  ],
+  card: Items,
+  bottom: [
+    "Using targeted local SEO tactics, your company can increase its exposure in Google Search and local listings, increasing the likelihood of customers in Mentor coming across your information.",
+  ],
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Mentor, Ohio businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy. From local SEO and content optimization to improving rankings and driving qualified traffic, we guide your business toward stronger online visibility and steady growth.",
+    buttonText: "Get a Free Plan",
+  },
+};

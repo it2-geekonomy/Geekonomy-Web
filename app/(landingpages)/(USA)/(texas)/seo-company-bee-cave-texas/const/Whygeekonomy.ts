@@ -51,3 +51,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy for SEO",
+  intro: [
+    "Selecting the right SEO partner is not just about finding someone who can get you on the first page of the search engines, it‘s about making the connection between your search visibility, your website, your customers and your core business objectives.",
+    "Geoknomy adopts a pragmatic, data-driven SEO strategy aimed at creating sustainable organic visibility.",
+  ],
+  card: WhyGeekonomyItems,
+};

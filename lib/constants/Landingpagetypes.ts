@@ -80,6 +80,7 @@ export interface CTACard {
 export interface IconCardLayout {
   label: string;
   heading: string;
+  subheading?: string;
   intro?: string[];
   flow?: string[];
   card: CardContent[];
@@ -124,9 +125,11 @@ export interface ImageContentList {
   label: string;
   heading: string;
   intro: string[];
+  bulletIntro?: string;
   bullets?: string[];
   cards?: CardContent[];
   flow?: string[];
+  bottom?: string[];
   image: string;
   imageAlt: string;
 }

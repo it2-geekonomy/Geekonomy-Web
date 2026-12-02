@@ -67,3 +67,15 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "What Our Mentor SEO Strategy Focuses On",
+  intro: [
+    "The key to any good SEO is to know how your customers search and what they are looking for. Rather than the generic approach that you often see companies taking, here, we will think about the search factors that are most relevant to your site, services, and target market.",
+  ],
+  card: Items,
+  bottom: [
+    "This way a Mentor SEO Company strategy can still take into account the elements of importance to your business and at the same time, lay down the groundwork needed for sustained, long-term organic search visibility.",
+  ],
+};

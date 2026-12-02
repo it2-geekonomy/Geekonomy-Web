@@ -59,3 +59,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "Our Atascocita SEO Strategy",
+  intro: [
+    "Every business has a unique set of goals, customers, offerings, and competitive pressures. Geekonomy takes those into consideration and creates a custom, comprehensive SEO plan, rather than applying the exact same solution to everyone. We use a combination of the technical side, key phrases, content, local search optimization, and continued analysis to strengthen the foundation.",
+  ],
+  card: Items,
+};

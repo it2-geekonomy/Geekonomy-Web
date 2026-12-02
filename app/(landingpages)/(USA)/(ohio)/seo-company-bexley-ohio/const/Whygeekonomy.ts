@@ -51,3 +51,12 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Bexley Ohio SEO Partner?",
+  intro: [
+    "Selecting the appropriate SEO service company can have a huge impact on the success of your website in terms of bringing targeted search traffic and converting visitors to prospects. Geekonomy blends local SEO knowledge, website optimization, content strategy and conversion optimization elements to formulate an approach to suit your needs.",
+  ],
+  card: WhyGeekonomyItems,
+};

@@ -15,3 +15,14 @@ export const Lists = [
       desc: "SEO is a marathon, not a sprint. In place of the promised quick wins, Geekonomy strives for the way to new technology improvements, for the offering of its own-content, relative optimization and an unending investigation.",
     },
   ];
+
+export const whyNeedSeoContent = {
+  label: "Why Need SEO",
+  heading: "Why Businesses in Fresno Need SEO Company",
+  intro: [
+    "Local businesses face stiff competition for visibility on search engines, maps, directories and more. An effective local SEO campaign enables your business to develop a stronger foothold in areas where potential customers are searching for what you offer.",
+    "However, rather than a short-term “project” with a rigid scope of work, Geekonomy is helping you ‘develop an ongoing process of improvement in your website, content, local market visibility and position in the search results’.",
+  ],
+  items: Lists,
+  columns: 3 as const,
+};

@@ -51,3 +51,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Complete SEO Services for Fresno, TX Businesses",
+  intro: [
+    "A broad online presence is essential to building your audience. Geekonomy considers everything: your website, your content, how it all performs technically, local exposure and your total search approach. Every aspect reinforces the other.",
+  ],
+  card: Items,
+};

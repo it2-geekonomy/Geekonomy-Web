@@ -1,39 +1,32 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoStrategy from "./components/Seostrategy";
-import GrowBusiness from "./components/Growbusiness";
-import OurProcess from "./components/Ourprocess";
-import WhyNeedSeo from "./components/Whyneedseo";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { growBusinessContent } from "./const/Growbusiness";
+import { seoServicesContent } from "./const/Seoservices";
+import { whyNeedSeoContent } from "./const/Whyneedseo";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { ourProcessContent } from "./const/Ourprocess";
+import { industriesContent } from "./const/Industries";
+import { ctaContent } from "./const/cta";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-10-01T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoFresnoTX;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Fresno TX | Local SEO | Get Free SEO Audit",
-  description:
-    "Looking for an SEO company in Fresno Texas? Geekonomy helps local businesses grow Google visibility, attract qualified traffic, and generate leads.",
-  alternates: {
-    canonical: "/seo-company-fresno-texas",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Fresno TX | Local SEO | Get Free SEO Audit",
-    description:
-      "Looking for an SEO company in Fresno Texas? Geekonomy helps local businesses grow Google visibility, attract qualified traffic, and generate leads.",
-    url: "https://thegeekonomy.com/seo-company-fresno-texas",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -44,25 +37,26 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Fresno TX | Local SEO | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero />
-      <GrowBusiness/> 
-      <SeoServices/>
-      <WhyNeedSeo/>
-      <SeoStrategy/> 
-      <OurProcess/>
-      <Industries/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ /> 
-      <LandingPageForm landingPageSlug="seo-company-fresno-texas" />
+      <Hero content={heroContent} />
+      <ImageContent content={growBusinessContent} />
+      <CardSection content={seoServicesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ImageCardSection content={whyNeedSeoContent} />
+      <CardSection content={seoStrategyContent} />
+      <StepSection content={ourProcessContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="fresno" />
-      <LocationList region="texas" HidecurrentSlug="seo-company-fresno-texas"/>
-      </main>
+      <LocationList region="texas" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

@@ -24,3 +24,9 @@ export const faqs = [
     a: ["Seek an SEO agency that knows your business and goals, communicates well in explaining its strategy, delivers honest reporting, and targets the right search opportunities without making impossible promises. It may also be useful to know what kind of services and ongoing attention are part of the SEO deal."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Mentor, OH",
+  faqs,
+};
