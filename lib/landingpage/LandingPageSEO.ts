@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { landingPageSEOPart2 } from "./LandingPageSEOData";
 
 type LandingPageSEO = {
   slug: string;
@@ -201,126 +202,7 @@ export const landingPageSEO = {
       "Looking for an SEO company in Moreno Valley, California? Geekonomy helps local businesses improve Google visibility, attract leads, and grow online.",
     publishedDate: "2026-10-23T08:00:00.000Z",
   },
-  seoMentorOH: {
-    slug: "seo-company-mentor-oh",
-    title: "SEO Company Mentor OH | Local SEO Services | Get Free Audit",
-    description:
-      "Get expert SEO services in Mentor, OH to improve local visibility, attract qualified traffic, and generate more leads for your business.",
-    publishedDate: "2026-09-18T08:00:00.000Z",
-  },
-  seoMurrietaCA: {
-    slug: "seo-company-murrieta-ca",
-    title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-    description:
-      "Choose an SEO Company Murrieta CA businesses trust for local visibility, qualified traffic, leads, and sustainable organic growth.",
-    publishedDate: "2026-09-08T08:00:00.000Z",
-  },
-  seoOrangeBeachAL: {
-    slug: "seo-company-orange-beach-al",
-    title: "SEO Company Orange Beach AL | Local SEO | Free SEO Audit",
-    description:
-      "Looking for an SEO company in Orange Beach Alabama? Geekonomy helps local businesses improve Google rankings, Maps visibility, traffic, and leads.",
-    publishedDate: "2026-09-11T08:00:00.000Z",
-  },
-  seoPoolerGA: {
-    slug: "seo-company-pooler-georgia",
-    title: "SEO Company Pooler GA | Local SEO | Get Free Audit",
-    description:
-      "Grow your business with a Pooler SEO Georgia company offering local SEO, technical SEO, content, and strategies built to increase visibility and leads.",
-    publishedDate: "2026-10-10T08:00:00.000Z",
-  },
-  seoRedmondWA: {
-    slug: "seo-company-redmond-washington",
-    title: "SEO Company Redmond WA | Get Free SEO Audit",
-    description:
-      "Grow your Redmond, Washington business with Geekonomy, a results-driven SEO company offering local SEO, technical SEO, and lead-focused strategies.",
-    publishedDate: "2026-10-24T08:00:00.000Z",
-  },
-  seoRockyRiverOH: {
-    slug: "seo-company-rocky-river-ohio",
-    title: "SEO Company Rocky River Ohio | Get Free SEO Audit",
-    description:
-      "Grow local visibility and generate more leads with a local SEO company in Rocky River Ohio. Get a customized SEO strategy from Geekonomy.",
-    publishedDate: "2026-09-25T08:00:00.000Z",
-  },
-  seoSecanePA: {
-    slug: "seo-company-secane-pennsylvania",
-    title: "SEO Company in Secane PA | Local SEO | Get Free Audit",
-    description:
-      "Grow your Secane business with expert local SEO. Geekonomy helps businesses improve Google visibility, attract local customers, and generate leads.",
-    publishedDate: "2026-10-26T08:00:00.000Z",
-  },
-  seoStIvesUK: {
-    slug: "seo-company-st-ives-cornwall-uk",
-    title: "SEO Company St Ives, Cornwall UK | Get Free SEO Audit",
-    description:
-      "Looking for an SEO Company St Ives, Cornwall UK? Get tailored SEO services to improve search visibility, attract qualified traffic, and generate more leads.",
-    publishedDate: "2026-09-17T08:00:00.000Z",
-  },
-  seoWoodstockGA: {
-    slug: "seo-company-woodstock-georgia",
-    title: "SEO Company in Woodstock, GA | Local SEO | Free Audit",
-    description:
-      "Get more local leads with SEO Company in Woodstock, Georgia. Improve Google rankings, increase website traffic, and attract more customers.",
-    publishedDate: "2026-10-27T08:00:00.000Z",
-  },
-  seoWinchesterVA: {
-    slug: "seo-company-winchester-virginia",
-    title: "SEO Company Winchester VA | Local SEO | Get Free Audit",
-    description:
-      "Get expert SEO services in Winchester, Virginia to improve local visibility, attract qualified traffic, and generate more leads from Google.",
-    publishedDate: "2026-09-18T08:00:00.000Z",
-  },
-  seoTomballTX: {
-    slug: "seo-company-tomball-texas",
-    title: "SEO Company Tomball Texas | Local SEO | Get Free Audit",
-    description:
-      "Grow your local visibility with a Tomball SEO company Texas offering local SEO, technical SEO, content, and strategies to generate qualified leads.",
-    publishedDate: "2026-10-01T08:00:00.000Z",
-    keywords: ["seo company tomball tx", "tomball seo company"],
-  },
-  seoLeagueCityTX: {
-    slug: "seo-company-league-city-tx",
-    title: "SEO Company League City TX | Local SEO | Free SEO Audit",
-    description:
-      "Expert SEO services from a trusted SEO company in League City Texas. Improve local visibility, attract qualified leads, and grow your business.",
-    publishedDate: "2026-09-10T08:00:00.000Z",
-  },
-  seoWacoTX: {
-    slug: "seo-company-waco-tx",
-    title: "SEO Company Waco TX | Local SEO | Get Free SEO Audit",
-    description:
-      "Get expert SEO services in Waco, Texas to improve search visibility, attract qualified traffic, and generate more leads for your business.",
-    publishedDate: "2026-09-10T08:00:00.000Z",
-  },
-  seoFredericksburgVA: {
-    slug: "seo-company-in-fredericksburg-virginia",
-    title: "SEO Company in Fredericksburg Virginia | Get Free Audit",
-    description:
-      "Grow your business with an SEO company in Fredericksburg Virginia. Get local SEO, technical SEO, content, and lead-focused strategies from Geekonomy.",
-    publishedDate: "2026-09-24T08:00:00.000Z",
-  },
-  seoFresnoTX: {
-    slug: "seo-company-fresno-texas",
-    title: "SEO Company Fresno TX | Local SEO | Get Free SEO Audit",
-    description:
-      "Looking for an SEO company in Fresno Texas? Geekonomy helps local businesses grow Google visibility, attract qualified traffic, and generate leads.",
-    publishedDate: "2026-10-01T08:00:00.000Z",
-  },
-  seoGeorgetownTX: {
-    slug: "seo-company-georgetown-texas",
-    title: "SEO Company Georgetown Tx | Local SEO | Get Free Audit",
-    description:
-      "Grow your business with a Georgetown Texas SEO company focused on local rankings, qualified traffic, leads, and sustainable organic growth.",
-    publishedDate: "2026-09-25T08:00:00.000Z",
-  },
-  seoYorbaLindaCA: {
-    slug: "seo-company-yorba-linda-ca",
-    title: "SEO Company Yorba Linda CA | Local SEO | Get Free Audit",
-    description:
-      "Choose an SEO Company Yorba Linda California businesses trust to improve local rankings, attract qualified traffic, and generate more leads.",
-    publishedDate: "2026-09-15T08:00:00.000Z",
-  },
+  ...landingPageSEOPart2,
 } as const satisfies Record<string, LandingPageSEO>;
 
 export function createLandingPageMetadata(page: LandingPageSEO): Metadata {

@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -40,3 +42,13 @@ export const Lists = [
     desc: "Local SEO is useful for businesses who want to promote their products or services to local customers or customers in a certain area. This can be effective for example for a restaurant chain wanting to find customers in different regions.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Industries We Help With SEO",
+  intro: [
+    "Industries vary on customer, search habit, competition, conversion and other attributes. Geekonomy aligns the SEO approach for each business rather than implementing a universal solution.",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;

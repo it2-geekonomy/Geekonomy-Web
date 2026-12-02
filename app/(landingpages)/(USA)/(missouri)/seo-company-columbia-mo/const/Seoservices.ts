@@ -5,6 +5,7 @@ import {
   Link,
   StickyNote,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -43,3 +44,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for Columbia, MO Businesses",
+  intro: [
+    "An effective SEO campaign will drive targeted traffic to your website; targeted traffic being people who are searching for what you offer. Geekonomy integrates local and organic SEO to increase the visibility of your business on the searches that matter most to your business in Columbia, MO.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

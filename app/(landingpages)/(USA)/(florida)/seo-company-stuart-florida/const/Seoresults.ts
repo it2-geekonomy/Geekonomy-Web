@@ -6,6 +6,7 @@ import {
   Percent,
   Building2,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,15 @@ export const Items = [
     ]
   }
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Measure the Results of Your SEO Investment",
+  intro: [
+    "Any worthwhile SEO campaign will be judged on valuable metrics rather than basic ranking of keywords. Geekonomy monitors a series of metrics to determine the effectiveness of search visibility, engaging traffic and potential lead creation.",
+  ],
+  card: Items,
+  bottom: [
+    "By analyzing these metrics jointly, companies can identify which SEO efforts are leading to visibility and making customers more likely to find them, and where further work is required.",
+  ],
+} satisfies IconCardLayout;

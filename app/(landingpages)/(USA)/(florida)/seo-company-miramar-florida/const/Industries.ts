@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -35,3 +37,13 @@ export const Lists = [
     desc: "B2B Businesses They can employ SEO to reach prospects that are searching for solutions, services, vendors, and industry-related information.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Industries We Help With SEO in Miramar",
+  intro: [
+    "Industries differ in customers, search habits and competition; however, Geekonomy‘s SEO effort is based on the services, audiences and objectives of the business rather than around a generic formula.",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;

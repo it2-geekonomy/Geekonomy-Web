@@ -8,6 +8,7 @@ import {
   ClipboardCheck,
   ALargeSmall,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -67,3 +68,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services We Provide",
+  intro: [
+    "SEO isn‘t just about optimizing a handful of pages to appear prominently in the search results. Geekonomy takes a comprehensive approach to SEO that blends all the necessary techniques to create a much more powerful online presence and lasting market position for your Palm Harbor business.",
+  ],
+  card: Items,
+  bottom: [
+    "Your **Palm Harbor SEO company** uses one integrated approach to develop a plan specifically tailored to your website, competitors, industry, and business objectives, instead of offering you a one size fits all Palm Harbor SEO package.",
+  ],
+} satisfies IconCardLayout;

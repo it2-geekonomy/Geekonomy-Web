@@ -7,6 +7,7 @@ import {
   DollarSign,
   Funnel,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -66,3 +67,15 @@ export const Items = [
     ]
   },
 ];
+
+export const metricsContent = {
+  label: "Metrics",
+  heading: "Track the SEO Metrics That Matter",
+  intro: [
+    "Measuring SEO success should be based on the results that are relevant to your business, not rankings. Geekonomy measures the key metrics that will allow you to understand how your website is performing for Columbia, MO and identify areas for improvement.",
+  ],
+  card: Items,
+  bottom: [
+    "From here we can keep track of how the metrics relate back to your targets and continually improve your SEO by directing resources to the areas of most opportunity.",
+  ],
+} satisfies IconCardLayout;

@@ -5,6 +5,7 @@ import {
   Target,
   BarChart3,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -43,3 +44,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoResultsContent = {
+  label: "SEO Measurable Growth",
+  heading: "SEO Company in Miramar Florida Focused on Measurable Growth",
+  intro: [
+    "Search engine optimization ought to be in service of real goals of business, and not simply helping to rank higher. Geekonomy links search optimization with metrics that allow you to see if your site is truly more exposed, and it is appearing to the people that make a difference.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

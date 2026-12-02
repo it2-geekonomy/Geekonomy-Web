@@ -4,6 +4,7 @@ import {
   FileText,
   Link,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for St. Joseph Businesses",
+  intro: [
+    "Your customers are already searching for what you offer online. Our SEO services are how you get found when they do. We get you found in Google maps, the local results as well as the traditional organic listings.",
+  ],
+  card: Items,
+  bottom: [
+    "As a St. Joseph SEO Company, Geekonomy offers these services in a unified approach that will increase your local visibility and bring quality targeted traffic to your site.",
+  ],
+} satisfies IconCardLayout;

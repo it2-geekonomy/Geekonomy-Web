@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -20,3 +22,16 @@ export const Lists = [
     desc: "Any companies that are service based and seek inquiries, appointments, calls, or consultants can create full pages for their most valuable services and build pages that hit the ‘buyer intent’ category.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies for Different Winter Springs Industries",
+  intro: [
+    "Various industries lure customers based on the type of searching they do. An effective SEO campaign must mirror the services you sell, the specific questions your customers are asking and the specific locations you service. Geekonomy can create campaigns that are versatile enough to fit a broad spectrum of industry types.",
+  ],
+  bottom: [
+    "Winter Springs seo company can not be the same for all types of industry instead it can be designed according to the competition in the industry.",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;

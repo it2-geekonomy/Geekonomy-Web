@@ -8,6 +8,7 @@ import {
   Eye,
   ScanSearch,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -75,3 +76,18 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A Columbia-Focused SEO Strategy",
+  intro: [
+    "Achieving ranking in Columbia, MO is not a matter of ticking off an SEO checklist. The prospective customer searches for keywords based on what we offer, where we offer it, and the intent to buy. Geekonomy creates SEO campaigns by delving into local search patterns to push your business into views that turn into leads.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Columbia businesses build a stronger online presence with SEO strategies tailored to their goals. From improving search rankings to attracting local customers, we guide you toward better visibility, more qualified traffic, and steady business growth.",
+    buttonText: "Get a Free Plan",
+  },
+} satisfies IconCardLayout;
