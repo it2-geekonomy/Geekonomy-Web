@@ -1,43 +1,34 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoMetrics from "./components/Seometrics";
-import SeoStrategy from "./components/Seostrategy";
-import WhyNeedSeo from "./components/Whyneedseo";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import TextSection from "@/components/Landingpage/Textsection";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { builtAroundContent } from "./const/Builtaround";
+import { ctaContent } from "./const/CTA";
+import { faqContent } from "./const/FAQ";
+import { heroContent } from "./const/Herosection";
+import { industriesContent } from "./const/Industries";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoMetricsContent } from "./const/Seometrics";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { whyNeedSeoContent } from "./const/Whyneedseo";
 
-const PUBLISHED_DATE = "2026-10-01T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoCasselberryFL;
+const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = {
-  title: "SEO Company Casselberry FL | Local SEO | Get Free Audit",
-  description:
-    "Grow your local visibility with a Casselberry SEO company Florida offering local SEO, technical SEO, content, and lead-focused strategies.",
-  alternates: {
-    canonical: "/seo-company-casselberry-florida",
-  },
-  keywords: ["seo company casselberry fl",
-    "casselberry seo company",
-  ],
-  openGraph: {
-    type: "article",
-    title: "SEO Company Casselberry FL | Local SEO | Get Free Audit",
-    description:
-      "Grow your local visibility with a Casselberry SEO company Florida offering local SEO, technical SEO, content, and lead-focused strategies.",
-    url: "https://thegeekonomy.com/seo-company-casselberry-florida",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -48,26 +39,28 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Casselberry FL | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: modifiedDate.iso,
           }),
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/> 
-      <WhyNeedSeo/>
-      <SeoServices /> 
-      <SeoStrategy/>
-      <Industries/>
-      <WhyGeekonomy/>
-      <OurProcess/>
-      <CTA/>
-      <SeoMetrics/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-casselberry-florida" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56018.842367630146!2d-81.35926658732463!3d28.654399037216226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e76e0e0795bf05%3A0x21e5ed218cf34e84!2sCasselberry%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1790831335568!5m2!1sen!2sin" />
-      <LocationList region="florida" HidecurrentSlug="seo-company-casselberry-florida"/>
-      </main>
+      <Hero content={heroContent} />
+      <ImageContent content={builtAroundContent} />
+      <TextSection content={whyNeedSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <CardSection content={seoStrategyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <StepSection content={ourProcessContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoMetricsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="casselberry" />
+      <LocationList region="florida" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

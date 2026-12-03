@@ -1,42 +1,36 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoStrategy from "./components/Seostrategy";
-import GrowBusiness from "./components/Growbusiness";
-import LocalSearch from "./components/Localsearch";
-import Difference from "./components/Difference";
-import OurProcess from "./components/Ourprocess";
-import SeoResults from "./components/Seoresults";
-import HelpsBusiness from "./components/Helpbusiness";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import TextSection from "@/components/Landingpage/Textsection";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { ctaContent } from "./const/CTA";
+import { differenceContent } from "./const/Difference";
+import { faqContent } from "./const/FAQ";
+import { growBusinessContent } from "./const/Growbusiness";
+import { heroContent } from "./const/Herosection";
+import { helpsBusinessContent } from "./const/Helpbusiness";
+import { industriesContent } from "./const/Industries";
+import { localSearchContent } from "./const/Localsearch";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoResultsContent } from "./const/Seoresults";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
 
-const PUBLISHED_DATE = "2026-09-29T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoBoyntonBeachFL;
+const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = {
-  title: "SEO Company Boynton Beach, FL | Get Free SEO Audit",
-  description:
-    "Grow your Boynton Beach business with local SEO. Geekonomy helps improve rankings, Google Maps visibility, qualified traffic, and leads.",
-  alternates: {
-    canonical: "/seo-company-boynton-beach-fl",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Boynton Beach, FL | Get Free SEO Audit",
-    description:
-      "Grow your Boynton Beach business with local SEO. Geekonomy helps improve rankings, Google Maps visibility, qualified traffic, and leads.",
-    url: "https://thegeekonomy.com/seo-company-boynton-beach-fl",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -47,28 +41,30 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Boynton Beach, FL | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: modifiedDate.iso,
           }),
         }}
       />
 
-      <Hero />
-      <GrowBusiness/> 
-      <LocalSearch/>
-      <SeoServices/>
-      <HelpsBusiness/>
-      <SeoStrategy/> 
-      <Difference/> 
-      <Industries/>
-      <OurProcess/>
-      <WhyGeekonomy/>
-      <CTA/>
-      <SeoResults/> 
-      <FAQ /> 
-      <LandingPageForm landingPageSlug="seo-company-boynton-beach-fl" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57116.044928197836!2d-80.12332550082184!3d26.528073426282518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d8df208877e343%3A0xeeeca5b1b3279236!2sBoynton%20Beach%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1790659479731!5m2!1sen!2sin" />
-      <LocationList region="florida" HidecurrentSlug="seo-company-boynton-beach-fl"/>
-      </main>
+      <Hero content={heroContent} />
+      <ImageContent content={growBusinessContent} />
+      <ImageCardSection content={localSearchContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <TextSection content={helpsBusinessContent} />
+      <CardSection content={seoStrategyContent} />
+      <CardSection content={differenceContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={ourProcessContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoResultsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="boynton_beach" />
+      <LocationList region="florida" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

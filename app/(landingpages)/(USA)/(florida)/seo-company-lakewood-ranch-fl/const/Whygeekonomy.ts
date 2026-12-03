@@ -6,6 +6,7 @@ import {
   Settings,
   Brain,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,15 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Partner?",
+  intro: [
+    "Choosing an SEO partner means choosing a team that understands how your website, customers, services, and business goals fit together. Geekonomy takes a customized approach to SEO, combining technical optimization, content, local search, and conversion-focused strategies to create a stronger foundation for sustainable organic growth.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "If you are looking for a **Lakewood ranch seo company** that takes a comprehensive approach instead of focusing on rankings alone, Geekonomy can develop an SEO strategy aligned with your website and business objectives.",
+  ],
+} satisfies IconCardLayout;

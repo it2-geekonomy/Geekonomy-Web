@@ -1,42 +1,33 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import ServingNearby from "./components/Nearby";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoMetrics from "./components/Seometrics";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { ctaContent } from "./const/CTA";
+import { builtAroundContent } from "./const/Builtaround";
+import { faqContent } from "./const/FAQ";
+import { heroContent } from "./const/Herosection";
+import { industriesContent } from "./const/Industries";
+import { nearbyContent } from "./const/Nearby";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoMetricsContent } from "./const/Seometrics";
+import { seoServicesContent } from "./const/Seoservices";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
 
-const PUBLISHED_DATE = "2026-09-07T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoFortWaltonBeachFL;
+const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = {
-  title: "SEO Company Fort Walton Beach FL | Get Free SEO Audit",
-  description:
-    "Looking for an SEO company in Fort Walton Beach FL? Get local SEO, technical SEO, content, and strategies built to generate qualified leads.",
-  alternates: {
-    canonical: "/seo-company-fort-walton-beach-fl",
-  },
-  keywords: ["seo company fort walton beach fl",
-    "fort walton beach seo company",
-  ],
-  openGraph: {
-    type: "article",
-    title: "SEO Company Fort Walton Beach FL | Get Free SEO Audit",
-    description:
-      "Looking for an SEO company in Fort Walton Beach FL? Get local SEO, technical SEO, content, and strategies built to generate qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-fort-walton-beach-fl",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -47,25 +38,27 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Fort Walton Beach FL | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: modifiedDate.iso,
           }),
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/> 
-      <ServingNearby/>
-      <SeoServices /> 
-      <Industries/>
-      <OurProcess/>
-      <SeoMetrics/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
-      <LandingPageForm landingPageSlug="seo-company-fort-walton-beach-fl" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55039.77984447924!2d-86.67128107514473!3d30.436491984170964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x889116d2aaa0387d%3A0xe3a6ad0f3c9e67c7!2sFort%20Walton%20Beach%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1788840454590!5m2!1sen!2sin" />
-      <LocationList region="florida" HidecurrentSlug="seo-company-fort-walton-beach-fl"/>
-      </main>
+      <Hero content={heroContent} />
+      <ImageContent content={builtAroundContent} />
+      <ServingNearby content={nearbyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={ourProcessContent} />
+      <CardSection content={seoMetricsContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="fort_walton_beach" />
+      <LocationList region="florida" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

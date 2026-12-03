@@ -24,3 +24,10 @@ export const faqs = [
     a: ["The new wave of AI based searches will revolutionize discovery of businesses and information on the web. In designing approaches for the new AI search experiences, we take into account factors like valuable information and content, entity importance, architecture and navigation, authority, and unambiguous answers."]
   }
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";

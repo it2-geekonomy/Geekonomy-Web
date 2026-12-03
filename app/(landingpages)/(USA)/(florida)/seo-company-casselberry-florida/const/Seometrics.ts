@@ -7,6 +7,7 @@ import {
   TrendingUp,
   DollarSign,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const MetricsItems = [
   {
@@ -59,3 +60,13 @@ export const MetricsItems = [
     ],
   },
 ];
+
+export const seoMetricsContent = {
+  label: "Seo Performance",
+  heading: "Measuring SEO Performance",
+  intro: [
+    "SEO performance should be evaluated using meaningful data rather than rankings alone. A successful campaign looks at whether your website is attracting relevant visitors, increasing visibility for valuable searches, and generating actions that contribute to your business goals.",
+    "Geekonomy uses performance data to understand what is working, identify opportunities for improvement, and continuously refine your SEO strategy.",
+  ],
+  card: MetricsItems,
+} satisfies IconCardLayout;

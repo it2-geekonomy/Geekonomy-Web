@@ -43,3 +43,16 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Coral Springs SEO Company?",
+  intro: [
+    "Selecting the right SEO partner is finding a team that comprehends what is driving the search visibility and how it connects with your website, customers and the business.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Working as a Coral Springs SEO firm, we will develop a search plan that will be scalable to accommodate your growth and setting in stone a solid base for sustainable organic development.",
+  ],
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

@@ -6,6 +6,7 @@ import {
   Link,
   StickyNote,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for Fort Walton Beach Businesses",
+  intro: [
+    "A successful SEO campaign requires more than adding keywords to a website. Your technical foundation, content, local presence, authority, and user experience all influence how effectively your business can compete in search results. Geekonomy brings these elements together through a focused SEO strategy built around your goals and target customers.",
+  ],
+  card: Items,
+  bottom: [
+    "Whether you need local optimization, technical improvements, content development, or a comprehensive campaign, our SEO services are designed to work together as one growth strategy.",
+  ],
+} satisfies IconCardLayout;

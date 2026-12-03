@@ -51,3 +51,16 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for Coral Springs Businesses",
+  intro: [
+    "One method will not make your SEO campaign successful. Your website, local SEO, content, technical SEO and the authority of your domain all combine to improve the barriers for potential customers to find you. We combine all of these elements into a single strategy based upon your business and objectives.",
+  ],
+  card: Items,
+  bottom: [
+    "As a Coral Springs SEO Firm, this is what we‘re trying to do: synthesize these services into a logical plan of attack, not think about SEO as an amorphous set of individual to-do items.",
+  ],
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

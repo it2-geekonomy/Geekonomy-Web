@@ -6,6 +6,7 @@ import {
   TrendingUp,
   Rocket,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for SEO?",
+  intro: [
+    "Choosing an SEO partner means looking beyond promises of rankings and focusing on a strategy that aligns with your website, customers, and business objectives. Geekonomy takes a practical, data-informed approach that combines technical SEO, content, local optimization, and ongoing improvements.",
+    "When working with a seo company casselberry, businesses need a strategy that can adapt as search behavior, competitors, and business priorities change. Our approach is built around understanding your current search presence and identifying opportunities for sustainable growth.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

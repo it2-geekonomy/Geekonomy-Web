@@ -51,3 +51,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Pompano SEO Company?",
+  intro: [
+    "Selecting an SEO partner is not just about optimizing keywords. For instance, your SEO strategy should align with your business objectives, target audience, suite of services, and competitors. At Geekonomy, we tailor our local SEO services to help you improve in achievable ways that boost your traffic to turn into more leads.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

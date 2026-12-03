@@ -6,6 +6,7 @@ import {
   ShoppingCart,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies Built Around Your Business Goals",
+  intro: [
+    "SEO should support measurable business objectives rather than simply generating website visits. Geekonomy develops strategies around what you want your website to accomplish, whether that means increasing qualified inquiries, generating more phone calls, attracting appointment requests, or bringing more customers to your business.",
+    "A customized strategy from an experienced seo company casselberry can connect search visibility with the actions that matter to your business. We identify valuable search opportunities, optimize the pages that support those opportunities, and improve the journey from search result to conversion.",
+  ],
+  card: Items,
+  bottom: [
+    "Geekonomy combines search optimization with conversion-focused page improvements to create a stronger path from visibility to business results.",
+  ],
+} satisfies IconCardLayout;
