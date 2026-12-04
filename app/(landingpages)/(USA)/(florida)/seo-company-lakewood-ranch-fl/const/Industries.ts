@@ -1,4 +1,6 @@
 
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -46,3 +48,17 @@ export const Lists = [
     desc: "B2B businesses often have longer customer journeys and more specialized search queries. SEO can support this process through service pages, industry-specific content, comparison resources, educational articles, and topic clusters designed to address questions throughout the research and decision-making process.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies Built Around Your Industry",
+  intro: [
+    "Different industries attract customers in different ways, which means your SEO strategy should reflect how people search for your specific products or services. Geekonomy develops industry-focused SEO campaigns that consider your audience, competition, services, location, and customer journey.",
+    "As a **Lakewood ranch seo company**, we can build strategies that target both broad industry searches and highly specific local queries. This helps create a website structure that supports your most important services while providing useful information for potential customers.",
+  ],
+  bottom: [
+    "Geekonomy adapts the SEO strategy to the business rather than forcing every company into the same template. If you are evaluating a **seo company lakewood ranch fl**, an industry-specific approach can help ensure your website targets the searches most relevant to your customers and services.",
+  ],
+  items: Lists,
+  columns: 3,
+} satisfies ImageCardContent;

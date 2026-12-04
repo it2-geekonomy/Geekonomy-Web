@@ -1,6 +1,5 @@
 import {
   Search,
-  MapPin,
   PhoneCall,
   Percent,
   DollarSign,
@@ -68,3 +67,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Local SEO Results You Can Track",
+  intro: [
+    "There are better ways to measure a successful SEO campaign than keyword rankings. Geekonomy will analyze a number of metrics to tell you how your local search visibility is progressing and whether SEO is presenting your business with valuable opportunities.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

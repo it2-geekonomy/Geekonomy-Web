@@ -6,6 +6,7 @@ import {
   Rocket,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Results-Focused SEO for Lakewood Ranch Businesses",
+  intro: [
+    "SEO should do more than increase website traffic. The goal is to improve your visibility in relevant searches, bring qualified visitors to your website, and create more opportunities for those visitors to become customers. Geekonomy builds SEO strategies around measurable business objectives rather than focusing on rankings alone.",
+    "As a dedicated **Lakewood ranch seo company**, we look at the complete search journey—from how customers find your business to what happens after they reach your website. This allows us to identify opportunities across local search, organic search, website content, technical performance, and conversion optimization.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

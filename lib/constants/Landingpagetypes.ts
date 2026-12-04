@@ -125,6 +125,8 @@ export interface ImageContentList {
   label: string;
   heading: string;
   intro: string[];
+  subheading?: string;
+  subintro?: string[];
   bulletIntro?: string;
   bullets?: string[];
   cards?: CardContent[];
@@ -177,11 +179,18 @@ export interface OurProcessProps {
 
 
 /* ---------- Text content ---------- */
+export interface TextSectionGroup {
+  heading: string;
+  items: string[];
+}
+
 export interface TextSectionContent {
   label: string;
   heading: string;
   paragraphs: string[];
   subheading?: string;
+  groups?: TextSectionGroup[];
+  bottom?: string[];
   flow?: string[];
 }
 

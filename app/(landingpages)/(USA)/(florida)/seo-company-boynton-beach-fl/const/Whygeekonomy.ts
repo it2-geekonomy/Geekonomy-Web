@@ -5,6 +5,7 @@ import {
   BarChart,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -43,3 +44,12 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Partner?",
+  intro: [
+    "Ensure your SEO strategy is not a separate marketing activity, but aligns with your overall business objectives. Geekonomy links local search optimization with a pragmatic approach based on visibility, targeted traffic and potential opportunities.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

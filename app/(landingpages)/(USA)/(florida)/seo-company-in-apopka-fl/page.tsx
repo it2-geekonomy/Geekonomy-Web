@@ -1,40 +1,33 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoStrategy from "./components/Seostrategy";
-import GrowBusiness from "./components/Growbusiness";
-import WhyNeedSeo from "./components/Whyneedseo";
-import OurProcess from "./components/Ourprocess";
-import SeoMetrics from "./components/Seometrics";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
 import LocationList from "@/components/landingpagelocations/Locationlist";
+import { ctaContent } from "./const/CTA";
+import { faqContent } from "./const/FAQ";
+import { growBusinessContent } from "./const/Growbusiness";
+import { heroContent } from "./const/Herosection";
+import { industriesContent } from "./const/Industries";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoMetricsContent } from "./const/Seometrics";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { whyNeedSeoContent } from "./const/Whyneedseo";
 
-const PUBLISHED_DATE = "2026-09-26T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoApopkaFL;
+const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = {
-  title: "SEO Company in Apopka FL | Local SEO | Get Free Audit",
-  description:
-    "Grow your Apopka business with a trusted SEO company in Apopka Florida. Improve local visibility, organic traffic, rankings, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-in-apopka-fl",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Apopka FL | Local SEO | Get Free Audit",
-    description:
-      "Grow your Apopka business with a trusted SEO company in Apopka Florida. Improve local visibility, organic traffic, rankings, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-in-apopka-fl",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -45,26 +38,28 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company in Apopka FL | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: modifiedDate.iso,
           }),
         }}
       />
 
-      <Hero />
-      <GrowBusiness/> 
-      <WhyGeekonomy/>
-      <SeoServices/>
-      <Industries/>
-      <OurProcess/>
-      <SeoStrategy/> 
-      <WhyNeedSeo/> 
-      <CTA/>
-      <SeoMetrics/>
-      <FAQ /> 
-      <LandingPageForm landingPageSlug="seo-company-in-apopka-fl" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d111984.62428182022!2d-81.61102819154547!3d28.70401656121335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e77739cc157c19%3A0xd71d0f8ffc80e888!2sApopka%2C%20FL%2C%20USA!5e0!3m2!1sen!2sin!4v1790399564949!5m2!1sen!2sin" />
-      <LocationList region="florida" HidecurrentSlug="seo-company-in-apopka-fl"/>
-      </main>
+      <Hero content={heroContent} />
+      <ImageContent content={growBusinessContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <CardSection content={seoServicesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ImageCardSection content={industriesContent} />
+      <StepSection content={ourProcessContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoStrategyContent} />
+      <CardSection content={whyNeedSeoContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={seoMetricsContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="apopka" />
+      <LocationList region="florida" HidecurrentSlug={pageSEO.slug} />
+    </main>
   );
 }

@@ -9,6 +9,7 @@ import {
   FileText,
   BarChart,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -75,3 +76,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our Local SEO Services in Boynton Beach",
+  intro: [
+    "Building a successful local SEO campaign is more than plugging a city name into a website. Geekonomy uses: technical optimization, keyword research, native content, business profile optimization, & authority building to build a stronger search presence for Boynton Beach businesses.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

@@ -32,3 +32,10 @@ export const faqs = [
     a: ["Performance can be tracked by using (each searching for the specific keywords) visibility, organic search traffic, Google Business Profile performance, phone calls, form fills, qualified leads, conversions and etc., as well as other business related results."]
   },
 ];
+
+export const faqContent = {
+  label: "Frequently Asked Questions",
+  heading: "Pompano Beach Local SEO FAQs",
+  faqs,
+} satisfies FAQContent;
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";

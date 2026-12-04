@@ -4,7 +4,7 @@ import { Boldtext } from "./Boldtext";
 import type { ImageContentProps } from "@/lib/constants/Landingpagetypes";
 
 export default function ImageContent({ content }: Readonly<ImageContentProps>) {
-  const { label, heading, intro, bulletIntro, bullets, cards, flow, bottom, image, imageAlt } = content;
+  const { label, heading, intro, subheading, subintro, bulletIntro, bullets, cards, flow, bottom, image, imageAlt } = content;
   const cardColumns =
     cards?.length === 2
       ? "md:grid-cols-2"
@@ -35,6 +35,22 @@ export default function ImageContent({ content }: Readonly<ImageContentProps>) {
                 </Typography>
               ))}
             </div>
+
+            {subheading && (
+              <Typography variant="h3" as="h3" className="w-full text-white font-semibold">
+                {subheading}
+              </Typography>
+            )}
+
+            {!!subintro?.length && (
+              <div className="flex w-full flex-col gap-4">
+                {subintro.map((paragraph, i) => (
+                  <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
+                    {Boldtext(paragraph)}
+                  </Typography>
+                ))}
+              </div>
+            )}
 
             {!!bullets?.length && (
               <div className="flex w-full flex-col gap-4">

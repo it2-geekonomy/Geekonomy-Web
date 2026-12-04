@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -25,3 +27,13 @@ export const Lists = [
     desc: "Shopping malls and other local businesses also have the opportunity to take advantage of location-centric SEO to attract consumers searching for a particular product or service in their immediate vicinity. Prudent optimization can anchor local discovery to the business’ website, phone number, or store.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Local SEO for Different Boynton Beach Businesses",
+  intro: [
+    "Each industry has a different search challenge. For a local service provider, it might mean generating phone calls. For a professional service business it may mean requests for advice or submission of a web form. Geekonomy tailors your local SEO campaign to reflect how your customers search and spend.",
+  ],
+  items: Lists,
+  columns: 3,
+} satisfies ImageCardContent;
