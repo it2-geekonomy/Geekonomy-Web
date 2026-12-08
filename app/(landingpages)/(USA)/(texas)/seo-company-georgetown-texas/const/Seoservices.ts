@@ -51,3 +51,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our Georgetown SEO Services",
+  intro: [
+    "Your SEO campaign needs to do more than just target keywords. A comprehensive approach integrates your website’s technical optimization, helpful content, local signals, and authority building to give your business a higher chance of organic growth. Geekonomy builds these factors to match your company objectives and target market.",
+  ],
+  card: Items,
+};

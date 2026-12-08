@@ -6,6 +6,7 @@ import {
   Link,
   Target,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "What Makes a Successful Miramar SEO Strategy?",
+  intro: [
+    "It takes many pieces to your SEO puzzle to ensure a successful strategy that aligns a variety of components towards the common goal: to understand how to make your site more relevant, more useful, more findable, and more accessible to your target audience.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

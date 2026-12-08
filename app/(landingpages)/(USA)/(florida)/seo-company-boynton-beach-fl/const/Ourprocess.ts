@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: 1,
@@ -42,3 +44,12 @@ export const steps = [
     ]
   }
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our Process for Improving Local Search Rankings",
+  intro: [
+    "Using a systematic SEO process can help you make sure that each aspect of your local search campaign is aligned with your business goals. Geekonomy has six steps that begin with auditing where you are now and ends with continual optimization.",
+  ],
+  steps,
+} satisfies OurProcessContent;

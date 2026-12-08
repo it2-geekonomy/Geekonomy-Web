@@ -4,6 +4,7 @@ import {
   StickyNote,
   Settings,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 export const Items = [
   {
     icon: MapPin,
@@ -34,3 +35,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services for Miramar Businesses",
+  intro: [
+    "An effective SEO strategy can utilize more than just keywords being added to a site. Using a combination of local SEO, on-site optimization, technical SEO, and content strategies, Geekonomy tackles all aspects of improving organic search rankings.",
+    "Our service will also be tailored around your website, sector, competitors, target audience and business goals. This means we will focus on the aspects with the most significant chance of improving search visibility and business opportunities.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

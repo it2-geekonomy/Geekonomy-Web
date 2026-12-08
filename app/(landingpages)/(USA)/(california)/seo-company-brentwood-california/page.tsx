@@ -1,38 +1,31 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import OurProcess from "./components/Ourprocess";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import GrowBusiness from "./components/Growbusiness";
-import LocalSeo from "./components/Localseo";
-import SeoStrategy from "./components/Seostrategy";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { growBusinessContent } from "./const/Growbusiness";
+import { localSeoContent } from "./const/Localseo";
+import { seoServicesContent } from "./const/Seoservices";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/cta";
+import { ourProcessContent } from "./const/Ourprocess";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoBrentwoodCA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Brentwood, California | Get Free SEO Audit",
-  description:
-    "Grow your Brentwood business with an expert seo company brentwood california. Geekonomy boosts local visibility, rankings, traffic, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-brentwood-california",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Brentwood, California | Get Free SEO Audit",
-    description:
-      "Grow your Brentwood business with an expert seo company brentwood california. Geekonomy boosts local visibility, rankings, traffic, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-brentwood-california",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -44,23 +37,25 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Brentwood, California | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero />
-      <GrowBusiness/> 
-      <LocalSeo/>
-      <SeoServices/>
-      <SeoStrategy/>
-      <Industries/>
-      <WhyGeekonomy/>
-      <CTA/>
-      <OurProcess/>
-      <FAQ /> 
+      <Hero content={heroContent} />
+      <CardSection content={growBusinessContent} />
+      <ImageCardSection content={localSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <CardSection content={seoStrategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <CTA content={ctaContent} />
+      <StepSection content={ourProcessContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-brentwood-california" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50352.226236518436!2d-121.7601789655766!3d37.93010011923896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808ff999f087c8cd%3A0x7e19835b56d29a02!2sBrentwood%2C%20CA%2094513%2C%20USA!5e0!3m2!1sen!2sin!4v1790226048733!5m2!1sen!2sin" />
+      <LandingPageMap location="brentwood" />
+      <LocationList region="california" HidecurrentSlug="seo-company-brentwood-california"/>
       </main>
   );
 }

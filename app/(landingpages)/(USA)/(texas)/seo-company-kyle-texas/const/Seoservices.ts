@@ -77,3 +77,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services for Kyle, TX Businesses",
+  intro: [
+    "No two businesses are alike. Different customers, competitors, services and growth targets. That is why Geekonomy develops SEO strategies tailored for your business, rather than a three tier approach.",
+    "We are a proud **Kyle TX SEO company** blending together local, on-page, technical, content and authority linking aspects to strengthen the foundation of organic search expansion. Our SEO services can assist businesses in increasing their rankings for relevant searches and create more opportunities to generate qualified leads.",
+  ],
+  card: Items,
+  bottom: [
+    "Whatever type of local service business you own including a home service business, professional practice, contracting business, and more Geekonomy can craft an SEO campaign tailored to your needs.",
+  ],
+};

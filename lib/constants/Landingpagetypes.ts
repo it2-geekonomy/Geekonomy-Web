@@ -1,13 +1,6 @@
-import { LucideIcon } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 /* ---------- Hero ---------- */
-export interface HeroBadge {
-  icon: LucideIcon;
-  title: string;
-  subtitle: string;
-  position: string;
-}
-
 export interface HeroStat {
   value: string;
   label: string;
@@ -22,10 +15,10 @@ export interface HeroContent {
   image: string;
   imageAlt: string;
   aspect?: string;
-  badges: HeroBadge[];
   stats: HeroStat[];
   bannerText: string;
   keywords: string[];
+  updatedDateSlug: string;
 }
 
 export interface HeroProps {
@@ -38,6 +31,7 @@ export interface CTAContent {
   heading: string;
   paragraphs: string[];
   buttonText: string;
+  secondaryButtonText?: string;
 }
 
 export interface CTAProps {
@@ -79,14 +73,16 @@ export interface CardContent {
 
 export interface CTACard {
   title: string;
-  description: string;
+  description: string | string[];
   buttonText: string;
 }
 
 export interface IconCardLayout {
   label: string;
   heading: string;
+  subheading?: string;
   intro?: string[];
+  flow?: string[];
   card: CardContent[];
   bottom?: string[];
   cta?: CTACard;
@@ -110,10 +106,11 @@ export interface ImageCardContent {
   intro: string[];
   bottom?: string[];
   items: CardItem[];
-  columns?: 3 | 4;
+  columns?: 2 | 3 | 4;
 }
 
 export const gridCols = {
+  2: "grid-cols-1 md:grid-cols-2 ",
   3: "grid-cols-1 md:grid-cols-2 lg:grid-cols-3",
   4: "grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4",
 } as const;
@@ -127,7 +124,14 @@ export interface ImageCardProps {
 export interface ImageContentList {
   label: string;
   heading: string;
-  paragraphs: string[];
+  intro: string[];
+  subheading?: string;
+  subintro?: string[];
+  bulletIntro?: string;
+  bullets?: string[];
+  cards?: CardContent[];
+  flow?: string[];
+  bottom?: string[];
   image: string;
   imageAlt: string;
 }
@@ -145,6 +149,7 @@ export interface ServingNearbyContent {
   image: string;
   imageAlt: string;
   areas: string[];
+  subheading?: string;
   bottom?: string[];
 }
 
@@ -164,6 +169,7 @@ export interface OurProcessContent {
   heading: string;
   intro: string[];
   bottom?: string[];
+  flow?: string[];
   steps: ProcessStep[];
 }
 
@@ -173,10 +179,19 @@ export interface OurProcessProps {
 
 
 /* ---------- Text content ---------- */
+export interface TextSectionGroup {
+  heading: string;
+  items: string[];
+}
+
 export interface TextSectionContent {
   label: string;
   heading: string;
   paragraphs: string[];
+  subheading?: string;
+  groups?: TextSectionGroup[];
+  bottom?: string[];
+  flow?: string[];
 }
 
 export interface TextSectionProps {

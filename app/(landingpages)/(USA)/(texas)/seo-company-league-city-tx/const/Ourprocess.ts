@@ -36,3 +36,12 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our SEO Process as League City SEO Company",
+  intro: [
+    "The key to an effective SEO campaign is analyzing where your League City business is now and what opportunities are best. Our process integrates research, optimization, content and ongoing performance improvements:",
+  ],
+  steps,
+};

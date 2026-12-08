@@ -36,3 +36,14 @@ export const Lists = [
     desc: "A scalable solution for local search is critical for expanding chain business. The location and service content could be organized in a way that accommodates geographic targeting and delivers a oneness brand experience throughout your web.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Local SEO for Different Pompano Beach Businesses",
+  intro: [
+    "Distinct businesses have distinct customers, services, competition and search patterns. Tailor your local SEO plan to the kind of business you‘re running, and the customers you wish to attract. Geekonomy develops location-based SEO plans that optimize your site‘s content and online visibility for your particular target market.",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";

@@ -31,3 +31,16 @@ export const Lists = [
     desc: "B2B SEO is about securing effective communications with the decision maker at all bought stages. We optimize for commercially compelling searches, develop topical authority around your solutions, and develop content for visibility and lead nurturing.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Types of Waco Businesses",
+  intro: [
+    "The best SEO is achieved when your search engine optimization strategy closely mimics the way your potential customers search for your services or products. We customize everything to your industry, competition, service area and growth projection, never one size fits all.",
+  ],
+  items: Lists,
+  columns: 3 as const,
+  bottom: [
+    "No matter what industry you do business in, our **Waco SEO Company** strategy is designed around the searches that are important to your business, not a cookie-cutter TO-DO List.",
+  ],
+};

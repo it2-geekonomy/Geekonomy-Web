@@ -1,39 +1,32 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoStrategy from "./components/Seostrategy";
-import LocalSearch from "./components/Localsearch";
-import OurProcess from "./components/Ourprocess";
-import NearByArea from "./components/Nearby";
-import LocalBusiness from "./components/Localbusiness";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import { heroContent } from "./const/Herosection";
+import { seoServicesContent } from "./const/Seoservices";
+import { localSearchContent } from "./const/Localsearch";
+import { nearbyContent } from "./const/Nearby";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { localBusinessContent } from "./const/Localbusiness";
+import { ourProcessContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/cta";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-25T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoRockyRiverOH;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Rocky River Ohio | Get Free SEO Audit",
-  description:
-    "Grow local visibility and generate more leads with a local SEO company in Rocky River Ohio. Get a customized SEO strategy from Geekonomy.",
-  alternates: {
-    canonical: "/seo-company-rocky-river-ohio",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Rocky River Ohio | Get Free SEO Audit",
-    description:
-      "Grow local visibility and generate more leads with a local SEO company in Rocky River Ohio. Get a customized SEO strategy from Geekonomy.",
-    url: "https://thegeekonomy.com/seo-company-rocky-river-ohio",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -44,25 +37,26 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Rocky River Ohio | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
-        />
+      />
 
-      <Hero />
-      <SeoServices/>
-      <LocalSearch/>
-      <NearByArea/>    
-      <SeoStrategy/> 
-      <Industries/>
-      <LocalBusiness/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ /> 
-      <LandingPageForm landingPageSlug="seo-company-rocky-river-ohio" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23915.835404272875!2d-81.86880514098962!3d41.472204818242226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8830ed5f126b77e9%3A0xcdcd3aecbbf3c4ad!2sRocky%20River%2C%20OH%2044116%2C%20USA!5e0!3m2!1sen!2sin!4v1790313283115!5m2!1sen!2sin" />
-      </main>
+      <Hero content={heroContent} />
+      <CardSection content={seoServicesContent} />
+      <ImageCardSection content={localSearchContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ServingNearby content={nearbyContent} />
+      <CardSection content={seoStrategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={localBusinessContent} />
+      <StepSection content={ourProcessContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <FAQ content={faqContent} />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
+      <LandingPageMap location="rocky_river" />
+    </main>
   );
 }

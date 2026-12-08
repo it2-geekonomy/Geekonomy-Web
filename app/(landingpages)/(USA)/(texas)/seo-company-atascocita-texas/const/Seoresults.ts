@@ -43,3 +43,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoResultsContent = {
+  label: "SEO Metrics",
+  heading: "Track SEO Growth With Clear Reporting",
+  intro: [
+    "SEO is most effective when you are able to clearly identify what is being optimized and how it improves your position. Geekonomy continually reports on key metrics for your campaign so you can see your position evolve.",
+  ],
+  card: Items,
+};

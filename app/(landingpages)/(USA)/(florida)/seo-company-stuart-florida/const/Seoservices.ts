@@ -8,6 +8,7 @@ import {
   Link,
   ClipboardList,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -67,3 +68,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services for Stuart Businesses",
+  intro: [
+    "No two businesses are the same, which means the search opportunities, competitors, customers, and objectives for growth will differ. Geekonomy puts together personalized campaigns that utilize various branches of search engine marketing instead of applying a method used one time. As a seo company stuart florida, our objective is to develop a comprehensive seo infrastructure to ensure visibility, targeted traffic, and conversions.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

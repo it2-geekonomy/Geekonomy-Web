@@ -36,3 +36,16 @@ export const Lists = [
     desc: "Establish visibility for your commercial keywords, product or service categories, informational queries and other topics that influence purchasing decisions.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Types of Bee Cave Businesses",
+  intro: [
+    "The different SEO methods work differently in some industries because customers seek different words, compare different companies and go through a different buying process before they become a customer. We tailor our SEO strategy around your services, your target market, the competition and your business goals.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "A targeted plan also enables a **seo company bee cave tx** to tailor their approach to the search habits and competition of individual businesses, instead of using one identical SEO strategy across all sectors.",
+  ],
+};

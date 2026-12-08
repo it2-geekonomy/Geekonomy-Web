@@ -28,3 +28,9 @@ export const faqs = [
     a: ["Local SEO can help your business to rank in Google Maps and local pack by leveraging the accuracy of business data, optimizing your Google Business Profile, using customer reviews, relevancy between your website and target keywords, and other local ranking signals."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Bee Cave, TX",
+  faqs,
+};

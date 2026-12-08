@@ -2,9 +2,10 @@ import Image from "next/image";
 import { MapPin } from "lucide-react";
 import { Typography } from "@/components/ui/Typography";
 import { ServingNearbyProps } from "@/lib/constants/Landingpagetypes";
+import { Boldtext } from "./Boldtext";
 
 export default function ServingNearby({ content }: Readonly<ServingNearbyProps>) {
-  const { label, heading, intro, image, imageAlt, areas, bottom } = content;
+  const { label, heading, intro, image, imageAlt, areas, subheading, bottom } = content;
 
   return (
     <section id="areas" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -25,7 +26,7 @@ export default function ServingNearby({ content }: Readonly<ServingNearbyProps>)
             <div className="flex w-full flex-col gap-4">
               {intro.map((paragraph, i) => (
                 <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
-                  {paragraph}
+                  {Boldtext(paragraph)}
                 </Typography>
               ))}
             </div>
@@ -59,9 +60,14 @@ export default function ServingNearby({ content }: Readonly<ServingNearbyProps>)
           ))}
         </div>
 
-        {!!bottom?.length && (
+        {(subheading || bottom?.length) && (
           <div className="flex w-full flex-col gap-4">
-            {bottom.map((paragraph, i) => (
+            {subheading && (
+              <Typography variant="h3" as="h3" className="text-white font-semibold">
+                {subheading}
+              </Typography>
+            )}
+            {bottom?.map((paragraph, i) => (
               <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
                 {paragraph}
               </Typography>

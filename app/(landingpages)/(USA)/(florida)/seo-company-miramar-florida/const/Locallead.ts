@@ -4,6 +4,7 @@ import {
   Funnel,
   Rocket,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 export const Items = [
   {
     icon: Search,
@@ -34,3 +35,12 @@ export const Items = [
     ]
   },
 ];
+
+export const localLeadContent = {
+  label: "SEO Local Lead",
+  heading: "SEO Company in Miramar Florida for Local Lead Generation",
+  intro: [
+    "Getting traffic is just one step in the right direction for a good SEO strategy. The huge opportunity lies in getting your website to speak to the right people at the right time who are actively searching for what you want to sell. Geekonomy aims at building search awareness / presence around appropriate keywords with real business needs.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

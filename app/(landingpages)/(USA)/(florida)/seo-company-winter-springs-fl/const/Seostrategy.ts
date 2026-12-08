@@ -4,6 +4,7 @@ import {
   Copy,
   Link,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,16 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "Expand Your Reach Beyond Winter Springs",
+  intro: [
+    "What local businesses (especially those operating in multiple neighboring cities) need to do is give some real usefulness to their local content if they are to grow their organic presence outside of just one location. They will want to avoid creating duplicate pages that their users will find of little value.",
+    "Geokomony can pinpoint customer-relevant zip codes and service areas so you can target campaigns geographically on actual customer demand. Your reach may cover cities and counties such as Oviedo, Casselberry, Longwood, Winter Park, Seminole County, and the greater Orlando market.",
+  ],
+  card: Items,
+  bottom: [
+    "An seo company winter springs service-area strategy can therefore help both at the local level and extending out beyond the city limits while making sure the site remains of value to potential clients.",
+  ],
+} satisfies IconCardLayout;

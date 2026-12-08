@@ -43,3 +43,10 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works for Tomball Businesses",
+  intro: [],
+  steps,
+};

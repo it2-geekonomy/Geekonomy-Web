@@ -1,4 +1,6 @@
 
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -36,3 +38,16 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "A Simple SEO Process Focused on Sustainable Growth",
+  intro: [
+    "Effective SEO is an ongoing process of finding opportunities, implementing improvements, measuring results, and refining the strategy. Geekonomy follows a structured approach so every stage of your campaign has a clear purpose and supports your broader business objectives.",
+  ],
+  steps,
+  bottom: [
+    "This process allows our SEO company Fort Walton Beach FL clients to have a clear understanding of what we're working on and why each optimization matters.",
+    "**The objective is long-term search visibility that can continue generating qualified opportunities—not short-term ranking gains that disappear after a few months.**",
+  ],
+} satisfies OurProcessContent;

@@ -4,6 +4,7 @@ import {
   Search,
   Cpu,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -35,3 +36,12 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy for SEO",
+  intro: [
+    "The key to selecting the right SEO partner is not to simply seek a vendor that guarantees higher rankings. Any company should have a plan that is tailored to the specific market, competitors, the site, customers and the business‘s future growth goals. Geekonomy adopts a formal methodology of SEO that includes market research, application optimization, content development and metrics.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

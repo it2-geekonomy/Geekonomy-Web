@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -42,3 +44,12 @@ export const steps = [
     ]
   }
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our Winter Springs SEO Process",
+  intro: [
+    "Successful SEO campaigns require a comprehensive knowledge of your website, your market, your customers and your competitors. At Geekonomy we use a strategic approach to SEO by emphasizing the elements of research, a healthy dose of optimization, relevant content, local search optimization and consistent results analysis.",
+  ],
+  steps,
+} satisfies OurProcessContent;

@@ -30,3 +30,13 @@ export const Lists = [
     desc: "E-commerce Optimising for search is about making product and category pages easier to find while refining site architecture, product presentation, navigation, and the overall user shopping experience.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Services for Different Atascocita Industries",
+  intro: [
+    "Various industries entice consumers differently and therefore SEO tactics should be tailored around the nature of the services/products, consumer search patterns and buying cycle for each individual industry. Geekonomy creates industry-centric campaigns that enable businesses to gain online visibility and appeal to the searches of their target customers.",
+  ],
+  items: Lists,
+  columns: 3 as const,
+};

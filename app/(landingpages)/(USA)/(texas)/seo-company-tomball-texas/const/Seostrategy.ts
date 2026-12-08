@@ -43,3 +43,9 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A Customized SEO Strategy for Your Tomball Business",
+  card: Items,
+};

@@ -6,6 +6,7 @@ import {
   MousePointerClick,
   BarChart
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,12 @@ export const Items = [
     ]
   }
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Track the Results That Matter",
+  intro: [
+    "The ones that you use to track local SEO, however, should be more than just the keyword rankings. Having the right one will give you a better idea of how your website is doing; if your local visibility is increasing, and if the search traffic you receive is actually generating business.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

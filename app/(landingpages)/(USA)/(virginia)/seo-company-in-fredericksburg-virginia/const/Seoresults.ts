@@ -43,3 +43,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoResultsContent = {
+  label: "SEO Results",
+  heading: "Grow Your Business With a Results-Focused SEO Strategy",
+  intro: [
+    "Search engine ranking is but one element of a successful SEO campaign. From our perspective, the next step is to direct targeted traffic from these searchers to conversion-ready visitors. At Geekonomy, we formulate SEO tactics centred on visibility, relevance, traffic quality, and conversions.",
+    "At our **Fredericksburg SEO company**, we start with the basics: your business, your readers, and your services. We analyze your competitors, then discover search demands to develop an SEO strategy that feeds your broader growth strategy, not just a set of established tactics.",
+  ],
+  card: Items,
+};

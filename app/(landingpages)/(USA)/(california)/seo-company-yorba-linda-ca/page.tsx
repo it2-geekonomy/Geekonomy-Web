@@ -1,39 +1,33 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import SeoStrategy from "./components/Seostrategy";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import ServingNearby from "./components/Nearby";
-import QualifiedCustomers from "./components/Qualified";
-import LocalSeoService from "./components/Localseo";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { nearbyContent } from "./const/Nearby";
+import { seoServicesContent } from "./const/Seoservices";
+import { localSeoContent } from "./const/Localseo";
+import { ourProcessContent } from "./const/Ourprocess";
+import { seoStrategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { qualifiedCustomersContent } from "./const/Qualified";
+import { ctaContent } from "./const/cta";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-15T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoYorbaLindaCA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Yorba Linda CA | Local SEO | Get Free Audit",
-  description:
-    "Choose an SEO Company Yorba Linda California businesses trust to improve local rankings, attract qualified traffic, and generate more leads.",
-  alternates: {
-    canonical: "/seo-company-yorba-linda-ca",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Yorba Linda CA | Local SEO | Get Free Audit",
-    description:
-      "Choose an SEO Company Yorba Linda California businesses trust to improve local rankings, attract qualified traffic, and generate more leads.",
-    url: "https://thegeekonomy.com/seo-company-yorba-linda-ca",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -45,24 +39,28 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Yorba Linda CA | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero /> 
-      <ServingNearby/>
-      <SeoServices/>
-      <LocalSeoService/>
-      <OurProcess/>
-      <SeoStrategy/>
-      <Industries/>
-      <QualifiedCustomers/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ServingNearby content={nearbyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={seoServicesContent} />
+      <ImageCardSection content={localSeoContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={ourProcessContent} />
+      <CardSection content={seoStrategyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ImageCardSection content={industriesContent} />
+      <CardSection content={qualifiedCustomersContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyGeekonomyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-yorba-linda-ca" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52991.15035628306!2d-117.8059058993305!3d33.89102144296483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c3282ad158a97b%3A0xf46fd555d6035049!2sYorba%20Linda%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1789449617884!5m2!1sen!2sin" />
+      <LandingPageMap location="yorba_linda" />
+      <LocationList region="california" HidecurrentSlug="seo-company-yorba-linda-ca"/>
       </main>
   );
 }

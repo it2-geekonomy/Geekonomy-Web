@@ -43,3 +43,15 @@ export const Items = [
     ]
   },
 ];
+
+export const differenceContent = {
+  label: "Difference",
+  heading: "What Makes Our Georgetown SEO Strategy Different?",
+  intro: [
+    "A good SEO campaign won‘t just strive to rank for a set of keywords but will link your website to the questions, problems and services that your prospective customers are looking for. Geekonomy offers a more full-spectrum approach by uniting search intent, technical SEO, content, local relevance and conversion.",
+  ],
+  card: Items,
+  bottom: [
+    "For a business in search of a seo company georgetown tx, this methodology offers a valuable framework for developing local exposure and maintains a focus on targeted customers and tangible company results.",
+  ],
+};

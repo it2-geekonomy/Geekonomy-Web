@@ -50,3 +50,15 @@ export const steps = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "How Our Waco SEO Strategy Works",
+  intro: [
+    "Good SEO begins with knowledge of your business, market and the searches that will deliver you targeted visitors. Our methodology integrates technical SEO, search intent, content, geographic optimization and authority building into a single cohesive approach.",
+  ],
+  steps,
+  bottom: [
+    "Our structured processes and systems enable our **Waco SEO company** team to constantly identify opportunities, enhance performance and grow your SEO investment in a sustainable way.",
+  ],
+};

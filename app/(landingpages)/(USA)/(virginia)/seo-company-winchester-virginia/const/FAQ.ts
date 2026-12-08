@@ -32,3 +32,9 @@ export const faqs = [
     a: ["Performance analysis can be gauged by number of organic clicks & impressions, keywords rankings, local search performance, quality traffic, calls, inquiries through forms or conversions. The most relevant measures can be identified by your business objectives."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Winchester",
+  faqs,
+};

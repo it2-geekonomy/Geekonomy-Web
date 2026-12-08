@@ -20,3 +20,16 @@ export const Lists = [
       desc: "Search Engine Optimization is not just about being found. With good visibility, make sure that when great search engine traffic is sent to your site, there is all the right service information, good call to actions, good navigation, for mobile use and simple contact mechanisms that will translate these visitors to inquiries.",
     },
   ];
+
+export const localSearchContent = {
+  label: "Local Search",
+  heading: "Why Georgetown Businesses Need Local SEO",
+  intro: [
+    "Local customers tend to search for various things based on what they need and where they are. This is why local SEO is a good way to get noticed by customers in Georgetown. Using a specific regional approach allows search engines to recognize your service area and also provides your site with relevance to the user searching.",
+  ],
+  items: Lists,
+  columns: 4 as const,
+  bottom: [
+    "If seeking a seo company georgetown tx, Geekonomy can use your business services, target customers, competitors and business goals in crafting a local SEO plan.",
+  ],
+};

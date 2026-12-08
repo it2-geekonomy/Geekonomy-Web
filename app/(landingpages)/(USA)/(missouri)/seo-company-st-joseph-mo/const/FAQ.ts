@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "What does an SEO company in St. Joseph, MO do?",
@@ -32,3 +34,9 @@ export const faqs = [
     a: ["Start with an SEO consultation and get an overview of your website‘s current search engine presence, competition and possible growth areas. Based on this insight a customized strategy can be designed around your most relevant keywords, locations and customers."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

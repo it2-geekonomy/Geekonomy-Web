@@ -67,3 +67,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoMeasureContent = {
+  label: "SEO Measure",
+  heading: "Measure SEO by Visibility, Traffic, and Leads",
+  intro: [
+    "Google performance is not just about rankings for individual keywords. A good approach is to analyze the amount of visibility, qualified traffic, customer engagement and business opportunities created by organic search.",
+    "Depending on your campaign goals, we can monitor:",
+  ],
+  card: Items,
+  bottom: [
+    "This broader perspective is also helpful because it allows you to correlate your seo company bee cave texas activity with tangible website performance and business objectives. Geekonomy, as your **seo company bee cave texas**, can leverage this information to uncover additional opportunities and constantly adapt your organic search approach.",
+  ],
+};

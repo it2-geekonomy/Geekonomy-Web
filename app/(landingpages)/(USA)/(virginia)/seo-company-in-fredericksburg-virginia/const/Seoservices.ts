@@ -59,3 +59,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services in Fredericksburg VA",
+  intro: [
+    "Each business is unique with its own objectives, target markets, rivals and ranking opportunities. That’s why we amalgamate different areas of SEO into a single ranking approach that helps your site and search visibility from performance to content.",
+    "Our Fredericksburg, VA SEO products and services can increase your search presence, draw in qualified visitors, and ultimately generate more conversions.",
+  ],
+  card: Items,
+  bottom: [
+    "Along with other valuable SEO services, the above form the backbone of your search engine optimization (SEO) strategy you can modify as your company, your market, and your competition evolve.",
+  ],
+};

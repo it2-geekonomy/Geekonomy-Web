@@ -19,3 +19,16 @@ export const Items = [
     ]
   },
 ];
+
+export const growBusinessContent = {
+  label: "Grow Business",
+  heading: "Grow Your Fresno, TX Business With Strategic SEO",
+  intro: [
+    "A strong organic search strategy is an effective strategy that makes your website easy to find on the web by relevant searchers who can connect your enterprise with potential customers who are actually searching for search services or products similar to those offered by you.",
+    "Cost-effectively maintained by a permanent investment in the correct strategy, exciting new, sustained-flow of customers may be used to reduce reliance on more conventional source marketing techniques like paid search advertising or word of mouth.",
+    "Using your business objectives, target audience, website health and competition, they develop SEO strategies. Ensuring that every technical change, every content modification, every indication to local search is directed towards increased exposure and a smoother transition from search to sale.",
+  ],
+  image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/Fresno-h2.webp",
+  imageAlt: "Business in Fresno",
+  cards: Items,
+};

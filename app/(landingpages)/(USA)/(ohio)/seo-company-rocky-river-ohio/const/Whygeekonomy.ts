@@ -35,3 +35,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for Local SEO?",
+  intro: [
+    "Selecting an SEO partner, therefore, is not about finding someone who can slot the right keywords into your website. It should be built in a way that puts your website at the center of your business, your customers, your foot-print area, and the search opportunities for volume that can drive growth.",
+  ],
+  card: WhyGeekonomyItems,
+};

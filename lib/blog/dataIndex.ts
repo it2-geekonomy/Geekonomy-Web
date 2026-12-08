@@ -171,7 +171,62 @@ import { TopMarketingMistakesBangaloreStartups } from "./data/topMarketingMistak
 import { WhyBangaloreBusinessesNeedGenerativeEngineOptimization } from "./data/whyBangaloreBusinessesNeedGenerativeEngineOptimization";
 import { HowBangaloreBusinessesCanUseAIToAccelerateGrowth } from "./data/howBangaloreBusinessesCanUseAIToAccelerateGrowth";
 import { WebsiteRedesignCostBangaloreSmesStartups } from "./data/websiteRedesignCostBangaloreSmesStartups";
+import { poolCompanyLeadGenerationSanDiego } from "./data/poolCompanyLeadGenerationSanDiego";
+import { carlsbadLocalSEOChecklist } from "./data/carlsbadLocalSEOChecklist";
+import { charlottePPCCosts } from "./data/charlottePPCCosts";
+import { b2bLeadGenerationLogisticsFreightCompanies } from "./data/b2bLeadGenerationLogisticsFreightCompanies";
+import { digitalMarketingPlanJaipurSmallBusinesses } from "./data/digitalMarketingPlanJaipurSmallBusinesses";
+import { windowDoorInstallersEstimateRequests } from "./data/windowDoorInstallersEstimateRequests";
+import { seasonalMarketingPavingContractors } from "./data/seasonalMarketingPavingContractors";
+import { localSearchGhaziabadBusinesses } from "./data/localSearchGhaziabadBusinesses";
+import { digitalMarketingIdeasMaduraiBusinesses } from "./data/digitalMarketingIdeasMaduraiBusinesses";
+import { guwahatiDigitalMarketingStrategy } from "./data/guwahatiDigitalMarketingStrategy";
+import { bangaloreStartupBrandingGuide } from "./data/bangaloreStartupBrandingGuide";
+import { oceanSpringsSeasonalMarketing } from "./data/oceanSpringsSeasonalMarketing";
+import { carmelGoogleBusinessProfileVisibility } from "./data/carmelGoogleBusinessProfileVisibility";
+import { davisCAContentMarketingIdeas } from "./data/davisCAContentMarketingIdeas";
+import { rockHillHighIntentLocalKeywords } from "./data/rockHillHighIntentLocalKeywords";
+import { localSEOTipsFortWaltonBeach } from "./data/localSEOTipsFortWaltonBeach";
+import { palmHarborServiceBusinessReviews } from "./data/palmHarborServiceBusinessReviews";
+import { buildLocationPagesMurrieta } from "./data/buildLocationPagesMurrieta";
+import { frederickLocalKeywordResearch } from "./data/frederickLocalKeywordResearch";
+import { coralSpringsLocalSearchConversionRates } from "./data/coralSpringsLocalSearchConversionRates";
+import { wacoCustomerSearchQuestions } from "./data/wacoCustomerSearchQuestions";
+import { leagueCityGoogleMapsVisibility } from "./data/leagueCityGoogleMapsVisibility";
+import { orangeBeachSEOContentIdeas } from "./data/orangeBeachSEOContentIdeas";
+import { columbiaMissouriLocalContent } from "./data/columbiaMissouriLocalContent";
+import { stJosephLocalSEOMistakes } from "./data/stJosephLocalSEOMistakes";
+import { yorbaLindaLocalSearchVisibility } from "./data/yorbaLindaLocalSearchVisibility";
+import { chapelHillContentStrategy } from "./data/chapelHillContentStrategy";
+
 export const allBlogsData: BlogData[] = [
+  chapelHillContentStrategy,
+  yorbaLindaLocalSearchVisibility,
+  stJosephLocalSEOMistakes,
+  columbiaMissouriLocalContent,
+  orangeBeachSEOContentIdeas,
+  leagueCityGoogleMapsVisibility,
+  wacoCustomerSearchQuestions,
+  coralSpringsLocalSearchConversionRates,
+  frederickLocalKeywordResearch,
+  buildLocationPagesMurrieta,
+  palmHarborServiceBusinessReviews,
+  localSEOTipsFortWaltonBeach,
+  rockHillHighIntentLocalKeywords,
+  davisCAContentMarketingIdeas,
+  carmelGoogleBusinessProfileVisibility,
+  oceanSpringsSeasonalMarketing,
+  bangaloreStartupBrandingGuide,
+  guwahatiDigitalMarketingStrategy,
+  digitalMarketingIdeasMaduraiBusinesses,
+  localSearchGhaziabadBusinesses,
+  seasonalMarketingPavingContractors,
+  windowDoorInstallersEstimateRequests,
+  digitalMarketingPlanJaipurSmallBusinesses,
+  b2bLeadGenerationLogisticsFreightCompanies,
+  charlottePPCCosts,
+  carlsbadLocalSEOChecklist,
+  poolCompanyLeadGenerationSanDiego,
   WebsiteRedesignCostBangaloreSmesStartups,
   HowBangaloreBusinessesCanUseAIToAccelerateGrowth,
   WhyBangaloreBusinessesNeedGenerativeEngineOptimization,
@@ -340,4 +395,3 @@ export const allBlogsData: BlogData[] = [
   omnichannelMarketing,
   nursingHomesSEOCompany,
 ];
-

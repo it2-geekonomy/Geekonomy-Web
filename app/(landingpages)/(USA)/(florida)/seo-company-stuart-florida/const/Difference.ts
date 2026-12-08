@@ -5,6 +5,7 @@ import {
   Eye,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -43,3 +44,12 @@ export const Items = [
     ]
   }
 ];
+
+export const differenceContent = {
+  label: "Difference",
+  heading: "What Makes Our SEO Approach Different?",
+  intro: [
+    "Successful SEO is not merely about a series of isolated improvements. Geekonomy adopts a comprehensive approach that relates site performance from a technical perspective, quality of content, local presence, search intent and business needs. Every campaign is customized to the website and the niche market rather than simply spreading a set of principles over it.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

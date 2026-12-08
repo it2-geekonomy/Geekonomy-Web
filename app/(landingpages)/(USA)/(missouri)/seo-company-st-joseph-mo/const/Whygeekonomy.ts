@@ -6,6 +6,7 @@ import {
   ChartColumnIncreasing,
   Brain,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -44,3 +45,15 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as St. Joseph SEO Company That Understands Market?",
+  intro: [
+    "Local SEO is most effective when it lines up with the market you‘re targeting. If you want to succeed competing in St. Joseph, you‘ll need more than just the basics of local search optimization. You will need to know how searchers behave locally, why they search for what they do, who your local competitors are, and what services those searchers are looking for.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Geekonomy will grow to be the St. Joseph SEO Company that delivers search visibility and, in a locally targeted, small, calculated way, converts this into steady business growth.",
+  ],
+} satisfies IconCardLayout;

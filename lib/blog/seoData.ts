@@ -165,6 +165,33 @@ import { TopMarketingMistakesBangaloreStartupsSEO } from "./data/topMarketingMis
 import { WhyBangaloreBusinessesNeedGenerativeEngineOptimizationSEO } from "./data/whyBangaloreBusinessesNeedGenerativeEngineOptimization";
 import { HowBangaloreBusinessesCanUseAIToAccelerateGrowthSEO } from "./data/howBangaloreBusinessesCanUseAIToAccelerateGrowth";
 import { WebsiteRedesignCostBangaloreSmesStartupsSEO } from "./data/websiteRedesignCostBangaloreSmesStartups";
+import { poolCompanyLeadGenerationSanDiegoSEO } from "./data/poolCompanyLeadGenerationSanDiego";
+import { carlsbadLocalSEOChecklistSEO } from "./data/carlsbadLocalSEOChecklist";
+import { charlottePPCCostsSEO } from "./data/charlottePPCCosts";
+import { b2bLeadGenerationLogisticsFreightCompaniesSEO } from "./data/b2bLeadGenerationLogisticsFreightCompanies";
+import { digitalMarketingPlanJaipurSmallBusinessesSEO } from "./data/digitalMarketingPlanJaipurSmallBusinesses";
+import { windowDoorInstallersEstimateRequestsSEO } from "./data/windowDoorInstallersEstimateRequests";
+import { seasonalMarketingPavingContractorsSEO } from "./data/seasonalMarketingPavingContractors";
+import { localSearchGhaziabadBusinessesSEO } from "./data/localSearchGhaziabadBusinesses";
+import { digitalMarketingIdeasMaduraiBusinessesSEO } from "./data/digitalMarketingIdeasMaduraiBusinesses";
+import { guwahatiDigitalMarketingStrategySEO } from "./data/guwahatiDigitalMarketingStrategy";
+import { bangaloreStartupBrandingGuideSEO } from "./data/bangaloreStartupBrandingGuide";
+import { oceanSpringsSeasonalMarketingSEO } from "./data/oceanSpringsSeasonalMarketing";
+import { carmelGoogleBusinessProfileVisibilitySEO } from "./data/carmelGoogleBusinessProfileVisibility";
+import { davisCAContentMarketingIdeasSEO } from "./data/davisCAContentMarketingIdeas";
+import { rockHillHighIntentLocalKeywordsSEO } from "./data/rockHillHighIntentLocalKeywords";
+import { localSEOTipsFortWaltonBeachSEO } from "./data/localSEOTipsFortWaltonBeach";
+import { palmHarborServiceBusinessReviewsSEO } from "./data/palmHarborServiceBusinessReviews";
+import { buildLocationPagesMurrietaSEO } from "./data/buildLocationPagesMurrieta";
+import { frederickLocalKeywordResearchSEO } from "./data/frederickLocalKeywordResearch";
+import { coralSpringsLocalSearchConversionRatesSEO } from "./data/coralSpringsLocalSearchConversionRates";
+import { wacoCustomerSearchQuestionsSEO } from "./data/wacoCustomerSearchQuestions";
+import { leagueCityGoogleMapsVisibilitySEO } from "./data/leagueCityGoogleMapsVisibility";
+import { orangeBeachSEOContentIdeasSEO } from "./data/orangeBeachSEOContentIdeas";
+import { columbiaMissouriLocalContentSEO } from "./data/columbiaMissouriLocalContent";
+import { stJosephLocalSEOMistakesSEO } from "./data/stJosephLocalSEOMistakes";
+import { yorbaLindaLocalSearchVisibilitySEO } from "./data/yorbaLindaLocalSearchVisibility";
+import { chapelHillContentStrategySEO } from "./data/chapelHillContentStrategy";
 /** All blog SEO data aggregated by slug key (blog/{slug}) */
 export const blogSEOData = {
   "blog/ben-stace-semantic-seo-writing-tool": benStaceSemanticSEOWritingToolBoostYourRankingSEO,
@@ -334,4 +361,31 @@ export const blogSEOData = {
   "blog/why-bangalore-businesses-need-generative-engine-optimization": WhyBangaloreBusinessesNeedGenerativeEngineOptimizationSEO,
   "blog/how-bangalore-businesses-can-use-ai-to-accelerate-growth": HowBangaloreBusinessesCanUseAIToAccelerateGrowthSEO,
   "blog/website-redesign-cost-bangalore-smes-startups": WebsiteRedesignCostBangaloreSmesStartupsSEO,
+  "blog/pool-company-lead-generation-san-diego": poolCompanyLeadGenerationSanDiegoSEO,
+  "blog/carlsbad-local-seo-checklist": carlsbadLocalSEOChecklistSEO,
+  "blog/charlotte-ppc-lower-google-ads-costs": charlottePPCCostsSEO,
+  "blog/b2b-lead-generation-logistics-freight-companies": b2bLeadGenerationLogisticsFreightCompaniesSEO,
+  "blog/digital-marketing-plan-jaipur-small-businesses": digitalMarketingPlanJaipurSmallBusinessesSEO,
+  "blog/window-door-installers-estimate-requests": windowDoorInstallersEstimateRequestsSEO,
+  "blog/seasonal-marketing-paving-contractors": seasonalMarketingPavingContractorsSEO,
+  "blog/local-search-ghaziabad-businesses": localSearchGhaziabadBusinessesSEO,
+  "blog/digital-marketing-ideas-madurai-businesses": digitalMarketingIdeasMaduraiBusinessesSEO,
+  "blog/guwahati-digital-marketing-strategy": guwahatiDigitalMarketingStrategySEO,
+  "blog/bangalore-startup-branding-guide": bangaloreStartupBrandingGuideSEO,
+  "blog/ocean-springs-seasonal-marketing": oceanSpringsSeasonalMarketingSEO,
+  "blog/carmel-google-business-profile-visibility": carmelGoogleBusinessProfileVisibilitySEO,
+  "blog/davis-ca-content-marketing-ideas": davisCAContentMarketingIdeasSEO,
+  "blog/high-intent-local-keywords-rock-hill": rockHillHighIntentLocalKeywordsSEO,
+  "blog/local-seo-tips-fort-walton-beach": localSEOTipsFortWaltonBeachSEO,
+  "blog/palm-harbor-service-business-reviews": palmHarborServiceBusinessReviewsSEO,
+  "blog/build-location-pages-murrieta": buildLocationPagesMurrietaSEO,
+  "blog/frederick-local-keyword-research": frederickLocalKeywordResearchSEO,
+  "blog/coral-springs-local-search-conversion": coralSpringsLocalSearchConversionRatesSEO,
+  "blog/waco-customer-search-questions": wacoCustomerSearchQuestionsSEO,
+  "blog/league-city-google-maps-visibility": leagueCityGoogleMapsVisibilitySEO,
+  "blog/orange-beach-seo-content-ideas": orangeBeachSEOContentIdeasSEO,
+  "blog/columbia-missouri-local-content": columbiaMissouriLocalContentSEO,
+  "blog/st-joseph-local-seo-mistakes": stJosephLocalSEOMistakesSEO,
+  "blog/yorba-linda-local-search-visibility": yorbaLindaLocalSearchVisibilitySEO,
+  "blog/chapel-hill-content-strategy": chapelHillContentStrategySEO,
 };

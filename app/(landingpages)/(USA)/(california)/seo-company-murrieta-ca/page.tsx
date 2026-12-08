@@ -1,38 +1,32 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import ServingNearby from "./components/Nearby";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import LocalSeoService from "./components/Localseo";
-import WeMesure from "./components/Mesure";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import Hero from "@/components/Landingpage/Hero";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import LocationList from "@/components/landingpagelocations/Locationlist";
+import { heroContent } from "./const/Herosection";
+import { seoServicesContent } from "./const/Seoservices";
+import { localSeoContent } from "./const/Localseo";
+import { nearbyContent } from "./const/Nearby";
+import { ourProcessContent } from "./const/Ourprocess";
+import { industriesContent } from "./const/Industries";
+import { whyGeekonomyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/cta";
+import { measureContent } from "./const/Mesure";
+import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-08T08:00:00.000Z";
+const pageSEO = landingPageSEO.seoMurrietaCA;
+const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-  description:
-    "Choose an SEO Company Murrieta CA businesses trust for local visibility, qualified traffic, leads, and sustainable organic growth.",
-  alternates: {
-    canonical: "/seo-company-murrieta-ca",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-    description:
-      "Choose an SEO Company Murrieta CA businesses trust for local visibility, qualified traffic, leads, and sustainable organic growth.",
-    url: "https://thegeekonomy.com/seo-company-murrieta-ca",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO);
 
 export default function Home() {
   return (
@@ -44,23 +38,26 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: "SEO Company Murrieta CA | Local SEO | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
 
-      <Hero />
-      <SeoServices />
-      <LocalSeoService/>
-      <ServingNearby/>
-      <OurProcess/>
-      <Industries/>
-      <WhyGeekonomy/>
-      <CTA/>
-      <WeMesure/>
-      <FAQ /> 
+      <Hero content={heroContent} />
+      <CardSection content={seoServicesContent} />
+      <ImageCardSection content={localSeoContent} />
+      <ServingNearby content={nearbyContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={ourProcessContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={whyGeekonomyContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={measureContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-murrieta-ca" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53185.10767415099!2d-117.24045200179093!3d33.57755173480801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80db7d3fc502f2f1%3A0x12d42ef99dd4ed8f!2sMurrieta%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1788860071409!5m2!1sen!2sin" />
+      <LandingPageMap location="murrieta" />
+      <LocationList region="california" HidecurrentSlug="seo-company-murrieta-ca"/>
       </main>
   );
 }

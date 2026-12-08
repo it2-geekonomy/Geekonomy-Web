@@ -36,3 +36,12 @@ export const faqs = [
     ]
   }
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  intro: [
+    "Knowing how SEO works can enable you to determine for yourself whether it is the right marketing tool for you. Here are some frequently asked questions that businesses have about professional search engine optimization.",
+  ],
+  faqs,
+};

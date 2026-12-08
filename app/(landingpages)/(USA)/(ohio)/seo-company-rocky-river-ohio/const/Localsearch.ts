@@ -15,3 +15,13 @@ export const Lists = [
       desc: "Local visibility should be used to further real business objectives. We concentrate on those opportunities that will lead customers to choose to visit your website, call your business, ask for directions, send an inquiry, or take another meaningful action when they find you in local search.",
     },
   ];
+
+export const localSearchContent = {
+    label: "Local Search",
+    heading: "Help Your Business Get Found on Google Maps",
+    intro: [
+      "One of the first things customers will do if they‘re searching for a business around Rocky River or the nearby region is to check Google Maps. Ensure your business shows up in these searches by creating a strong local presence.",
+    ],
+    items: Lists,
+    columns: 3 as const,
+};

@@ -59,3 +59,16 @@ export const Items = [
     ]
   },
 ];
+
+export const whatHoldingContent = {
+  label: "What Is Holding Back",
+  heading: "Find Out What's Holding Your Website Back",
+  intro: [
+    "Before jumping into a new SEO campaign, it’s beneficial to know your current baseline. An SEO audit will reveal key issues and opportunities, such as site errors, missing content, untapped search queries, local listing issues, and how visitors are potentially leaving money on the table.",
+    "SEO Audit Unique SEO assessments that uncover tangible opportunities and offer a much more actionable take on your existing presence.",
+  ],
+  card: Items,
+  bottom: [
+    "Discover how your website is ranking and if there is any room for improvement by getting your SEO audit from Geekonomy.",
+  ],
+};

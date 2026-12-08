@@ -35,3 +35,12 @@ export const steps = [
     ]
   }
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our SEO Process for Atascocita Businesses",
+  intro: [
+    "Optimizing your site for the search engines is a systematic approach that integrates research, implementation, measurement, and iteration. Geekonomy has created a well defined SEO workflow helping to discover opportunities, improve your site, boost your presence in the search engines, and cultivate your organic growth.",
+  ],
+  steps,
+};

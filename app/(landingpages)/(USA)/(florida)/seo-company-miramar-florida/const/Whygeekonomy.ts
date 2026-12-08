@@ -6,6 +6,7 @@ import {
   Users,
   TrendingUp,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for SEO in Miramar?",
+  intro: [
+    "Searching for a seo partner is not only about getting your top keywords ranked. Your seo approach should match your business objectives, target audience, web site and future development plans. Geekonomy takes a pragmatic seo approach, constantly refinements based on the substantial outcomes.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

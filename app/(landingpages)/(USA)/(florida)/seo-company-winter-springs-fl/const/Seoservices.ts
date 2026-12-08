@@ -6,6 +6,7 @@ import {
   Link,
   Search,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,13 @@ export const Items = [
     ]
   }
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for Winter Springs Businesses",
+  intro: [
+    "A business requires an SEO campaign that needs to be tailored to the business, its customers, competitors, and local area. Geekonomy blends technical SEO, content, local search techniques and on-page optimization to strengthen the foundation for continued organic visibility.",
+    "As a seo company winter springs fl, we can build your campaign around the key search terms or services that are most important to your business. We will begin each campaign with research to find the opportunities available, the way your customers search and which of your pages will create the most value.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

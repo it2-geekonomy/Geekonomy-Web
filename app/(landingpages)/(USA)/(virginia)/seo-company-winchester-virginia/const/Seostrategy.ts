@@ -1,7 +1,6 @@
 import {
   StickyNote,
   FileText,
-  Phone,
   Search,
   Rocket,
   MapPin,
@@ -68,3 +67,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "What Makes a Winchester SEO Strategy Effective?",
+  intro: [
+    "SEO success is constructed on more than just stuffing keywords throughout your pages. Search engines want to understand your site, visitors want to find relevant content, so a solid strategy combines the two.",
+  ],
+  card: Items,
+  bottom: [
+    "Once combined, these factors form a cohesive Winchester SEO that will help increase your online visibility, bring targeted visitors to your site and generate more business opportunities.",
+  ],
+};

@@ -42,3 +42,15 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our SEO Process",
+  intro: [
+    "Optimising SEO is not a “one site change” thing. Geekonomy has a process for your search presence, analysing what opportunities there are, what optimisations need to be taken, measuring their impact, and building an SEO roadmap for your organisation.",
+  ],
+  steps,
+  bottom: [
+    "This provides Geekonomy with the ability to create SEO campaigns that are relevant to real business objectives as well as give an opportunity for organic measurement and new sources of traffic.",
+  ],
+};

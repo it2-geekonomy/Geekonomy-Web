@@ -6,6 +6,7 @@ import {
   Search,
   BarChart
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,12 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our SEO Services in Apopka",
+  intro: [
+    "It takes more than a handful of keywords for a successful SEO campaign. Geekonomy blends local, on-page, technical, and content strategies for a more powerful search presence for Apopka customers. Custom services are based on your website, industry, competition, and business goals.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;
