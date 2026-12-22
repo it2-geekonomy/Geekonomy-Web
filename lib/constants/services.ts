@@ -13,7 +13,7 @@ export const SERVICES: readonly Service[] = [
   {
     number: "02",
     name: "Code Craft",
-    description: "We design and build websites, applications, and custom systems engineered for performance, scalability, and longevity-while handling the IT backbone behind them, from cloud migrations, data centre moves, and Linux server administration to IP whitelisting and ongoing infrastructure support.",
+    description: "We design and build websites, applications, and custom systems engineered for performance, scalability, and longevity, while handling the IT backbone behind them, from cloud migrations, data centre moves, and Linux server administration to IP whitelisting and ongoing infrastructure support.",
   },
   {
     number: "03",
