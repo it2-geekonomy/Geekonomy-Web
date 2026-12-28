@@ -121,15 +121,6 @@ const seoData: Record<string, SEOData> = {
     twitterHandle: "@Geekonomy",
   },
 
-  "case-studies": {
-    title: "Case Studies | Branding, Web & Digital Growth | Geekonomy",
-    description:
-      "Explore Geekonomy's case studies in branding, website development, and digital growth, with examples of work for our clients.",
-    url: "https://thegeekonomy.com/case-studies",
-    canonical: "https://thegeekonomy.com/case-studies",
-    image: "https://thegeekonomy.com/assets/og-home.jpg",
-    twitterHandle: "@Geekonomy",
-  },
 
   careers: {
     title: "Careers at Geekonomy | Join Our Team",
@@ -147,7 +138,7 @@ const seoData: Record<string, SEOData> = {
       "Explore expert blogs on web design, SEO, and marketing by Geekonomy. Learn digital strategies to grow your business smarter.",
     url: "https://thegeekonomy.com/blog",
     canonical: "https://thegeekonomy.com/blog",
-    image: "https://thegeekonomy.com/assets/og-blog.jpg",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
     twitterHandle: "@Geekonomy",
   },
 };

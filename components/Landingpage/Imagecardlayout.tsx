@@ -30,51 +30,53 @@ export default function ImageCardSection({ content }: Readonly<ImageCardProps>) 
           </div>
         </div>
 
-        <div className={`grid justify-items-center gap-5 md:justify-items-stretch ${gridCols[columns]}`}>
-          {items.map(({ image, title, desc }) => {
-            const lines = Array.isArray(desc) ? desc : [desc];
+        <div className="flex w-full flex-col gap-5 md:gap-8">
+          <div className={`grid justify-items-center gap-5 md:justify-items-stretch ${gridCols[columns]}`}>
+            {items.map(({ image, title, desc }) => {
+              const lines = Array.isArray(desc) ? desc : [desc];
 
-            return (
-              <div
-                key={title}
-                className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#111111] p-6 transition-all hover:-translate-y-1.5 hover:border-[#69AE44]/40 hover:bg-[#111111] md:w-full"
-              >
-                <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-[#111111]">
-                  <Image
-                    src={image}
-                    alt={title}
-                    fill
-                    className="object-cover object-top"
-                  />
-                </div>
+              return (
+                <div
+                  key={title}
+                  className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#111111] p-6 transition-all hover:-translate-y-1.5 hover:border-[#69AE44]/40 hover:bg-[#111111] md:w-full"
+                >
+                  <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-[#111111]">
+                    <Image
+                      src={image}
+                      alt={title}
+                      fill
+                      className="object-cover object-top"
+                    />
+                  </div>
 
-                <div className="flex flex-col">
-                  <Typography variant="h3" as="h3" className="mb-2 text-white font-semibold">
-                    {title}
-                  </Typography>
+                  <div className="flex flex-col">
+                    <Typography variant="h3" as="h3" className="mb-2 text-white font-semibold">
+                      {title}
+                    </Typography>
 
-                  <div className="flex flex-col gap-2">
-                    {lines.map((line, i) => (
-                      <Typography key={i} variant="body-lg" className="leading-relaxed text-white/90">
-                        {line}
-                      </Typography>
-                    ))}
+                    <div className="flex flex-col gap-2">
+                      {lines.map((line, i) => (
+                        <Typography key={i} variant="body-lg" className="leading-relaxed text-white/90">
+                          {line}
+                        </Typography>
+                      ))}
+                    </div>
                   </div>
                 </div>
-              </div>
-            );
-          })}
-        </div>
-
-        {!!bottom?.length && (
-          <div className="flex w-full flex-col gap-4">
-            {bottom.map((paragraph, i) => (
-              <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
-                {Boldtext(paragraph)}
-              </Typography>
-            ))}
+              );
+            })}
           </div>
-        )}
+
+          {!!bottom?.length && (
+            <div className="flex w-full flex-col gap-4">
+              {bottom.map((paragraph, i) => (
+                <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
+                  {Boldtext(paragraph)}
+                </Typography>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
     </section>
   );
