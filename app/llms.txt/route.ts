@@ -47,8 +47,8 @@ export async function GET() {
       description: 'A contact page for Geekonomy, where users can get in touch with the company for various services and inquiries.' 
     },
     { 
-      key: 'our-work', 
-      path: '/our-work', 
+      key: 'case-studies',
+      path: '/case-studies',
       description: 'A portfolio and case studies page showcasing Geekonomy\'s work in branding, digital marketing, and full-stack development.' 
     },
     { 

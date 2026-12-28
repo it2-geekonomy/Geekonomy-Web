@@ -222,6 +222,11 @@ export function createLandingPageMetadata(page: LandingPageSEO): Metadata {
       url: `https://thegeekonomy.com${canonicalPath}`,
       publishedTime: page.publishedDate,
     },
+    twitter: {
+      card: "summary",
+      title: page.title,
+      description: page.description,
+    },
     other: {
       "article:published_time": page.publishedDate,
     },
