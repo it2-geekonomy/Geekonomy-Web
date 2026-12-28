@@ -147,7 +147,7 @@ const seoData: Record<string, SEOData> = {
       "Explore expert blogs on web design, SEO, and marketing by Geekonomy. Learn digital strategies to grow your business smarter.",
     url: "https://thegeekonomy.com/blog",
     canonical: "https://thegeekonomy.com/blog",
-    image: "https://thegeekonomy.com/assets/og-blog.jpg",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
     twitterHandle: "@Geekonomy",
   },
 };
