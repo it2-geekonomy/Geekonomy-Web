@@ -4,7 +4,6 @@ const otherurls = [
   "/blog/author/rahul-dutta",
   "/blog/author/aaron-roshan",
   "/blog/author/aniljith",
-  "case-studies"
 ];
 
 export default function LandingPageLinks() {
