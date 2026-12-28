@@ -1,7 +1,5 @@
 import { getSchemaBaseUrl, orgId } from "./constants";
 
-const OG = (path: string) => `${getSchemaBaseUrl()}${path}`;
-
 export function buildHowWeWorkJsonLd() {
   const base = getSchemaBaseUrl();
 
@@ -25,7 +23,7 @@ export function buildHowWeWorkJsonLd() {
           "Our strategic approach to building growth systems with clarity and precision.",
         image: {
           "@type": "ImageObject",
-          url: OG("/assets/og-home.jpg"),
+          url: `${base}/assets/og-home.jpg`,
         },
         step: [
           {

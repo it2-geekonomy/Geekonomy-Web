@@ -75,6 +75,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.4,
     },
     {
+      url: `${baseUrl}/case-studies`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/blog/author/aniljith`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.2,
+    },
+    {
       url: `${baseUrl}/blog/author/aaron-roshan`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
