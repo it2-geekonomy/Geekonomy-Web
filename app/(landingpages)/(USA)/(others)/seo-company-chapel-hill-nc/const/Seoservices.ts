@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Settings,
@@ -43,3 +44,12 @@ export const Items = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built for Chapel Hill Businesses",
+  intro: [
+    "A solid Search Engine Optimization plan involves more than placing keywords on a site. Geekonomy combines technical optimization, valuable content, local search signals and authoritative site/link strategies to enable businesses to compete on lucrative search terms and help get to the right customer at the right purchasing phase."
+  ],
+  card: Items
+} satisfies IconCardLayout;

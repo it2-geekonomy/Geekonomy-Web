@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -43,3 +44,15 @@ export const steps = [
     ]
   },
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "How We Build a Carmel SEO Campaign",
+  intro: [
+    "The best SEO begins by looking at your current situation and identifying the biggest opportunities. Rather than using a cookie-cutter checklist for every product or service, Geekonomy crafts a campaign specific to your website, competitors, intended consumers and industry."
+  ],
+  bottom: [
+    "Partnering with a **Carmel SEO** Firm should make clear what is being done, why it is relevant, and how each phase fits into the larger search approach. Our approach is meant to establish sustainable visibility and not short-term tactics."
+  ],
+  steps: steps
+} satisfies OurProcessContent;

@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import { 
   Target,  
   Rocket, 
@@ -43,3 +45,18 @@ export const steps = [
     ]
   },
 ];
+
+export const goalsContent = {
+  label: "Business Goal",
+  heading: "Build a Digital Marketing Strategy Around Your Business Goals",
+  intro: [
+    "No one digital marketing formula fits all businesses of Ocean Springs. A local service biz requires more powerful Google Maps prominence and leads, a mature biz functions need SEO, paid search, content & conversion rate optimization consolidation.",
+    "The goal of Geekonomy is to do exactly what you want to do, and map out a strategy by doing just that.",
+  ],
+  card: steps,
+  cta: {
+    title: "Not sure where to start?",
+    description: "Grow your Ocean Springs business with a digital marketing strategy built around your goals. From SEO and Google Ads to social media and lead generation, we help you reach more customers and drive sustainable growth.",
+    buttonText: "Get a Free Plan",
+  },
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   Phone,
@@ -43,3 +44,20 @@ export const Items = [
     ]
   },
 ];
+
+export const strategyContent = {
+  label: "SEO Strategy",
+  heading: "Why Your Enfield Business Needs a Local SEO Strategy",
+  intro: [
+    "When searching for local businesses, people are more likely to use search engines first, looking for things like local businesses, to evaluate your competition or get more information to make buying decisions. That‘s where a strong local SEO strategy helps your business become visible for the relevant searches in your area."
+  ],
+  cta: {
+    "title": "Not sure where to start?",
+    "description": [
+      "We help Enfield businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+      "Our approach focuses on building sustainable online visibility that brings more qualified traffic and leads to your business."
+    ],
+    "buttonText": "Get a Free Plan"
+  },
+  card: Items
+} satisfies IconCardLayout;

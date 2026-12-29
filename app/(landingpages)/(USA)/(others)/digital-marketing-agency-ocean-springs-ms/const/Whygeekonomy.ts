@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   Funnel,
@@ -52,3 +54,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy a Digital Marketing Partner Focused on Growth?",
+  intro: [
+    "Hiring a digital marketing agency shouldn‘t just be about sourcing a company for SEO, PPC, social or web design. Just as compelling a proposition though, is how all of these activities will complement one another towards definable business goals.",
+    "Geekonomy adopts a strategy-first methodology linking the way you are seen online with the actions that can ultimately generate customers.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

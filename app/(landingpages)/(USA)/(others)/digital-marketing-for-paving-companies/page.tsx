@@ -1,16 +1,25 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import WhatWeDo from "./components/Whatwedo";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import CTA from "./components/CTA";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import TextSection from "@/components/Landingpage/Textsection";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import MoreJobs from "./components/Morejobs";
-import WhatMatters from "./components/Whatmatters";
-import WhySpecialized from "./components/Whyspecialized";
-import OurApproach from "./components/Ourapproach";
-import LocalSearch from "./components/Localsearch";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { moreJobsContent } from "./const/Morejobs";
+import { servicesContent } from "./const/Whatwedo";
+import { localContent } from "./const/Localsearch";
+import { specializedContent } from "./const/Whyspecialized";
+import { ctaContent } from "./const/CTA";
+import { processContent } from "./const/Ourapproach";
+import { metricsContent } from "./const/Whatmatters";
+import { whyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-01T08:00:00.000Z";
 
@@ -49,16 +58,17 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <MoreJobs/>
-      <WhatWeDo/>
-      <LocalSearch/>
-      <WhySpecialized/>
-      <CTA/>
-      <OurApproach/>
-      <WhatMatters/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ImageContent content={moreJobsContent} />
+      <ImageCardSection content={servicesContent} />
+      <CTAButton text="Get Your Free Digital Marketing Strategy" />
+      <TextSection content={localContent} />
+      <CardSection content={specializedContent} />
+      <CTA content={ctaContent} />
+      <StepSection content={processContent} />
+      <CardSection content={metricsContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-for-paving-companies" />
       <LandingPageMap location="usa" />
       </main>

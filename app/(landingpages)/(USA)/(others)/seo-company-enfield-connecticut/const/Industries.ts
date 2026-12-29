@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const Lists = [
   {
@@ -31,3 +32,13 @@ export const Lists = [
     desc: "Search Engine Optimization for E-commerce We will show customers how to make product and category pages easy to find for optimal search queries. By improving product structure, category page content, linking, technical components and search content, Geekonomy can provide a stronger organic baseline for online sales.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Enfield Business Types",
+  intro: [
+    "No two businesses have the same customers, services, competitors and how people search. Geekonomy creates SEO campaigns tailored to these differences rather than a one size fits all package of templates. Be it consumers, professionals or business to business, we craft campaigns which match your services to demand."
+  ],
+  columns: 3,
+  items: Lists
+} satisfies ImageCardContent;

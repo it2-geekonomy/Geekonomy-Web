@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   Target,
@@ -38,3 +39,20 @@ export const WhatWeDoItems = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "what we do",
+  heading: "Digital Marketing Services for Window & Door Companies",
+  intro: [
+    "Your window and door business needs a customized digital marketing strategy. Your potential customers will go online to research their project by searching for particular products, regions, services, and solutions in order to determine which company they will ultimately call. We provide all the vital digital marketing channels in synergy to enable your business growth by finding the relevant prospects, gaining their trust, and finally converting more of them into qualified leads."
+  ],
+  cta: {
+    "title": "Not sure where to start?",
+    "description": [
+      "Every window and door company is different. We’ll create a custom digital marketing strategy based on your goals, target market, and the channels most likely to bring you qualified leads.",
+      "From SEO and local search to PPC and lead generation, we’ll focus on what helps turn more searches into estimate requests and customers."
+    ],
+    "buttonText": "Get a Free Plan"
+  },
+  card: WhatWeDoItems
+} satisfies IconCardLayout;

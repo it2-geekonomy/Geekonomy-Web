@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Funnel,
   Search,
@@ -33,3 +35,13 @@ export const whySpecializedItems = [
     desc: "The key to Geekonomy is aligning marketing activity with results. This isn't about higher rankings or a boatload of clicks – it's about building a digital marketing system that delivers quality opportunities to your logistics business while ensuring on-time delivery.",
   },
 ];
+
+export const specializedContent = {
+  label: "WHY SPECIALIZED",
+  heading: "Why Logistics Companies Need a Specialized Digital Marketing Strategy",
+  intro: [
+    "More and more logistics customers surf the Internet to find a transportation, freight, warehousing, or 3PL provider. Your company’s visibility in the digital world helps you be found when your target audience hunts for the logistics services you provide, keeping your brand top-of-mind.",
+    "But digital is not enough for logistics marketing. To succeed in the logistics industry, you must specify the services, the locations, the industries, the needs, the buyers, and convert website visitors into quote requests and qualified sales opportunities through effective digital marketing for logistics.",
+  ],
+  card: whySpecializedItems,
+} satisfies IconCardLayout;

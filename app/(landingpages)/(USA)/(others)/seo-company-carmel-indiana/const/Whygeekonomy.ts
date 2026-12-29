@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Target,
   Search,
@@ -51,3 +52,16 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Carmel SEO Company?",
+  intro: [
+    "But selecting an SEO partner is not just about finding someone who can help your business rank higher. It‘s about selecting a partner who has a clear understanding of how and has a proven track record of using technical SEO, content, local SEO, the overall experience of your website, and conversions to help achieve your business objectives.",
+    "Geekonomy adopts a strategy-first approach to SEO, beginning with where you already rank in search results and moving forward to target the areas most meaningful to your business."
+  ],
+  bottom: [
+    "When you are shopping for the Carmel SEO agency that is right for you, find one that will be able to articulate the plan behind the work, not just give you a list of tasks they will do each month. Geekonomy‘s method of operation is aimed at tying your SEO activity in with your larger goal to grow your business."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -38,3 +39,13 @@ export const flow = [
   "Convert",
   "Qualified Leads",
 ];
+
+export const processContent = {
+  label: "How It Works",
+  heading: "How We Generate More Window & Door Leads",
+  intro: [
+    "We have integrated search visibility, pay-to-play campaigns, local promotion and conversion optimization into a simple process to begin turning online demand into ROI."
+  ],
+  steps: steps,
+  flow: flow
+} satisfies OurProcessContent;

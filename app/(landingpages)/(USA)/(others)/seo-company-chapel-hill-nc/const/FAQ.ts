@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "How much does SEO cost for a Chapel Hill business?",
@@ -32,3 +33,9 @@ export const faqs = [
     a: ["Establishing collaboration with a Chapel Hill SEO Company, you would be able to gain a clear picture of the local search intention, the competing companies in the proximity and most targeted customers. Geekonomy applies local SEO methods together with technical, content and authority techniques to promote a relatively comprehensive search growth strategy."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs
+} satisfies FAQContent;

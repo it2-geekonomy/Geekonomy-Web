@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const Lists = [
   {
@@ -46,3 +47,17 @@ export const Lists = [
     desc: "In the case of online stores, SEO can go beyond local searches and field of interests and cover also product, category, comparison and informational searches. We make sure our client‘s website architecture and contents allow relevant products getting to their customers across the entire target market.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Carmel Indiana Businesses Across Different Industries",
+  intro: [
+    "Search engine optimization efforts can be most effective when they align with the industry‘s specific customer search patterns. A homeowner looking for a local contractor will search differently than a business owner searching for a professional service and the differences should be incorporated into keywords, content, landing pages, and conversion strategy.",
+    "Depending on the products/services, customers and competitors of the firm, the Geekonomy approach will be different."
+  ],
+  bottom: [
+    "No matter what industry you are in, the bottom line is the same; market your website in relation to those searches that are truly relevant to your business. A Carmel SEO agency should customize its strategy to your industry, instead of an identical campaign for all."
+  ],
+  columns: 3,
+  items: Lists
+} satisfies ImageCardContent;

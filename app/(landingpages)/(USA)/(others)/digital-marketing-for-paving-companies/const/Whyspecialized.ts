@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Target,
   MapPin,
@@ -45,3 +47,13 @@ export const SpecializedItems = [
     ]
   },
 ];
+
+export const specializedContent = {
+  label: "Why Specialized",
+  heading: "Why Paving Companies Need a Specialized Digital Marketing Strategy",
+  intro: [
+    "Paving firms operate in a local, customer service-oriented marketplace, in which customers typically shop around and check multiple contractors prior to obtaining an estimate for their paving projects. A more broad-based marketing strategy would likely overlook search behaviors, service areas, and purchase decisions that pave the way for leads for paving customers.",
+    "A very focused approach to contractor marketing in the paving contracting field has been to concentrate on what is truly important to paving contractors.",
+  ],
+  card: SpecializedItems,
+} satisfies IconCardLayout;

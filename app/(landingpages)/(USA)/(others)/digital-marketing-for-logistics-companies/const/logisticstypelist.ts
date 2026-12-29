@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const types = [
   {
     
@@ -37,3 +39,11 @@ export const types = [
   },
 
 ];
+
+export const logisticsContent = {
+  label: "By Logistics Type",
+  heading: "Marketing Strategies Built Around Your Logistics Services",
+  intro: ["All Logistics Companies sell to a different market, but they can benefit from understanding industrial marketing principles. For example, a freight company sells to shippers, and a 3PL will need to access manufacturers, retailers, and eCommerce companies. Your digital marketing strategy should be based around your services, clients, geographies, competitor market, and the nuances of industrial marketing."],
+  items: types,
+  columns: 4,
+} satisfies ImageCardContent;
