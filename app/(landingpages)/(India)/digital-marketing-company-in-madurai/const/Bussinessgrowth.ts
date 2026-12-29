@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -67,3 +68,28 @@ export const types = [
     ]
   },
 ];
+
+export const growthContent = {
+  label: "Business Growth",
+  heading: "Measure Marketing by Leads and Business Growth",
+  intro: [
+    "The effectiveness of digital marketing is not determined by the number of impressions, followers, or clicks your campaign receives, but by how it benefits your business.",
+    "We set out to link marketing activity to measurable results so you will know who’s getting the results of your marketing investment and where activities are falling short."
+  ],
+  subheading: "Track the Metrics That Matter",
+  subintro: [
+    "We look at the numbers that actually show if your digital marketing is growing your business– not just clicks or impressions."
+  ],
+  steps: steps
+} satisfies OurProcessContent;
+
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
+export const growthCardsContent = {
+  label: "",
+  heading: "",
+  intro: [],
+  hideHeader: true,
+  columns: 2,
+  items: types
+} satisfies ImageCardContent;

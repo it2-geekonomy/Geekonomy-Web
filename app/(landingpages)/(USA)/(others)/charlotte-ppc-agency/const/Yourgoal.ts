@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Phone,
@@ -27,3 +28,11 @@ export const items = [
     desc: "Identify prospects and decision-makers looking for that niche. Pay-per-click (PPC) campaigns can deliver commercial-sounding keywords and customized messaging to prospects further along in the purchase funnel.",
   },
 ];
+
+export const goalsContent = {
+  label: "BUILT AROUND YOUR GOALS",
+  heading: "PPC Campaigns Built Around Your Business Goals",
+  intro: ["Each business has its own reason for investing in paid advertising. For the Geekonomy PPC system, we create a system designed to deliver the result you want, whether it be more local leads, more online sales, or higher-end prospects."],
+  card: items,
+  cta: { title: "Running ads already?", description: "We can audit your existing Google Ads account and find quick wins before optimizing.", buttonText: "Get an Ad Audit" },
+} satisfies IconCardLayout;

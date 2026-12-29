@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 export const types = [
   {
     label: "Home Services",
@@ -48,3 +49,11 @@ export const types = [
     desc: "Target customers in Charlotte and the local service area who are searching for relevant products and services. Location targeting and local search intent help to keep your ads relevant to the right audiences.",
   },
 ];
+
+export const industriesContent = {
+  label: "BY INDUSTRY",
+  heading: "PPC for Charlotte Businesses",
+  intro: ["Various sectors possess different buyers, purchasing behaviors, search patterns, and other criteria. Geekonomy focuses on how your customers search and the factors that are significant to your business."],
+  items: types,
+  columns: 4,
+} satisfies ImageCardContent;

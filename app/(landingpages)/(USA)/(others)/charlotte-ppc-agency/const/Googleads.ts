@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Settings,
   Search,
@@ -40,3 +41,11 @@ export const items = [
     desc: "Google Ads performance becomes volatile, as search habits, competitors, budgets and conversions change. Ongoing optimization erases wastage, sharpens focus, makes ads more effective, refines bidding and reallocates budgets where they are more likely to be successful.",
   },
 ];
+
+export const googleAdsContent = {
+  label: "GOOGLE ADS",
+  heading: "Google Ads Management for Charlotte Businesses",
+  intro: ["Google Ads will always show your business to potential customers who are searching for what you sell. The Google Ads campaigns that Geekonomy manages are relevant to the most likely search intent, saving ad dollars and monitored for conversions and results."],
+  card: items,
+
+} satisfies IconCardLayout;

@@ -1,4 +1,4 @@
-import type { ComparisonContent } from "@/components/Landingpage/ComparisonTable";
+import type { ComparisonContent } from "@/lib/constants/Landingpagetypes";
 
 export const rows = [
   {

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Funnel,
@@ -68,3 +69,16 @@ export const CollaborateItems = [
     ]
   },
 ];
+
+export const collaborateContent = {
+  label: "Who can collaborate",
+  heading: "Who We Work With",
+  intro: [
+    "The digital marketing needs evolve as a business develops, especially in the context of Jaipur's growing economy. The needs of a new company that is trying to identify its initial acquisition channels are very different from the needs of a mature business looking to optimize its marketing performance or to explore new markets.",
+    "Geekonomy engages with companies at various levels of development, tailoring the approach to the business model, target market, sales cycle, competitors, market, and commercial goals."
+  ],
+  bottom: [
+    "That gives us what we need to build a digital marketing strategy designed specifically for your business, incorporating proven SEO strategies instead of making your business fit into someone else’s one-size-fits-all delivery plan."
+  ],
+  card: CollaborateItems
+} satisfies IconCardLayout;

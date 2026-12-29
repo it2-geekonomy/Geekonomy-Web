@@ -1,16 +1,25 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import WhereSearch from "./components/Wheresearch";
-import ServingNearby from "./components/Nearby";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { builtContent } from "./const/Builtaround";
+import { servicesContent } from "./const/Seoservices";
+import { nearbyContent } from "./const/Nearby";
+import { searchContent } from "./const/Wheresearch";
+import { industriesContent } from "./const/Industries";
+import { processContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/CTA";
+import { whyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-07T08:00:00.000Z";
 
@@ -49,19 +58,20 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/> 
-      <SeoServices /> 
-      <ServingNearby/>
-      <WhereSearch/>
-      <Industries/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ImageContent content={builtContent} />
+      <CardSection content={servicesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <ServingNearby content={nearbyContent} />
+      <CardSection content={searchContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <StepSection content={processContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-rock-hill-sc" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d88015.43017249773!2d-81.05535896298296!3d34.934220544928564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88568caa45cafb65%3A0xc77a8c45e50c89f0!2sRock%20Hill%2C%20SC!5e0!3m2!1sen!2sus!4v1788773324779!5m2!1sen!2sus" 
-      />
+      <LandingPageMap location="rock_hill_sc" />
       </main>
   );
 }

@@ -111,6 +111,9 @@ export interface ImageCardContent {
   bottom?: string[];
   items: CardItem[];
   columns?: 2 | 3 | 4;
+  hideHeader?: boolean;
+  flow?: string[];
+  cta?: CTACard;
 }
 
 export const gridCols = {
@@ -153,6 +156,7 @@ export interface ServingNearbyContent {
   intro: string[];
   image: string;
   imageAlt: string;
+  areasIntro?: string;
   areas: string[];
   detailCards?: { title: string; desc: string | string[] }[];
   subheading?: string;
@@ -178,6 +182,8 @@ export interface OurProcessContent {
   flow?: string[];
   flowHeading?: string;
   flowIntro?: string;
+  subheading?: string;
+  subintro?: string[];
   steps: ProcessStep[];
 }
 
@@ -204,4 +210,14 @@ export interface TextSectionContent {
 
 export interface TextSectionProps {
   content: TextSectionContent;
+}
+
+/* ---------- Comparison table ---------- */
+export interface ComparisonContent {
+  label: string;
+  heading: string;
+  intro: string[];
+  columns: { key: string; label: string; highlight?: boolean }[];
+  rows: Record<string, string>[];
+  bottom?: string[];
 }

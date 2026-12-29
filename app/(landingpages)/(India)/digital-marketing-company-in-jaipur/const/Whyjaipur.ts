@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Funnel,
@@ -50,3 +51,13 @@ export const WhyJaipurItems = [
     ]
   },
 ];
+
+export const jaipurContent = {
+  label: "why digital marketing",
+  heading: "Why Jaipur Businesses Need More Than Just Digital Marketing",
+  intro: [
+    "Getting customers online does not simply involve having a presence on one channel; it requires a comprehensive approach to website design and development and social media marketing services. Those searching for a company in Jaipur may come via Google, browse a number of websites, read some reviews, engage with social media, and come back through a paid campaign, highlighting the importance of digital marketing in Jaipur.",
+    "Which means it’s not about deciding to invest in SEO, Google Ads, social media, or content as they’re not isolated pieces; it’s about understanding how each channel works together along the customer path."
+  ],
+  card: WhyJaipurItems
+} satisfies IconCardLayout;

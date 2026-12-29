@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Phone,
   MousePointer2,
@@ -51,3 +52,13 @@ export const Items = [
     ]
   },
 ];
+
+export const metricsContent = {
+  label: "Metrics",
+  heading: "Know What Your SEO Investment Is Doing",
+  intro: [
+    "Which metrics are we following? The SEO result must be clear and shouldn‘t be so hard to understand. Not only rankings, but any search and business metrics should be fitted to measure your website's evolution over a long time.",
+    "With your SEO Company Henderson NV, Geekonomy uses the provided performance data to help identify opportunities, track improvements and optimize the SEO strategy as your campaign progresses."
+  ],
+  card: Items
+} satisfies IconCardLayout;

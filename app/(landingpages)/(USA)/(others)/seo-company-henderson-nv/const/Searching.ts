@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   CircleUser,
   Search,
@@ -51,3 +52,13 @@ export const Items = [
     ]
   },
 ];
+
+export const searchingContent = {
+  label: "Customers Are Searching",
+  heading: "Get Found When Henderson Customers Are Searching",
+  intro: [
+    "When searching for a local service, people are likely looking for a provider that is relevant to both their location and their specific requirements. By using an effective local SEO strategy, you will be able to boost your business visibility on all such high-intent searches.",
+    "Our Henderson SEO Company targets the strengthening of local signals that tell search engines the location of your business and what services you offer."
+  ],
+  card: Items
+} satisfies IconCardLayout;

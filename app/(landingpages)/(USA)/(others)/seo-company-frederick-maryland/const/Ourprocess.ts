@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 export const steps = [
   {
     n: "1",
@@ -35,3 +36,15 @@ export const steps = [
     ]
   }
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "A Simple SEO Process Built Around Your Goals",
+  intro: [
+    "A good SEO campaign begins with knowing your business, your customer base, and your competitors. Whatever the campaign, Geekonomy has a defined process that takes the information gathered through research and turns it into results you can see."
+  ],
+  bottom: [
+    "By doing this our team is able to uniquely focus the SEO campaign on this particular website and is not trying to apply the same methods to all of the businesses that we work with."
+  ],
+  steps: steps
+} satisfies OurProcessContent;
