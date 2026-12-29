@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 export const Items = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/google-map.webp",
@@ -20,3 +21,13 @@ export const Items = [
     desc: "Effective local content links your business with customer questions and needs in Enfield. Geekonomy creates location-specific content on topics that offer real value and naturally link your business, its services, and the local market.",
   },
 ]
+
+export const localContent = {
+  label: "Local SEO Services",
+  heading: "Local SEO for Enfield Businesses",
+  intro: [
+    "Local SEO allows a business to be found when a potential customer searches for a particular good or service in their geographical location. Geekonomy creates a local search plan that will optimize your visibility in Google Search as well as other major local discovery channels. If your business is looking to secure location-based search prominence in Connecticut an seo company in enfield ct may be exactly right."
+  ],
+  columns: 4,
+  items: Items
+} satisfies ImageCardContent;

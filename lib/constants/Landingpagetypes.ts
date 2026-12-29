@@ -83,8 +83,12 @@ export interface IconCardLayout {
   subheading?: string;
   intro?: string[];
   flow?: string[];
+  flowLabel?: string;
   card: CardContent[];
+  detailCards?: { title: string; desc: string | string[] }[];
+  tagPanel?: { heading: string; tags: string[] };
   bottom?: string[];
+  bottomHeading?: string;
   cta?: CTACard;
 }
 
@@ -131,6 +135,7 @@ export interface ImageContentList {
   bullets?: string[];
   cards?: CardContent[];
   flow?: string[];
+  flowLabel?: string;
   bottom?: string[];
   image: string;
   imageAlt: string;
@@ -149,6 +154,7 @@ export interface ServingNearbyContent {
   image: string;
   imageAlt: string;
   areas: string[];
+  detailCards?: { title: string; desc: string | string[] }[];
   subheading?: string;
   bottom?: string[];
 }
@@ -170,6 +176,8 @@ export interface OurProcessContent {
   intro: string[];
   bottom?: string[];
   flow?: string[];
+  flowHeading?: string;
+  flowIntro?: string;
   steps: ProcessStep[];
 }
 

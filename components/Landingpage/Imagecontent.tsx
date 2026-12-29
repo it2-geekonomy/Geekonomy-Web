@@ -4,7 +4,7 @@ import { Boldtext } from "./Boldtext";
 import type { ImageContentProps } from "@/lib/constants/Landingpagetypes";
 
 export default function ImageContent({ content }: Readonly<ImageContentProps>) {
-  const { label, heading, intro, subheading, subintro, bulletIntro, bullets, cards, flow, bottom, image, imageAlt } = content;
+  const { label, heading, intro, subheading, subintro, bulletIntro, bullets, cards, flow, flowLabel, bottom, image, imageAlt } = content;
   const cardColumns =
     cards?.length === 2
       ? "md:grid-cols-2"
@@ -118,6 +118,12 @@ export default function ImageContent({ content }: Readonly<ImageContentProps>) {
               </div>
             ))}
           </div>
+        )}
+
+        {flowLabel && (
+          <Typography variant="body-xl" className="mt-7 leading-relaxed text-white/90">
+            {Boldtext(flowLabel)}
+          </Typography>
         )}
 
         {!!flow?.length && (

@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "How can an SEO company in Enfield CT help my business?",
@@ -24,3 +25,9 @@ export const faqs = [
     a: ["Absolutely. Although the home page we designed is an example of a landing page for Enfield focused businesses, Geekonomy can design SEO campaigns for any city, service area or geographic market of your choice! We can tailor the campaign to your specific target markets, competition, services and business goals."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Enfield, CT",
+  faqs: faqs
+} satisfies FAQContent;

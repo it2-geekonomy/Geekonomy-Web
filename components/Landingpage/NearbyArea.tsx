@@ -5,7 +5,7 @@ import { ServingNearbyProps } from "@/lib/constants/Landingpagetypes";
 import { Boldtext } from "./Boldtext";
 
 export default function ServingNearby({ content }: Readonly<ServingNearbyProps>) {
-  const { label, heading, intro, image, imageAlt, areas, subheading, bottom } = content;
+  const { label, heading, intro, image, imageAlt, areas, detailCards, subheading, bottom } = content;
 
   return (
     <section id="areas" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -59,6 +59,23 @@ export default function ServingNearby({ content }: Readonly<ServingNearbyProps>)
             </Typography>
           ))}
         </div>
+
+        {!!detailCards?.length && (
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {detailCards.map(({ title, desc }) => (
+              <div key={title} className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-8">
+                <Typography variant="h3" as="h3" className="mb-2.5 text-white font-semibold">
+                  {title}
+                </Typography>
+                {(Array.isArray(desc) ? desc : [desc]).map((paragraph, i) => (
+                  <Typography key={i} variant="body-lg" className="leading-relaxed text-white/90">
+                    {Boldtext(paragraph)}
+                  </Typography>
+                ))}
+              </div>
+            ))}
+          </div>
+        )}
 
         {(subheading || bottom?.length) && (
           <div className="flex w-full flex-col gap-4">

@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 
 export const Lists = [
   {
@@ -36,3 +38,14 @@ export const Lists = [
     desc: "If you are seeking large projects that require a lot of investment, then you need to get noticed online when your clients are searching for providers. We will develop campaigns based on services, customer issues, location and high intent searches to maximize the quantity of relevant opportunities.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Digital Marketing for Ocean Springs Businesses",
+  intro: [
+    "The right solution is not only specific to your industry, but where your customers search and how they buy locally. An Ocean Springs contractor, restaurant, healthcare provider, retailer or professional service business may have an entirely different customer and conversion journey requiring a different marketing approach.",
+    "This is why Geekonomy merges a market-based marketing approach that is focused on your industry of service, with a local approach based on Ocean Springs and the Mississippi Gulf Coast market. We take into consideration the services you provide, the areas you market to, the searches your customers perform, and the businesses you are in competition with.",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;

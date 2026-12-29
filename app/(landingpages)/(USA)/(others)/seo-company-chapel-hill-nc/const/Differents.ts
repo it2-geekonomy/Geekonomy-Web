@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   ChartColumnIncreasing,
@@ -51,3 +52,12 @@ export const Items = [
     ]
   },
 ];
+
+export const differentContent = {
+  label: "Differents",
+  heading: "What Makes Geekonomy Different From Other SEO Companies?",
+  intro: [
+    "Choosing an SEO partner, sifting an SEO campaign isn‘t simply who can rank your business higher. The successful campaign will incorporate local SEO, advanced technical knowledge, content marketing and a commitment to constant results – and the right company will adapt those to your company‘s requirements and objectives. This is where Geekonomy really excels."
+  ],
+  card: Items
+} satisfies IconCardLayout;

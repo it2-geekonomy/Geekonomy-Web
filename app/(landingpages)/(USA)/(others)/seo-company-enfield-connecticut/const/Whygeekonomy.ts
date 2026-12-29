@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Eye,
   MapPin,
@@ -51,3 +52,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "What Makes Geekonomy Different?",
+  intro: [
+    "Getting an SEO partner is not about selecting a company that can even boost rankings. Your SEO technique should assist your general business objectives by bringing relevant visitors to your site, and engaging them in activities that will grow your business. Geekonomy provides tailored SEO solutions considering the type of your business, your niche and your marketplace."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

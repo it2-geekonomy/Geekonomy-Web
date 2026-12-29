@@ -3,7 +3,7 @@ import { Boldtext } from "./Boldtext";
 import { OurProcessProps } from "@/lib/constants/Landingpagetypes";
 
 export default function StepSection({ content }: Readonly<OurProcessProps>) {
-  const { label, heading, intro, bottom, steps, flow } = content;
+  const { label, heading, intro, bottom, steps, flow, flowHeading, flowIntro } = content;
 
   return (
     <section id="process" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -58,6 +58,21 @@ export default function StepSection({ content }: Readonly<OurProcessProps>) {
               </div>
             ))}
           </div>
+
+          {(flowHeading || flowIntro) && (
+            <div className="flex flex-col gap-2">
+              {flowHeading && (
+                <Typography variant="h3" as="h3" className="text-white font-semibold">
+                  {flowHeading}
+                </Typography>
+              )}
+              {flowIntro && (
+                <Typography variant="body-xl" className="leading-relaxed text-white/90">
+                  {flowIntro}
+                </Typography>
+              )}
+            </div>
+          )}
 
           {!!flow?.length && (
             <div className="overflow-x-auto rounded-2xl border border-[#69AE44] bg-[#69AE44]/10 p-7 lg:overflow-visible">

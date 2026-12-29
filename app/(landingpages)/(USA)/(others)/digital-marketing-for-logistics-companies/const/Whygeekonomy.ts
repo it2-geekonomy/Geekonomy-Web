@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Funnel,
   ChartColumnIncreasing,
@@ -45,3 +47,10 @@ export const WhyGeekonomyItems = [
     desc: "A comprehensive logistics marketing campaign maximizes visibility and engagement while consistently enhancing demand generation. Geekonomy incorporates basic SEO and content marketing with ongoing optimization to develop a more powerful online acquisition engine that aligns with industry insights.",
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for Logistics Marketing?",
+  intro: ["Finding the right digital marketing partner is finding a team that knows how to tie marketing activity to business growth for logistics companies and their relationships with 3PLs. Geekonomy’s approach is strategy-driven, guiding logistics companies to gain more visibility, more relevant prospects, and more qualified opportunities."],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

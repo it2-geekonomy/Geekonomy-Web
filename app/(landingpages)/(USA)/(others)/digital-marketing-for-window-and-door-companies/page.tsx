@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import WhatWeDo from "./components/Whatwedo";
-import StrategyBussiness from "./components/Strategybussiness";
-import RealGoal from "./components/Realgoal";
-import HowItWorks from "./components/Howitworks";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import CTA from "./components/CTA";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { servicesContent } from "./const/Whatwedo";
+import { strategyContent } from "./const/Strategybussiness";
+import { goalContent } from "./const/Realgoal";
+import { processContent } from "./const/Howitworks";
+import { whyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/CTA";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-08-31T08:00:00.000Z";
 
@@ -47,14 +54,15 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <WhatWeDo/>
-      <StrategyBussiness/>
-      <RealGoal/>
-      <HowItWorks/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <CardSection content={servicesContent} />
+      <ImageCardSection content={strategyContent} />
+      <CardSection content={goalContent} />
+      <CTAButton text="Get Your Free Digital Marketing Strategy" />
+      <StepSection content={processContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-for-window-and-door-companies" />
       <LandingPageMap location="usa" />
       </main>

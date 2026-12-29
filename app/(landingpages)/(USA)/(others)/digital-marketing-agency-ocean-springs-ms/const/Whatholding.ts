@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   MousePointerClick,
@@ -44,3 +46,13 @@ export const ServicesItems = [
     ]
   },
 ];
+
+export const challengesContent = {
+  label: "challenges",
+  heading: "What Is Holding Your Ocean Springs Business Back Online?",
+  intro: [
+    "Having a solid website by itself is not enough to have a steady stream of customers. Your business can have excellent products and services and yet, may lose customers to competitors showing up first in search results, if your Google Business Profile is hard to locate, or your website isn’t user friendly.",
+    "Common challenges include:",
+  ],
+  card: ServicesItems,
+} satisfies IconCardLayout;

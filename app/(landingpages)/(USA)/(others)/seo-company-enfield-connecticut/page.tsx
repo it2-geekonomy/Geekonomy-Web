@@ -1,16 +1,23 @@
 import type { Metadata } from "next";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import OurProcess from "./components/Ourprocess";
-import SeoServices from "./components/Seoservices";
-import Hero from "./components/Herosection";
-import SeoMatters from "./components/Seomatters";
-import LocalSeo from "./components/Localseo";
-import SeoStrategy from "./components/Seostrategy";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { mattersContent } from "./const/Seomatters";
+import { localContent } from "./const/Localseo";
+import { servicesContent } from "./const/Seoservices";
+import { strategyContent } from "./const/Seostrategy";
+import { industriesContent } from "./const/Industries";
+import { processContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/CTA";
+import { whyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-23T08:00:00.000Z";
 
@@ -49,18 +56,19 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <SeoMatters/>
-      <LocalSeo/>
-      <SeoServices/>
-      <SeoStrategy/>
-      <Industries/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ /> 
+      <Hero content={heroContent} />
+      <CardSection content={mattersContent} />
+      <ImageCardSection content={localContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={servicesContent} />
+      <CardSection content={strategyContent} />
+      <ImageCardSection content={industriesContent} />
+      <StepSection content={processContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-enfield-connecticut" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47451.76382815575!2d-72.59928087799419!3d41.98449393597454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e6fa8aedc1219f%3A0xdf969d153b030806!2sEnfield%2C%20CT%2006082%2C%20USA!5e0!3m2!1sen!2sin!4v1790135172704!5m2!1sen!2sin" />
+      <LandingPageMap location="enfield_ct" />
       </main>
   );
 }

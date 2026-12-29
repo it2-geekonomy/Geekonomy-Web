@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   MapPin,
@@ -59,3 +60,20 @@ export const Items = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "SEO Services",
+  heading: "Carmel SEO Services Focused on Revenue",
+  intro: [
+    "SEO must do more than bring visitors to your site. The right approach links your search presence to the end results that really count - telephones, inquiries, appointments, quote requests and sales. Geekonomy blends together areas of SEO to produce a search strategy based upon such results."
+  ],
+  cta: {
+    "title": "Not sure where to start?",
+    "description": "Grow your Carmel business with a tailored SEO strategy built around your goals. From local SEO and on-page optimization to content and Google visibility, we help you attract more customers, improve rankings, and achieve sustainable growth.",
+    "buttonText": "Get a Free Plan"
+  },
+  bottom: [
+    "Collectively, they provide your business with a cohesive SEO plan and not merely a series of disconnected tactics. As a Carmel SEO firm Geekonomy has the ability to focus on those aspects that represent the highest potential, considering your website, competition, industry, and company goals."
+  ],
+  card: Items
+} satisfies IconCardLayout;

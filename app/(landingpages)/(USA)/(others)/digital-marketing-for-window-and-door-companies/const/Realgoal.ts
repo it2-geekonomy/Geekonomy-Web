@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Target,
   MapPin,
@@ -45,3 +46,13 @@ export const RealGoalItems = [
     ]
   },
 ];
+
+export const goalContent = {
+  label: "The Real Goal",
+  heading: "Turn More Window & Door Searches Into Leads",
+  intro: [
+    "What your goal isn’t necessarily to increase traffic to your site, but to optimize your marketing performance for better conversions. You need homeowners that are actively looking for a window or door project to get in touch with your business through targeted social media platforms.",
+    "Geekonomy sharpens your marketing by emphasizing high-intent searches, local appeal, targeted advertising, and conversion optimization, paving a smoother transition from search to lead. We analyze the entire customer journey that starts with the search engine query and ends with the homeowner requesting an estimate."
+  ],
+  card: RealGoalItems
+} satisfies IconCardLayout;
