@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "How much does digital marketing cost in Jaipur?",
@@ -42,3 +43,9 @@ export const faqs = [
     ]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs
+} satisfies FAQContent;

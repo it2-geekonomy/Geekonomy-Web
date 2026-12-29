@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Eye,
   Funnel,
@@ -51,3 +52,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy for SEO",
+  intro: [
+    "When choosing an SEO company you‘re not getting a cookie cutter approach. Geekonomy employs a comprehensive strategy incorporating technical SEO, content, local search, and search intent to develop a plan toward your objectives."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

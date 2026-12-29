@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "How much does PPC management cost in Charlotte?",
@@ -32,3 +33,9 @@ export const faqs = [
     a: "Yes. An account already in place can be audited to check for improvements that are available in terms of campaign structure, keywords, search terms, ads, targeting, conversion tracking, budget and performance before beginning work on an optimization schedule.",
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About Charlotte PPC",
+  faqs: faqs.map(({ q, a }) => ({ q, a: [a] })),
+} satisfies FAQContent;

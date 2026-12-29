@@ -78,3 +78,25 @@ export const rows = [
     selfManaged: "Requires learning SEO yourself",
   },
 ];
+import type { ComparisonContent } from "@/lib/constants/Landingpagetypes";
+
+
+export const comparisonContent: ComparisonContent = {
+  label: "CLEAR COMPARISON",
+  heading: "How Working With a Dedicated Carlsbad SEO Company Compares",
+  intro: [
+    "Carlsbad companies have numerous alternatives for gaining additional search exposure, from handling SEO internally to hiring a generalist agency. Below is how a dedicated Carlsbad SEO approach stacks up regarding increasing local searches, conversions, and customers:",
+  ],
+  columns: [
+    { key: "need", label: "What Your Carlsbad Business Needs" },
+    { key: "geekonomy", label: "Geekonomy", highlight: true },
+    { key: "generalist", label: "Generalist Agency" },
+    { key: "selfManaged", label: "Self-Managed SEO" },
+  ],
+  rows,
+  bottom: [
+    "**Why this version is stronger:** It goes further than saying “local SEO” and communicates the tangible elements that a Carlsbad organization must optimize in order to perform in local search: Google Business Profile, map dominance, service page optimization, local signals, technical optimization, reputation signals, and lead tracking.",
+  ],
+};
+
+export const comparisonButtonText = "Get a Free Consultation";

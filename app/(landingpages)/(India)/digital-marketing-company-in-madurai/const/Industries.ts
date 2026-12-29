@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Building,
   HeartPlus,
@@ -51,3 +52,13 @@ export const metrics = [
     desc: "It is all about visibility at the moment of need for service providers. In the changing online environment, services have to be made visible and easy to find in local SEO, Google Maps, Google Adwords, landing pages for each service, reviews and conversion optimization can make them visible to the right customer when needed.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Digital Marketing Strategies for Different Businesses in Madurai",
+  intro: [
+    "Each type of business gets customers in a different way. A jewellery shop might rely on local searches and well-placed images, whereas a hospital might require high search engine prominence and credibility versus other providers. What a property company may need is a fusion of paid campaigns, geotargeted SEO and lead nurturing initiatives.",
+    "The digital marketing in Madurai.we are using a customized approach for each local business to establish a solid online presence. Digital marketing is customized for your business, your prospects, your competitors and your sales cycle instead of adopting a one-size-fits-all campaign structure."
+  ],
+  card: metrics
+} satisfies IconCardLayout;

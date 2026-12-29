@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "What does a digital marketing company in Madurai do?",
@@ -50,3 +51,9 @@ export const faqs = [
     ]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs
+} satisfies FAQContent;

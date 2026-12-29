@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "What does an SEO company in Rock Hill SC do?",
@@ -35,3 +36,9 @@ export const faqs = [
     ]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs
+} satisfies FAQContent;

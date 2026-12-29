@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const Lists = [
   {
@@ -41,3 +42,15 @@ export const Lists = [
     desc: "How can we make a stronger local search presence for businesses that rely on customers searching for them and calling them?",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Services Designed for Local Growth",
+  intro: [
+    "No two businesses have the same customers, competition and search marketing opportunities. Our services, the Henderson SEO Company, have been developed for your marketplace and how your potential customers search.",
+    "No matter if you run a local service company or have multiple locations serving customers across the country, we can design your search engine optimization plan to focus on the most targeted searches for your business."
+  ],
+  bottom: [],
+  columns: 3,
+  items: Lists
+} satisfies ImageCardContent;

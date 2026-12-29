@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -43,3 +44,15 @@ export const steps = [
     ]
   },
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "SEO Process From Strategy to Growth",
+  intro: [
+    "Search Engine Optimization will be successful if all activities are driven by goals. Rather than making jobs that don‘t have an end result we follow a process that links research, optimization, content, authority, monitoring."
+  ],
+  bottom: [
+    "Provides for a Rock Hill SEO company strategy that adapts to market developments, comp competitiveness, search habits and company objectives -rather than shifting focus to the latest ranking improvements."
+  ],
+  steps: steps
+} satisfies OurProcessContent;

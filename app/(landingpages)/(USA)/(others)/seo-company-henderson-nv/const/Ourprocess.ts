@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -29,3 +30,12 @@ export const steps = [
     ]
   },
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "How Our Henderson SEO Process Works",
+  intro: [
+    "The search vision for your business in the beginning is especially important. Its the whole foundation of the optimization, and we truly know the process of the effective SEO Company Henderson Nevada businesses can work with."
+  ],
+  steps: steps
+} satisfies OurProcessContent;

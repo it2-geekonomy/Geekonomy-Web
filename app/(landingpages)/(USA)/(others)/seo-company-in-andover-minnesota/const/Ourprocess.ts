@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 export const steps = [
   {
     n: "1",
@@ -42,3 +43,15 @@ export const steps = [
     ]
   },
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "How Our Andover SEO Process Works",
+  intro: [
+    "A solid search engine optimization campaign begins by knowing your website, your competitors, your customers and your business objectives. Geekonomy employs a systematic approach to review opportunities, prioritize optimization and continually improve your strategy."
+  ],
+  bottom: [
+    "This type of planning allows Geekonomy to formulate an SEO campaign driven by your business rather than a standard campaign."
+  ],
+  steps: steps
+} satisfies OurProcessContent;

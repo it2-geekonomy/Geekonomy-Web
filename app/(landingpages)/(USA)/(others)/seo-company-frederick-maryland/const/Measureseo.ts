@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   MapPin,
@@ -51,3 +52,17 @@ export const Items = [
     ]
   }
 ];
+
+export const measureContent = {
+  label: "SEO Measures",
+  heading: "Measure SEO by More Than Rankings",
+  intro: [
+    "Your SEO should not only give you a list of rank positions, but it should grow your business. Geekonomy provides the metrics that show your search strategy is reaching the appropriate audience and building genuine opportunities.",
+    "We track organic traffic, keyword ranking, local search, Google Maps, enquiries, conversions and landing-page performance so we can identify what is successful and what needs attention."
+  ],
+  bottom: [
+    "Frequent reporting provides a more detailed snapshot of the SEO effort and directs you toward the optimization stage."
+  ],
+  subheading: "What We Track",
+  card: Items
+} satisfies IconCardLayout;

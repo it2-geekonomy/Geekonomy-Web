@@ -1,14 +1,6 @@
+import type { ComparisonContent } from "@/lib/constants/Landingpagetypes";
 import { Typography } from "@/components/ui/Typography";
 import { Boldtext } from "./Boldtext";
-
-export interface ComparisonContent {
-  label: string;
-  heading: string;
-  intro: string[];
-  columns: { key: string; label: string; highlight?: boolean }[];
-  rows: Record<string, string>[];
-  bottom?: string[];
-}
 
 export default function ComparisonTable({ content }: Readonly<{ content: ComparisonContent }>) {
   const { label, heading, intro, columns, rows, bottom } = content;

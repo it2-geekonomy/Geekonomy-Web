@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const types = [
   {
@@ -50,3 +51,26 @@ export const types = [
     ]
   },
 ];
+
+export const businessContent = {
+  label: "Strategy by bussiness type",
+  heading: "Digital Marketing Strategy for Different Jaipur Businesses",
+  intro: [
+    "Every business in Jaipur is different. A digital marketing strategy that is effective for a service-based company dealing in high prices will not necessarily work for an online brand that has hundreds of products or a small, local business targeting a particular locality.",
+    "Geekonomy adjusts the marketing mix to suit your business model, the nature of the customers, the competition, and your growth plans."
+  ],
+  columns: 3,
+  cta: {
+    "title": "Not sure where to start?",
+    "description": [
+      "You don’t need to be an expert in every digital channel to grow your business. We’ll help you understand where your biggest opportunities are and recommend a practical approach based on your business goals, audience, competition, and budget.",
+      "From SEO and content to conversion optimization and other digital marketing channels, we focus on what can actually move your business forward—not simply adding more marketing activities."
+    ],
+    "buttonText": "Get a Free Plan"
+  },
+  bottom: [
+    "Industry is not the only factor we take into account when creating the right channel mix for you. We also look at the value of each customer, sales cycle, location, competitors, awareness, margin, and conversion process.",
+    "This is enough to identify where your marketing spend will have the biggest opportunity for our Jaipur offering. Organic visibility, qualified leads, online sales, local discovery, brand awareness, or a growth and success strategy are all vital components of our services in Jaipur."
+  ],
+  items: types
+} satisfies ImageCardContent;

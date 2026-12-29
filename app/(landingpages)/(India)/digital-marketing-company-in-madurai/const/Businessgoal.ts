@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import { 
   Brain, 
   CircleCheckBig, 
@@ -51,3 +52,17 @@ export const steps = [
   },
 ];
 
+export const goalContent = {
+  label: "Business Goal",
+  heading: "A Digital Marketing Strategy Built Around Your Business Goals",
+  intro: [
+    "Digital marketing isn‘t an exact science everyone can follow with a proven formula. It really is a matter of what you sell, who you want to reach, how your customers buy, how competitive your field is and what you are trying to achieve.",
+    "Being a digital marketing agency in Madurai, what we do is we first understand your business and then see how your time and dollars are to be spent in various channels."
+  ],
+  bottomHeading: "We Don't Use the Same Strategy for Every Business",
+  bottom: [
+    "Very different customer journeys can exist for a local shop, hospital, estate agent, manufacturer and professional services business. Make sure your digital marketing reflects those differences.",
+    "The goal is to develop a targeted, result-oriented marketing framework that can ensure sustained success and establishment of a distinct brand. This strategy enables your business to reach out to the appropriate target market and convert your web presence into long-term sustainability by effective digital marketing."
+  ],
+  card: steps
+} satisfies IconCardLayout;

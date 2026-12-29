@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Funnel,
@@ -39,3 +40,11 @@ export const items = [
     desc: "Traffic alone does not qualify you for having a successful PPC campaign. Our goal is to tie advertising spend to relevant qualified leads, sales, revenue, and measurable business growth.",
   },
 ];
+
+export const whyContent = {
+  label: "WHY GEEKONOMY",
+  heading: "Why Charlotte Businesses Choose Geekonomy for PPC",
+  intro: ["Selecting a PPC agency is putting your money in the hands of someone who has to deliver measurable business results. Geekonomy blends campaign strategy, search intent, conversion data, and continuous optimization into paid advertising campaigns that deliver results."],
+  card: items,
+
+} satisfies IconCardLayout;

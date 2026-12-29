@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Phone,
   DollarSign,
@@ -40,3 +41,20 @@ export const metrics = [
   },
 
 ];
+
+export const measuresContent = {
+  label: "MEASURE WHAT MATTERS",
+  heading: "Charlotte PPC Results That Matter to Your Business",
+  intro: ["Depending on your business and campaign goals, PPC performance can be evaluated through:"],
+  card: metrics,
+  detailCards: [
+    {
+      title: "Turn PPC Data Into Better Campaign Decisions",
+      desc: "The campaign data serves to point to where the campaign will be optimized on an ongoing basis. If we look at the data for keyword performance, search terms, landing page engagement, conversion paths, and spend patterns, we can determine the effectiveness of the campaign.",
+    },
+    {
+      title: "See How Geekonomy Can Improve Your PPC Performance",
+      desc: "Feel free to include confirmed results of Geekonomy case studies, campaign goals & results, or client testimonials here when they are available. Do not publish unsupported percentages and performance claims.",
+    },
+  ],
+} satisfies IconCardLayout;

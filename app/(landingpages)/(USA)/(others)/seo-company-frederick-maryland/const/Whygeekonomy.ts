@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Target,
   Search,
@@ -59,3 +60,13 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy SEO Company",
+  intro: [
+    "Your decision to use an SEO partner is a decision to work toward a long-term growth strategy for your site. Geekonomy is planning search visibility that will support tangible business objectives – not just force fat margins out of unprofitable keywords.",
+    "We improve your technical SEO, local search engine visibility, content, relevance and authority to build your foundation for long-term organic growth. Each campaign is evaluated in terms of your industry, the competition, your prospective customers and your market opportunity."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;
