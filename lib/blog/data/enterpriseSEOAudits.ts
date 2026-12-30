@@ -206,7 +206,7 @@ export const enterpriseSEOAuditsSEO = {
     "Learn how to conduct comprehensive enterprise SEO audits for large websites. Discover strategies for technical SEO, on-page optimization, and backlinks.",
   url: "https://thegeekonomy.com/blog/enterprise-seo-audits-complete-guide-for-large-websites",
   canonical: "https://thegeekonomy.com/blog/enterprise-seo-audits-complete-guide-for-large-websites",
-  image: "https://thegeekonomy.com/blog%20image/Enterprise%20SEO%20Audits/Enterprise%20SEO%20Audits%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

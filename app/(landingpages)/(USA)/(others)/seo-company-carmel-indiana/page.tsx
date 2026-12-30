@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
@@ -17,27 +19,10 @@ import { ctaContent } from "./const/CTA";
 import { whyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-04T08:00:00.000Z";
+const pageSEO = landingPageSEO.carmelSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in Carmel, Indiana | Get Free SEO Audit",
-  description:
-    "Grow your visibility with a SEO company Carmel Indiana focused on local rankings, qualified traffic, leads, and measurable business growth.",
-  alternates: {
-    canonical: "/seo-company-carmel-indiana",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Carmel, Indiana | Get Free SEO Audit",
-    description:
-      "Grow your visibility with a SEO company Carmel Indiana focused on local rankings, qualified traffic, leads, and measurable business growth.",
-    url: "https://thegeekonomy.com/seo-company-carmel-indiana",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -48,8 +33,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company in Carmel, Indiana | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -62,7 +47,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-carmel-indiana" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="carmel_indiana" />
       </main>
   );

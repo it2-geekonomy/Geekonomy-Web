@@ -39,7 +39,7 @@ export const omnichannelMarketingSEO = {
   description: "Learn how omnichannel marketing creates seamless customer experiences across channels to boost engagement, brand loyalty, and business growth.",
   url: "https://thegeekonomy.com/blog/omnichannel-marketing",
   canonical: "https://thegeekonomy.com/blog/omnichannel-marketing",
-  image: "https://thegeekonomy.com/blog%20image/omni-channel-technology-online-retail-business-approach/omni-channel-technology-online-retail-business-approach.045aab5fc2e885466ac3.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

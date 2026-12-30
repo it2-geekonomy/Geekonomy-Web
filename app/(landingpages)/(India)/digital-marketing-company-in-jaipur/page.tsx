@@ -31,7 +31,7 @@ const pageSEO = landingPageSEO.DMJaipur;
 const MODIFIED_DATE =
   getLandingUpdatedDate("digital-marketing-company-in-jaipur").iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

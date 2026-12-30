@@ -173,7 +173,7 @@ export const seoForMSPsBestPracticesSEO = {
     "Grow your MSP business with proven SEO best practices and local SEO. Rank higher, attract local clients, and generate qualified IT leads.",
   url: "https://thegeekonomy.com/blog/seo-for-msps-best-practices-and-local-seo",
   canonical: "https://thegeekonomy.com/blog/seo-for-msps-best-practices-and-local-seo",
-  image: "https://thegeekonomy.com/blog%20image/SEO%20for%20MSPs%20Best%20Practices/SEO%20for%20MSPs%20Best%20Practices%20and%20Local%20SEO%20for%20MSPs.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ServingNearby from "@/components/Landingpage/NearbyArea";
@@ -21,27 +23,10 @@ import { measuresContent } from "./const/Measurewhatmatters";
 import { costContent } from "./const/PPCmanagmentcost";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-08-25T08:00:00.000Z";
+const pageSEO = landingPageSEO.charlottePpcSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Charlotte PPC Agency | Best Charlotte PPC Company",
-  description:
-    "Partner with the best Charlotte PPC agency that drives qualified leads, maximizes ad spend, and turns Google Ads into measurable business growth.",
-  alternates: {
-    canonical: "/charlotte-ppc-agency",
-  },
-  openGraph: {
-    type: "article",
-    title: "Charlotte PPC Agency | Best Charlotte PPC Company",
-    description:
-      "Partner with the best Charlotte PPC agency that drives qualified leads, maximizes ad spend, and turns Google Ads into measurable business growth.",
-    url: "https://thegeekonomy.com/charlotte-ppc-agency",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -52,8 +37,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Charlotte PPC Agency | Best Charlotte PPC Company",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -70,7 +55,7 @@ export default function Home() {
       <CardSection content={measuresContent} />
       <CardSection content={costContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="charlotte-ppc-agency" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="charlotte" />
       </main>
   );

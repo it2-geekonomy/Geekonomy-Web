@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -20,27 +22,10 @@ import { processContent } from "./const/Ourprocess";
 import { growthContent } from "./const/Measurablegrowth";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-08-26T08:00:00.000Z";
+const pageSEO = landingPageSEO.logisticsSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing for Logistics Companies | Free Audit",
-  description:
-    "Grow your logistics business with digital marketing for logistics companies strategies that generate qualified leads, and turn searches into customers.",
-  alternates: {
-    canonical: "/digital-marketing-for-logistics-companies",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing for Logistics Companies | Free Audit",
-    description:
-      "Grow your logistics business with digital marketing for logistics companies strategies that generate qualified leads, and turn searches into customers.",
-    url: "https://thegeekonomy.com/digital-marketing-for-logistics-companies",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -51,8 +36,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing for Logistics Companies | Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -69,7 +54,7 @@ export default function Home() {
       <StepSection content={processContent} />
       <CardSection content={growthContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-for-logistics-companies" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="usa" />
       </main>
   );

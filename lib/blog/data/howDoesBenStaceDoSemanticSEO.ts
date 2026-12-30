@@ -177,6 +177,6 @@ export const howDoesBenStaceDoSemanticSEOSEO = {
     "Discover how Ben Stace does semantic SEO using topical authority, entity-based content, internal linking, and search intent optimization.",
   url: "https://thegeekonomy.com/blog/how-does-ben-stace-do-semantic-seo",
   canonical: "https://thegeekonomy.com/blog/how-does-ben-stace-do-semantic-seo",
-  image: "https://thegeekonomy.com/blog%20image/How%20Does%20Ben%20Stace%20Do%20Semantic%20SEO/How%20Does%20Ben%20Stace%20Do%20Semantic%20SEO.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

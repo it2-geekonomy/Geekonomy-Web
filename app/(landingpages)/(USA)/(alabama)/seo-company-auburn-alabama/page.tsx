@@ -30,7 +30,7 @@ import { faqContent } from "./const/FAQ";
 const pageSEO = landingPageSEO.seoAuburnAL;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

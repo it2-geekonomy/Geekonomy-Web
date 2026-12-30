@@ -165,7 +165,7 @@ export const bestFuneralHomeSEOCompanySEO = {
     "Complete guide to the best funeral home SEO company for growth, helping you boost visibility, leads, and long-term online success.",
   url: "https://thegeekonomy.com/blog/best-funeral-home-seo-company-for-growth",
   canonical: "https://thegeekonomy.com/blog/best-funeral-home-seo-company-for-growth",
-  image: "https://thegeekonomy.com/blog%20image/Best%20Funeral%20Home%20SEO%20Company%20for%20Growth/Best%20Funeral%20Home%20SEO%20Company%20for%20Growth.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import TextSection from "@/components/Landingpage/Textsection";
@@ -21,27 +23,10 @@ import { measureContent } from "./const/Measureseo";
 import { ctaContent } from "./const/CTA";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-09T08:00:00.000Z";
+const pageSEO = landingPageSEO.frederickSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Frederick Maryland | Get Free SEO Audit",
-  description:
-    "Get expert SEO services from a trusted SEO company in Frederick Maryland. Improve rankings, local visibility, traffic, and qualified leads.",
-  alternates: {
-    canonical: "/seo-company-frederick-maryland",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Frederick Maryland | Get Free SEO Audit",
-    description:
-      "Get expert SEO services from a trusted SEO company in Frederick Maryland. Improve rankings, local visibility, traffic, and qualified leads.",
-    url: "https://thegeekonomy.com/seo-company-frederick-maryland",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -52,8 +37,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Frederick Maryland | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -69,7 +54,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={measureContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-frederick-maryland" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="frederick_md" />
       </main>
   );

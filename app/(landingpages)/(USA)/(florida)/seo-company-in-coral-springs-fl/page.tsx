@@ -28,7 +28,7 @@ import { whyGeekonomyContent } from "./const/Whygeekonomy";
 const pageSEO = landingPageSEO.seoCoralSpringsFL;
 const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

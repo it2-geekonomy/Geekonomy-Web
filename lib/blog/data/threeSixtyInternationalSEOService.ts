@@ -145,7 +145,7 @@ export const threeSixtyInternationalSEOServiceSEO = {
     "Explore 360 international SEO services. Learn strategies to rank globally, target new markets, increase traffic, and grow your business worldwide.",
   url: "https://thegeekonomy.com/blog/360-international-seo-service-complete-guide",
   canonical: "https://thegeekonomy.com/blog/360-international-seo-service-complete-guide",
-  image: "https://thegeekonomy.com/blog%20image/360%20International%20SEO%20Service/360%20International%20SEO%20Service%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

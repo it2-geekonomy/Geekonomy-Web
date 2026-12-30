@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -20,27 +22,10 @@ import { ctaContent } from "./const/CTA";
 import { whyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-02T08:00:00.000Z";
+const pageSEO = landingPageSEO.maduraiSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing Company in Madurai | Get Free Plan",
-  description:
-    "Grow your business with a digital marketing company in Madurai offering SEO, local SEO, Google Ads, social media and lead generation.",
-  alternates: {
-    canonical: "/digital-marketing-company-in-madurai",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing Company in Madurai | Get Free Plan",
-    description:
-      "Grow your business with a digital marketing company in Madurai offering SEO, local SEO, Google Ads, social media and lead generation.",
-    url: "https://thegeekonomy.com/digital-marketing-company-in-madurai",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -51,8 +36,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing Company in Madurai | Get Free Plan",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -69,9 +54,9 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-company-in-madurai" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="madurai" />
-      <LocationList region="india" HidecurrentSlug="digital-marketing-company-in-madurai" />
+      <LocationList region="india" HidecurrentSlug={pageSEO.slug} />
       </main>
   );
 }

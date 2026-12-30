@@ -165,7 +165,7 @@ export const bestSaaSSEOAgencyStrategiesSEO = {
   description: "Discover the best B2B SaaS SEO agency strategies to scale growth, increase organic traffic, and boost conversions for long-term success",
   url: "https://thegeekonomy.com/blog/best-b2b-saas-seo-agency-strategies",
   canonical: "https://thegeekonomy.com/blog/best-b2b-saas-seo-agency-strategies",
-  image: "https://thegeekonomy.com/blog%20image/SaaS%20SEO%20Agency/SaaS%20SEO%20Agency.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

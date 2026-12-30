@@ -25,7 +25,7 @@ import { whyGeekonomyContent } from "./const/Whygeekonomy";
 const pageSEO = landingPageSEO.seoColumbiaMO;
 const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -37,7 +37,6 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             headline: pageSEO.title,
-            datePublished: pageSEO.publishedDate,
             dateModified: MODIFIED_DATE,
           }),
         }}

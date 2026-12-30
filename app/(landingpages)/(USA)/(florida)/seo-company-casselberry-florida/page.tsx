@@ -28,7 +28,7 @@ import { whyNeedSeoContent } from "./const/Whyneedseo";
 const pageSEO = landingPageSEO.seoCasselberryFL;
 const modifiedDate = getLandingUpdatedDate(pageSEO.slug);
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
