@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Phone,
   Search,
@@ -51,3 +52,18 @@ export const Items = [
     ]
   },
 ];
+
+export const resultsContent = {
+  label: "SEO Results",
+  heading: "SEO Results That Support Real Business Growth",
+  intro: [
+    "Ranking isn‘t the only way to gauge SEO performance. You‘ll want to choose the metrics that are most appropriate for your objectives, competitive landscape, baseline, and campaign approach.",
+    "Geekonomy measures some kinds of meaningful metrics so we can monitor how you are doing with respect to your SEO."
+  ],
+  subheading: "What We Measure",
+  bottom: [
+    "All businesses begin at a different time, the seo results should be measured against past records and business goals.",
+    "As measurement continues and your site, competitors, and search landscape change, your SEO tactic can shift with it."
+  ],
+  card: Items
+} satisfies IconCardLayout;

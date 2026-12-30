@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   CircleCheck,
@@ -59,3 +60,22 @@ export const Items = [
     ]
   }
 ];
+
+export const localContent = {
+  label: "Local SEO Services",
+  heading: "Local SEO Built for Businesses in Andover, MN",
+  intro: [
+    "A local search happens when you want to find a business close to your location. If you are the one who appears in a local search, it could be just what your business needed. Geekonomy will help your business in enhancing its regional visibility in Google Search and Maps with a highly-customized approach.",
+    "We use local SEO to develop the factors that allow search engines to get a clear picture of your business, services and location. This is an area where we shine as an SEO Company Andover MN businesses can depend on."
+  ],
+  subheading: "What Our Local SEO Includes",
+  cta: {
+    "title": "Not sure where to start?",
+    "description": "We help Andover businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    "buttonText": "Get a Free Plan"
+  },
+  bottom: [
+    "When you are analyzing choices for an **SEO Company Andover**, the intention should not be just to sprinkle your geographic location across a website. Strong local SEO ties together your business, the services it offers, its location, and the user‘s expectations in a meaningful way."
+  ],
+  card: Items
+} satisfies IconCardLayout;

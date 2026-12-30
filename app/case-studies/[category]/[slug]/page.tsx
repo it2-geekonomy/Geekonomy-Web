@@ -1,7 +1,6 @@
-import Link from "next/link";
+import { notFound } from "next/navigation";
 import { caseStudies } from "@/lib/caseStudies";
 import CaseStudyLayout from "@/components/case-studies/CaseStudyLayout";
-import Button from "@/components/ui/Button";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildCaseStudyPageJsonLd } from "@/lib/schema/caseStudyPage";
@@ -27,16 +26,14 @@ export async function generateMetadata({
   );
 
   if (!post) {
-    return {
-      title: "Case Study Not Found - Geekonomy",
-      description: "The requested case study could not be found.",
-    };
+    notFound();
   }
 
   const requestedCategory = category.toLowerCase();
   const hasCategory = post.category
     .map(slugify)
     .some((cat) => cat === requestedCategory);
+  if (!hasCategory) notFound();
 
   // Always use the first category for canonical URL to avoid duplicate content issues
   const canonicalCategory = slugify(post.category[0] || "case-study");
@@ -93,22 +90,13 @@ export default async function CaseStudyPage({
 }: {
   params: Promise<{ category: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { category, slug } = await params;
 
   const post = caseStudies.find(
     (c) => c.slug.toLowerCase() === slug.toLowerCase()
   );
 
-  if (!post) {
-    return (
-      <div className="container mx-auto px-4 text-center py-20">
-        <h1 className="text-4xl font-bold mb-4">Case Study Not Found</h1>
-        <Link href="/case-studies">
-          <Button variant="primary">Back to Case Studies</Button>
-        </Link>
-      </div>
-    );
-  }
+  if (!post || !post.category.map(slugify).includes(category.toLowerCase())) notFound();
 
   const canonicalCategory = slugify(post.category[0] || "case-study");
 

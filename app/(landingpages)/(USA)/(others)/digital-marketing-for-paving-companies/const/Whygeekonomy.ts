@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Funnel,
   Settings,
@@ -52,3 +54,10 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for Paving Marketing?",
+  intro: ["A paving company can‘t do marketing just once in a while, it should be a marketing company that takes care of your marketing agenda. Geekonomy will prepare an online marketing plan according to your services, areas, competitors, lead-generation goals, and contractor marketing guidelines."],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

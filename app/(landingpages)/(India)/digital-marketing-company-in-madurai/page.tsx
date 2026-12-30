@@ -1,17 +1,24 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import WhatWeDo from "./components/Whatwedo";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import CTA from "./components/CTA";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import RightStrategy from "./components/Rightstrategy";
-import Industries from "./components/Industries";
-import BussinessGrowth from "./components/Bussinessgrowth";
-import BusinessGoal from "./components/Businessgoal";
-import BussinessStrategy from "./components/Bussinessstrategy";
 import LocationList from "@/components/landingpagelocations/Locationlist";
 import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { strategyContent } from "./const/Bussinessstrategy";
+import { servicesContent } from "./const/Whatwedo";
+import { industriesContent } from "./const/Industries";
+import { goalContent } from "./const/Businessgoal";
+import { rightContent } from "./const/Rightstrategy";
+import { growthContent, growthCardsContent } from "./const/Bussinessgrowth";
+import { ctaContent } from "./const/CTA";
+import { whyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-02T08:00:00.000Z";
 
@@ -50,19 +57,21 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <BussinessStrategy/>
-      <WhatWeDo/>
-      <Industries/>
-      <BusinessGoal/>
-      <RightStrategy/>
-      <BussinessGrowth/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ImageCardSection content={strategyContent} />
+      <ImageCardSection content={servicesContent} />
+      <CTAButton text="Get Your Free Digital Marketing Strategy" />
+      <CardSection content={industriesContent} />
+      <CardSection content={goalContent} />
+      <CardSection content={rightContent} />
+      <StepSection content={growthContent} />
+      <ImageCardSection content={growthCardsContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-company-in-madurai" />
       <LandingPageMap location="madurai" />
-      <LocationList region="india" HidecurrentSlug="digital-marketing-company-in-madurai"/>
+      <LocationList region="india" HidecurrentSlug="digital-marketing-company-in-madurai" />
       </main>
   );
 }

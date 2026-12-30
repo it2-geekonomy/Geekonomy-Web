@@ -1,19 +1,24 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import WhySpecialized from "./components/Whyspecialized";
-import WhatWeDo from "./components/Whatwedo";
-import LogisticsType from "./components/Logisticstype";
-import LeadGeneration from "./components/Leadgeneration";
-import SeoStrategy from "./components/Seostrategy";
-import Conversion from "./components/Conversion";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import OurProcess from "./components/Ourprocess";
-import MeasurableGrowth from "./components/Measurablegrowth";
-import FAQ from "./components/FAQ";
-import CTA from "./components/CTA";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { specializedContent } from "./const/Whyspecializedlist";
+import { servicesContent } from "./const/Whatwedo";
+import { logisticsContent } from "./const/logisticstypelist";
+import { leadContent } from "./const/Leadgeneration";
+import { seoContent } from "./const/Seostrategy";
+import { conversionContent } from "./const/Conversion";
+import { whyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/CTA";
+import { processContent } from "./const/Ourprocess";
+import { growthContent } from "./const/Measurablegrowth";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-08-26T08:00:00.000Z";
 
@@ -52,18 +57,18 @@ export default function Home() {
         }}
       />
 
-     <Hero />
-     <WhySpecialized/>
-     <WhatWeDo />
-     <LogisticsType/>
-     <LeadGeneration/>
-     <SeoStrategy/>
-     <Conversion />
-     <WhyGeekonomy/> 
-     <CTA />
-     <OurProcess/>
-     <MeasurableGrowth/>
-      <FAQ /> 
+      <Hero content={heroContent} />
+      <CardSection content={specializedContent} />
+      <CardSection content={servicesContent} />
+      <ImageCardSection content={logisticsContent} />
+      <StepSection content={leadContent} />
+      <CardSection content={seoContent} />
+      <CardSection content={conversionContent} />
+      <CardSection content={whyContent} />
+      <CTA content={ctaContent} />
+      <StepSection content={processContent} />
+      <CardSection content={growthContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-for-logistics-companies" />
       <LandingPageMap location="usa" />
       </main>

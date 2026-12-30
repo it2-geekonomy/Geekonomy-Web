@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const StrategyBussinessItems = [
   {
@@ -39,3 +40,14 @@ export const StrategyBussinessItems = [
     ]
   },
 ];
+
+export const strategyContent = {
+  label: "Built for Your Business",
+  heading: "Marketing Strategies Built for Window & Door Companies",
+  intro: [
+    "The average window and door buyer usually doesn't call the first person they find. He will weigh options such as product selection, installation options, customer reviews, warranties, service areas, pricing information, and competitors before asking for an estimate from window companies. You need to market to him throughout that process and offer a compelling reason to select your company.",
+    "Geekonomy develops a digital marketing approach based on the behavior of how homeowners look for, compare, and buy from window companies, utilizing email marketing to engage potential customers."
+  ],
+  columns: 3,
+  items: StrategyBussinessItems
+} satisfies ImageCardContent;

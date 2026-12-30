@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
     Search,
@@ -48,3 +50,10 @@ export const services = [
     },
 
 ];
+
+export const servicesContent = {
+  label: "WHAT WE DO",
+  heading: "Digital Marketing Services for Logistics Companies",
+  intro: ["Your logistics business needs more than visibility; it needs to connect with 3PLs and complementary businesses to thrive. It needs a digital marketing strategy that delivers the right services to the right customers based on market research and generates leads for your sales team, utilizing digital marketing solutions to enhance visibility. Geekonomy unites several digital marketing channels to enable logistics companies to enhance visibility, drive targeted prospects, and increase conversions through industry insights and AI-driven tactics."],
+  card: services,
+} satisfies IconCardLayout;

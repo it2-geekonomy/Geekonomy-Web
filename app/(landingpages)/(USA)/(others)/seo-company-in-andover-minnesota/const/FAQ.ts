@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "What does an SEO company in Andover MN do?",
@@ -28,3 +29,9 @@ export const faqs = [
     a: ["Yes. Existing websites can undergo SEO audits. A website audit is best at determining relevant issues such as technical fix, content gaps, content optimization possibilities, keyword gaps, internal linking issues, local SEO opportunity and possible conversion issues."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions About SEO in Andover",
+  faqs: faqs
+} satisfies FAQContent;

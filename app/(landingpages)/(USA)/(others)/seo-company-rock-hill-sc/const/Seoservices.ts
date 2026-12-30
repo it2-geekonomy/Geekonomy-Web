@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Settings,
@@ -43,3 +44,15 @@ export const Items = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services Built Around Your Business Goals",
+  intro: [
+    "Good SEO is not putting a few pages up on your site or that couple of killer keywords for your locations. Your website needs the right blend of performance, relevant content, local signals, and authority to perform consistently in search."
+  ],
+  bottom: [
+    "These services are integrated within a strategic SEO plan aimed at generating targeted natural search visitors and making search visibility work for you."
+  ],
+  card: Items
+} satisfies IconCardLayout;

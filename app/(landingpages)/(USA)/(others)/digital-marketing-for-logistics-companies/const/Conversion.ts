@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   ChartColumnIncreasing,
@@ -46,3 +48,13 @@ export const ConversionItems = [
     desc: "Your lead generation efforts in logistics must not stop at form submission; consider email marketing as part of your comprehensive marketing strategy to nurture prospects further and improve brand awareness. When you track conversions and see which channels, landing pages, and campaigns produce the best opportunities, your sales and marketing teams will have a clearer picture of where your growth is coming from.",
   },
 ];
+
+export const conversionContent = {
+  label: "Conversion",
+  heading: "Turn Logistics Website Traffic Into Leads",
+  intro: [
+    "Driving more visitors to your logistics website is only of value if you are able to convert visitors into customers through effective digital marketing solutions and by building a logistics marketing strategy. Your website needs to be simple for prospects to understand what you do, select the appropriate service, and then act, ensuring a seamless engagement and conversion process.",
+    "**Targeted Website Traffic:** Geekonomy is about converting targeted website traffic into sales leads.",
+  ],
+  card: ConversionItems,
+} satisfies IconCardLayout;

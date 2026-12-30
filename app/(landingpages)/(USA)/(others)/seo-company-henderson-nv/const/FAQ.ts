@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "How much does SEO cost in Henderson, NV?",
@@ -32,3 +33,9 @@ export const faqs = [
     a: ["Search Engine Optimization SEO can work to help attract more relevant visitors to your site by improving visibility for searches that relate to your products/services. The other side of Lead generation however also relies heavily on; search intent, the experience of your website, offers, calls to action and conversion optimization."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs
+} satisfies FAQContent;

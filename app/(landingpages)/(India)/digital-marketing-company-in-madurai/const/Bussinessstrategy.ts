@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const types = [
   {
@@ -15,3 +16,15 @@ export const types = [
     ]
   },
 ];
+
+export const strategyContent = {
+  label: "Business Strategy",
+  heading: "Grow Your Business With a Digital Strategy Built for Madurai",
+  intro: [
+    "Most consumers today will research about a product or a service online even before coming to the store, calling up a service provider, shopping or buying. Hence it becomes crucial to find a place in a competitive market. As a Madurai business you can make a notable difference in enquiries and sales by appearing in search results for your products and services through effective digital marketing solutions.",
+    "Having a robust local strategy means your business will show at every touchpoint that your prospective customer might use including Google Search, Google Maps, other social media and online channels where they are already searching (particularly paid social media marketing channels). Instead of only using one way to attract customers, our approach integrates paid and organic advertising, online content and social channels into a seamless user experience.",
+    "Being a digital marketing agency in Madurai we look at your target audience, geography, competitor landscape, industry, search patterns, business objectives and then guide you on where you need to invest your marketing budget."
+  ],
+  columns: 2,
+  items: types
+} satisfies ImageCardContent;

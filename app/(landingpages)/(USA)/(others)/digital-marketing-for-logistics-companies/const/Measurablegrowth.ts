@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Funnel,
   Phone,
@@ -39,3 +41,11 @@ export const MeasurableGrowthItems = [
     desc: "Link marketing leads generated to your sales process to gain insights into where your prospects are coming from and which campaigns are generating potential revenue.",
   },
 ];
+
+export const growthContent = {
+  label: "Measurable Growth",
+  heading: "Results That Matter to Logistics Businesses",
+  intro: ["Digital marketing will have to help produce real business growth, not by producing impressions, clicks, or traffic figures, but by addressing market trends and pain points relevant to industrial marketing. Geekonomy will display only those numbers that indicate your marketing efforts are bringing in the right kind of customers, creating real sales opportunities, and enhancing your industrial marketing strategies."],
+  card: MeasurableGrowthItems,
+  bottom: ["Our mission is straightforward: convert digital visibility into qualified leads that enable the growth of a sustainable logistics business. Building a sustainable logistics business requires a strong focus on effective marketing for logistics companies that emphasize eco-friendly practices and on-time delivery."],
+} satisfies IconCardLayout;

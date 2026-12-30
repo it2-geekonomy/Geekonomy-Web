@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Funnel,
@@ -52,3 +53,16 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Digital Marketing Company in Jaipur?",
+  intro: [
+    "Selecting a digital marketing partner is not just about selecting an agency to do SEO, Google AdWords, Social media, or content; it’s about finding the best digital marketing company that aligns with your goals. The question is whether these activities are associated with your business strategy and can generate results that contribute to your growth and success.",
+    "Geekonomy combines strategic thinking with professional digital marketing to drive results.. Brand identityTechnology and digital marketing are essential for implementing proven SEO strategies effectively. to inform a new, more connected approach to growth through responsive digital marketing strategies."
+  ],
+  bottom: [
+    "The purpose isn’t about boosting your company’s visibility on the web. The objective is to create the digital growth system where visibility becomes attention, attention becomes qualified leads, and leads become customers."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Phone,
   MapPin,
@@ -43,3 +44,18 @@ export const Items = [
     ]
   },
 ];
+
+export const strategyContent = {
+  label: "SEO Strategy",
+  heading: "A Chapel Hill Focused SEO Strategy That Works",
+  intro: [
+    "Getting ranked in local search is more than just knocking out a city name. Your local search engine optimization needs to match what Chapel Hill people are looking for, what they are seeking in services, and what companies are trying to rank best for these.",
+    "Geekonomy develops a Chapel Hill SEO Company plan based on these key issues to achieve better visibility and more quality leads."
+  ],
+  cta: {
+    "title": "Not sure where to start?",
+    "description": "We help Chapel Hill businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    "buttonText": "Get a Free Plan"
+  },
+  card: Items
+} satisfies IconCardLayout;

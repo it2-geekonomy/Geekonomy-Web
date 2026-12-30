@@ -1,3 +1,4 @@
+import type { ComparisonContent } from "@/lib/constants/Landingpagetypes";
 
 export const rows = [
   { 
@@ -55,3 +56,32 @@ export const rows = [
     selfManaged: "Not applicable",
   },
 ];
+
+export const comparisonContent = {
+  label: "CLEAR COMPARISON",
+  heading: "What Makes Our Approach Different From a Typical Digital Marketing Agency?",
+  intro: [
+    "There are a great many marketing agencies in Jaipur that do SEO, paid advertising, manage social media, or do content marketing. Many of those will offer the same services. The distinction is often in the realm of leading digital marketing strategies. how they tie into the proven SEO strategies that enhance online visibility. those services back to the business.",
+    "Geekonomy follows a more holistic view of professional digital marketing to enhance organic traffic. We analyze your brand, marketing channels, technology, customer experiences, and commercial objectives first, then determine what should be implemented."
+  ],
+  columns: [
+    {
+      "key": "need",
+      "label": "What Your Jaipur Business Needs"
+    },
+    {
+      "key": "geekonomy",
+      "label": "Geekonomy (Jaipur-Specific)",
+      "highlight": true
+    },
+    {
+      "key": "generalist",
+      "label": "Generalist Agency"
+    },
+    {
+      "key": "selfManaged",
+      "label": "Self-Managed Marketing"
+    }
+  ],
+  rows: rows
+} satisfies ComparisonContent;

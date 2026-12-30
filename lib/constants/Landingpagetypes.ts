@@ -83,8 +83,12 @@ export interface IconCardLayout {
   subheading?: string;
   intro?: string[];
   flow?: string[];
+  flowLabel?: string;
   card: CardContent[];
+  detailCards?: { title: string; desc: string | string[] }[];
+  tagPanel?: { heading: string; tags: string[] };
   bottom?: string[];
+  bottomHeading?: string;
   cta?: CTACard;
 }
 
@@ -107,6 +111,9 @@ export interface ImageCardContent {
   bottom?: string[];
   items: CardItem[];
   columns?: 2 | 3 | 4;
+  hideHeader?: boolean;
+  flow?: string[];
+  cta?: CTACard;
 }
 
 export const gridCols = {
@@ -131,6 +138,7 @@ export interface ImageContentList {
   bullets?: string[];
   cards?: CardContent[];
   flow?: string[];
+  flowLabel?: string;
   bottom?: string[];
   image: string;
   imageAlt: string;
@@ -148,7 +156,9 @@ export interface ServingNearbyContent {
   intro: string[];
   image: string;
   imageAlt: string;
+  areasIntro?: string;
   areas: string[];
+  detailCards?: { title: string; desc: string | string[] }[];
   subheading?: string;
   bottom?: string[];
 }
@@ -170,6 +180,10 @@ export interface OurProcessContent {
   intro: string[];
   bottom?: string[];
   flow?: string[];
+  flowHeading?: string;
+  flowIntro?: string;
+  subheading?: string;
+  subintro?: string[];
   steps: ProcessStep[];
 }
 
@@ -196,4 +210,14 @@ export interface TextSectionContent {
 
 export interface TextSectionProps {
   content: TextSectionContent;
+}
+
+/* ---------- Comparison table ---------- */
+export interface ComparisonContent {
+  label: string;
+  heading: string;
+  intro: string[];
+  columns: { key: string; label: string; highlight?: boolean }[];
+  rows: Record<string, string>[];
+  bottom?: string[];
 }

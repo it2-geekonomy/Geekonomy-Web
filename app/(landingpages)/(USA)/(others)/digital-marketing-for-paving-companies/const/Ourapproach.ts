@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -32,3 +34,11 @@ export const flow = [
   "Growth",
   "More Jobs",
 ];
+
+export const processContent = {
+  label: "Our Approach",
+  heading: "A Digital Marketing Strategy Built Around Your Paving Goals",
+  intro: ["You need to develop your marketing plan with respect to the areas you wish to grow your paving company in and the specific services you wish to market through online marketing for paving companies, especially targeting local paving. We employ a targeted process in our online marketing for paving to help find opportunities that are aligned with your business objectives."],
+  steps,
+  flow,
+} satisfies OurProcessContent;

@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   MapPin,
@@ -68,3 +70,13 @@ export const ServiceItems = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "Services",
+  heading: "Digital Marketing Services in Ocean Springs",
+  intro: [
+    "Your business in Ocean Springs must attract the family living in Ocean Springs, the traveler visiting Ocean Springs, the resident of the neighboring community, and the online searcher who ventures online before buying. Your plan should include an understanding of those unique searchers, not a one size fits all campaign just for business owners.",
+    "Geekonomy integrates SEO, local search, paid advertising, social media, content and conversion optimization to assist businesses in creating awareness and attracting more valuable enquiries.",
+  ],
+  card: ServiceItems,
+} satisfies IconCardLayout;

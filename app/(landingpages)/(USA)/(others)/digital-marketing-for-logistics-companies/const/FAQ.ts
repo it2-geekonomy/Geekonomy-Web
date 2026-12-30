@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "What digital marketing services do logistics companies need?",
@@ -32,3 +34,9 @@ export const faqs = [
     a: "ROI can be measured by correlating marketing spend with quantifiable leads, quoting requests, conversions, cost of sales, sales opportunities, and ultimately income from marketing-sourced prospects.",
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs: faqs.map(({ q, a }) => ({ q, a: [a] })),
+} satisfies FAQContent;

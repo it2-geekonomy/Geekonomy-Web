@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 
 export const steps = [
   {
@@ -60,3 +62,11 @@ export const flow = [
   "Optimize",
   "Scale",
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "Our Ocean Springs Digital Marketing Process",
+  intro: ["A successful campaign must have a defined process, from research at the beginning to optimization throughout. Geekonomy follows an established framework that aligns strategy, execution and measurable results to create the foundation for consistent digital strategy delivery."],
+  steps,
+  flow,
+} satisfies OurProcessContent;

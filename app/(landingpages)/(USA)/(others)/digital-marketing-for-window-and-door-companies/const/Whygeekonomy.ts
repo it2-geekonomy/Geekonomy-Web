@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Funnel,
   Settings,
@@ -52,3 +53,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy for Window & Door Marketing?",
+  intro: [
+    "Your marketing must be designed to deliver the right amount of leads and sales rather than meaningless KPIs which boost the figures on the report but do not actually improve the performance of your business.",
+    "Geekonomy integrates industry-specific strategy with SEO, paid advertising, local search, and conversion optimization to develop a window and door customer-centric marketing approach."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

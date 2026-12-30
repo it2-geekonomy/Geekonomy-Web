@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Phone,
   Search,
@@ -51,3 +52,12 @@ export const Items = [
     ]
   },
 ];
+
+export const resultsContent = {
+  label: "SEO Results",
+  heading: "SEO Results That Matter to Your Chapel Hill Business",
+  intro: [
+    "Your SEO should accomplish much more than simply placing you higher up on the search engine results page. Well thought out SEO should enable your business to be more easily discovered, target the right groups of people, and open more channels for inquiries and sales."
+  ],
+  card: Items
+} satisfies IconCardLayout;

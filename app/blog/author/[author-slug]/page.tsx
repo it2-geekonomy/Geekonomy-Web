@@ -41,7 +41,7 @@ export async function generateMetadata({
       canonical: url,
     },
     openGraph: {
-      title: `${authorInfo.name} - ${authorInfo.role} | Geekonomy Blog`,
+      title: `${authorInfo.name} - ${authorInfo.role} | Author Geekonomy`,
       description:
         authorInfo.metaDescription ||
         authorInfo.biography ||
@@ -57,7 +57,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${authorInfo.name} - ${authorInfo.role} | Geekonomy Blog`,
+      title: `${authorInfo.name} - ${authorInfo.role} | Author Geekonomy`,
       description:
         authorInfo.metaDescription ||
         authorInfo.biography ||

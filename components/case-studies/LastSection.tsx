@@ -5,7 +5,7 @@ import { Typography } from "../ui/Typography";
 const LastSection: React.FC = () => {
   return (
     <>
-      <div className="flex flex-col items-center text-center">
+      <div className="flex flex-col items-center text-center bg-black">
         <Typography
           as="p"
           variant="display-xl"

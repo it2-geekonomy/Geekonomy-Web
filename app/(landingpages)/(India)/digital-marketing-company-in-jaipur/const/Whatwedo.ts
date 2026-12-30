@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   Target,
@@ -68,3 +69,13 @@ export const WhatWeDoItems = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "what we do",
+  heading: "Digital Marketing Services in Jaipur",
+  intro: [
+    "All of your customers will go through several points of contact before spending. They could find you via Google Search, browse competitors’ sites and social assets, click an ad, read reviews, or come back because they saw your brand elsewhere.",
+    "Geekonomy spans all these touchpoints with an integrated digital marketing approach. We develop strategies and deploy services to grow online presence, take advantage of relevant demand, drive qualified traffic, and optimize conversion funnels."
+  ],
+  card: WhatWeDoItems
+} satisfies IconCardLayout;

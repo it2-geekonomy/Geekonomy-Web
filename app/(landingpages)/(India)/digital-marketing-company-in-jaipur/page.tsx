@@ -1,22 +1,31 @@
 import type { Metadata } from "next";
 import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
-import Hero from "./components/Herosection";
-import BussinessGoal from "./components/Bussinessgoal";
-import WhatWeDo from "./components/Whatwedo";
-import WhyJaipur from "./components/Whyjaipur";
-import ServiceAreas from "./components/Acrossjaipur";
-import StrategyWork from "./components/Strategywork";
-import StrategyBussiness from "./components/Strategybussiness";
-import WhatWorks from "./components/Whatworks";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import CTA from "./components/CTA";
-import Comparison from "./components/Clearcomparison";
-import Collaborate from "./components/Collaborate";
-import FAQ from "./components/FAQ";
-import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
-import LocationList from "@/components/landingpagelocations/Locationlist";
 import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import ComparisonTable from "@/components/Landingpage/ComparisonTable";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
+import LandingPageForm from "@/components/forms/LandingPageForm";
+import LocationList from "@/components/landingpagelocations/Locationlist";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { goalContent } from "./const/Bussinessgoal";
+import { servicesContent } from "./const/Whatwedo";
+import { jaipurContent } from "./const/Whyjaipur";
+import { nearbyContent } from "./const/Acrossjaipur";
+import { processContent } from "./const/Strategywork";
+import { businessContent } from "./const/Strategybussiness";
+import { worksContent } from "./const/Whatworks";
+import { whyContent } from "./const/Whygeekonomy";
+import { ctaContent } from "./const/CTA";
+import { comparisonContent } from "./const/Clearcomparison";
+import { collaborateContent } from "./const/Collaborate";
+import { faqContent } from "./const/FAQ";
 
 const pageSEO = landingPageSEO.DMJaipur;
 const MODIFIED_DATE =
@@ -39,22 +48,23 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <BussinessGoal/>
-      <WhatWeDo/>
-      <WhyJaipur/>
-      <ServiceAreas/>
-      <StrategyWork/>
-      <StrategyBussiness/>
-      <WhatWorks/>
-      <WhyGeekonomy/>
-      <CTA/>
-      <Comparison/>
-      <Collaborate/>
-      <FAQ /> 
+      <Hero content={heroContent} />
+      <ImageCardSection content={goalContent} />
+      <CardSection content={servicesContent} />
+      <CardSection content={jaipurContent} />
+      <ServingNearby content={nearbyContent} />
+      <CTAButton text="Get Your Free Digital Marketing Strategy" />
+      <StepSection content={processContent} />
+      <ImageCardSection content={businessContent} />
+      <CardSection content={worksContent} />
+      <CardSection content={whyContent} />
+      <CTA content={ctaContent} />
+      <ComparisonTable content={comparisonContent} />
+      <CardSection content={collaborateContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-company-in-jaipur" />
       <LandingPageMap location="jaipur" />
-      <LocationList region="india" HidecurrentSlug="digital-marketing-company-in-jaipur"/>
+      <LocationList region="india" HidecurrentSlug="digital-marketing-company-in-jaipur" />
       </main>
   );
 }

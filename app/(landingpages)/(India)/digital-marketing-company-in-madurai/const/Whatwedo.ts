@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 export const WhatWeDoItems = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/seopaving.png",
@@ -42,3 +43,14 @@ export const WhatWeDoItems = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "what we do",
+  heading: "Digital Marketing Services for Madurai Businesses",
+  intro: [
+    "Your clients can find your business on Google, Maps, social network, paid ads, or a suggestion online. It is very important for a marketing company to have an overall approach. That’s why an effective strategy must involve various channels instead of treating them individually. Social media management is definitely one.",
+    "We offer tailor made digital marketing solutions. digital marketing solutions in Madurai tailored according to your business, customers, competitors and stage of business."
+  ],
+  columns: 3,
+  items: WhatWeDoItems
+} satisfies ImageCardContent;

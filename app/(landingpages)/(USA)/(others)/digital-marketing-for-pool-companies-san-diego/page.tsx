@@ -1,19 +1,29 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import Strategywins from "./components/Strategywins";
-import Serviceares from "./components/Serviceareas";
-import Services from "./components/Services";
-import Businesstypes from "./components/Businesstypes";
-import Highintent from "./components/Highintent";
-import Ourapproach from "./components/Ourapproach";
-import Whyus from "./components/Whygeekonomy";
-import Measurablegrowth from "./components/Measurablegrowth";
-import FAQ from "./components/FAQ";
-import Comparision from "./components/Comparision";
-import DataCompliance from "./components/Datacompliance";
-import TargetCTA from "./components/TargetingCTA";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import ComparisonTable from "@/components/Landingpage/ComparisonTable";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/hero";
+import { strategyContent } from "./const/strategy";
+import { nearbyContent } from "./const/nearby";
+import { servicesContent } from "./const/services";
+import { businessTypesContent } from "./const/businessTypes";
+import { highIntentContent } from "./const/highIntent";
+import { processContent } from "./const/process";
+import { targetingContent } from "./const/targeting";
+import { whyContent } from "./const/why";
+import { comparisonContent } from "./const/comparison";
+import { metricsContent } from "./const/metrics";
+import { complianceContent } from "./const/compliance";
+import { faqContent } from "./const/faq";
 
 const PUBLISHED_DATE = "2026-08-20T08:00:00.000Z";
 
@@ -52,21 +62,22 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <Strategywins />
-      <Serviceares />
-      <Services />
-      <Businesstypes />
-      <Highintent />
-      <Ourapproach />
-      <TargetCTA />
-      <Whyus />
-      <Comparision />
-      <Measurablegrowth />
-      <DataCompliance />
-      <FAQ />
+      <Hero content={heroContent} />
+      <ImageContent content={strategyContent} />
+      <ServingNearby content={nearbyContent} />
+      <CardSection content={servicesContent} />
+      <ImageCardSection content={businessTypesContent} />
+      <CardSection content={highIntentContent} />
+      <StepSection content={processContent} />
+      <CTA content={targetingContent} />
+      <CardSection content={whyContent} />
+      <ComparisonTable content={comparisonContent} />
+      <CTAButton text="Get a Free Consultation" />
+      <CardSection content={metricsContent} />
+      <CardSection content={complianceContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="digital-marketing-for-pool-companies-san-diego" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d429155.64976173657!2d-117.43739978192153!3d32.8246330485614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9530fad921e4b%3A0xd3a21fdfd15df79!2sSan%20Diego%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1788843602160!5m2!1sen!2sin" />
+      <LandingPageMap location="san_diego" />
     </main>
   );
 }

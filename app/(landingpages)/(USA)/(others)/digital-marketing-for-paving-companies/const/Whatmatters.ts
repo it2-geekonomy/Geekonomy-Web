@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 import {
   Phone,
   DollarSign,
@@ -56,3 +58,23 @@ export const tags = [
   "Conversion rates",
   "Revenue attribution",
 ];
+
+export const metricsContent = {
+  label: "Track What Matters",
+  heading: "Track the Leads That Matter",
+  intro: [
+    "Of course, traffic and rankings are important in the paving industry, but they aren‘t the whole story. Traffic on your paving marketing should be given no weight unless it produces data and business opportunities.",
+    "We track the metrics that connect marketing activity to your sales pipeline, including:",
+  ],
+  card: metrics,
+  cta: {
+    title: "Not sure where to start?",
+    description: [
+      "Every paving company is different. We’ll create a custom digital marketing strategy based on your goals, service area, target customers, and the channels most likely to generate qualified paving leads.",
+      "From SEO and local search to PPC and lead generation, we’ll focus on what helps turn more searches into quote requests, paving projects, and new customers.",
+    ],
+    buttonText: "Get a Free Plan",
+  },
+  tagPanel: { heading: "Metrics We Track", tags },
+  bottom: ["This gives you a much clearer picture of what is working and where best to use your marketing budget in order to have the biggest effect."],
+} satisfies IconCardLayout;

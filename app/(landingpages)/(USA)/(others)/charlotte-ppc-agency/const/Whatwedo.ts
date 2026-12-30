@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
     Settings,
     Search,
@@ -52,3 +53,10 @@ export const services = [
         desc: "Monitor campaign success using key performance metrics: conversions, cost per lead, click-through rate, conversion rate, and return on ad spend. Continually optimize campaigns so they adapt to changing search habits and performance metrics.",
     },
 ];
+
+export const servicesContent = {
+  label: "WHAT WE DO",
+  heading: "PPC Services Built for Charlotte Businesses",
+  intro: ["Geekonomy offers complete PPC management from Charlotte to help businesses reach people actively searching for what they have to offer. Campaign architecture, keyword research, conversion measurement, and ongoing program optimization everything related to your paid search program is designed to be the most effective for your campaign."],
+  card: services,
+} satisfies IconCardLayout;

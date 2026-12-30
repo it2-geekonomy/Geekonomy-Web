@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   MapPin,
@@ -46,3 +48,19 @@ export const SeoStrategyItems = [
     desc: "Search is not just about blue-link results anymore. Make sure your content can define your brand‘s service, knowledge, and business environment to build a more solid base for your presence in contemporary search experiences and AI-powered discovery.",
   },
 ];
+
+export const seoContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategy for Logistics Companies",
+  intro: [
+    "A logistics SEO strategy must not be focused just on enhancing visibility for generic, industry terms, but also on specialized services that meet buyer personas. Instead, it should enable your business to be found by the exact services, locations, industries, and solutions your customers are searching for.",
+    "Geekonomy develops SEO plans based on search intent, topical relevance, and monetization to bring more high-value organic traffic, enhancing visibility and engagement.",
+  ],
+  card: SeoStrategyItems,
+  cta: {
+    title: "Every logistics business is different",
+    description: "We build the channel mix around your services, markets, and sales cycle.",
+    buttonText: "Get a Free Strategy",
+  },
+  bottom: ["The outcome is an SEO strategy aimed not just at ranking for more keywords, but at being found by the right customers, those most likely to become leads."],
+} satisfies IconCardLayout;
