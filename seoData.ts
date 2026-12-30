@@ -81,13 +81,33 @@ const seoData: Record<string, SEOData> = {
     twitterHandle: "@Geekonomy",
   },
 
+  "privacy-policy": {
+    title: "Privacy Policy For Users | Geekonomy",
+    description:
+      "Learn how Geekonomy collects, uses, protects, and manages your personal information when you use our website and services.",
+    url: "https://thegeekonomy.com/privacy-policy",
+    canonical: "https://thegeekonomy.com/privacy-policy",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
+    twitterHandle: "@Geekonomy",
+  },
+
+  "terms-and-conditions": {
+    title: "Terms & Conditions | Geekonomy",
+    description:
+      "Read Geekonomy’s Terms & Conditions to understand the rules, responsibilities, and terms that apply when you use our website and services.",
+    url: "https://thegeekonomy.com/terms-and-conditions",
+    canonical: "https://thegeekonomy.com/terms-and-conditions",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
+    twitterHandle: "@Geekonomy",
+  },
+
   about: {
     title: "About Geekonomy | Strategy, Branding & Growth Systems",
     description:
       "Discover Geekonomy's journey building growth systems for businesses through integrated strategy, technology, branding, and marketing solutions.",
     url: "https://thegeekonomy.com/about",
     canonical: "https://thegeekonomy.com/about",
-    image: "https://thegeekonomy.com/assets/og-about.jpg",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
     twitterHandle: "@Geekonomy",
   },
 
