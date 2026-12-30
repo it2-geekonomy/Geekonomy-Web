@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+  devIndicators: false,
 
   async redirects() {
     return [
@@ -17,6 +18,20 @@ const nextConfig: NextConfig = {
         destination: "/blog/what-makes-a-good-business-website-in-the-uk",
         permanent: true,
       },
+      { source: "/30", destination: "/", permanent: true },
+      { source: "/1", destination: "/", permanent: true },
+      { source: "/seo-company-bexley-georgia", destination: "/", permanent: true },
+      { source: "/59", destination: "/", permanent: true },
+      { source: "/47", destination: "/", permanent: true },
+      { source: "/24", destination: "/", permanent: true },
+      { source: "/62", destination: "/", permanent: true },
+      { source: "/65", destination: "/", permanent: true },
+      { source: "/19", destination: "/", permanent: true },
+      { source: "/31", destination: "/", permanent: true },
+      { source: "/16", destination: "/", permanent: true },
+      { source: "/43", destination: "/", permanent: true },
+      { source: "/our-work", destination: "/how-we-work", permanent: true },
+      { source: "/success-lab", destination: "/", permanent: true },
     ];
   },
 
