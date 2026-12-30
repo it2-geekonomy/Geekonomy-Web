@@ -16,6 +16,7 @@ const brandingCostUKContent: BlogContentItem[] = [
   p("Knowing how much branding costs in the UK, London is fine but before that, we should clarify what exactly you pay for. It is a fact that not everything is just a logo; there is a whole system that defines the look, the feel, and the interaction of your business with your customers."),
   p("The breakdown of the branding costs:"),
   p('<div class="bg-gradient-to-br from-[#1a1a1a] to-[#2d2d2d] border-2 border-[#69AE44] rounded-lg sm:rounded-xl p-4 sm:p-6 md:p-8 my-4 sm:my-6 md:my-8 text-center max-w-full box-border"><p class="text-white font-bold mb-2 sm:mb-3 md:mb-4 text-base sm:text-xl md:text-2xl leading-tight break-words">Need a Brand That Stands Out?</p><p class="text-white/70 mb-3 sm:mb-4 md:mb-6 text-sm sm:text-base md:text-lg leading-snug break-words">Get branding that builds recognition and trust. We deliver identity and strategy that fits your budget.</p><a href="/contact-us" data-blog-cta class="inline-block bg-[#69AE44] text-white font-bold py-2.5 px-4 text-sm sm:py-3.5 sm:px-6 sm:text-base md:py-3.5 md:px-8 rounded-full no-underline transition-all duration-300 ease-in-out hover:opacity-90">Schedule Your Free Consultation</a></div>'),
+  h2("What Services Are Included in a Complete Branding"),
   h3("1. Brand Strategy"),
   p("Brand strategy is the foundation from which a great brand is born. The process includes market research, competitor analysis, customer profiling, and determining the unique value of the brand."),
   p("It implies the questions like:"),

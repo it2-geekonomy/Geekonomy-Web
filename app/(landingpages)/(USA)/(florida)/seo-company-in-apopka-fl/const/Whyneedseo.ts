@@ -5,6 +5,7 @@ import {
   Target,
   Monitor,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -43,3 +44,15 @@ export const Items = [
     ]
   },
 ];
+
+export const whyNeedSeoContent = {
+  label: "Why Need SEO Services",
+  heading: "Why Local Businesses Need SEO Services",
+  intro: [
+    "Consumers frequently use search engines to locate products, services, and local companies. Being visible in the organic search results can increase the chances that your business will be noticed when the consumer is researching, and may provide them the information they need to make a contact decision before they ever pick up the phone.",
+  ],
+  card: Items,
+  bottom: [
+    "In a local search fight of local Apopka SEO services, an Apopka SEO Company with experience may offer a framework that can be used to improve site visibility, better direct messaging to relevant groups of audience, and offer additional consumer insight.",
+  ],
+} satisfies IconCardLayout;

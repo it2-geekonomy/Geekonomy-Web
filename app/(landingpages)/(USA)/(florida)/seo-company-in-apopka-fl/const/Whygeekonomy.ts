@@ -5,6 +5,7 @@ import {
   Target,
   Settings,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -43,3 +44,15 @@ export const WhyGeekonomyItems = [
     ]
   }
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your SEO Company in Apopka",
+  intro: [
+    "Search engine optimization is most effective when it fits into an overall picture of your business, your markets, your customers, your competitors and the overall search arena. Geekonomy applies a personalized approach to search engine optimization instead of generic tick a box solutions. We find opportunities across your entire website and implement a seo strategy that is built around the searches that matter for your business.",
+  ],
+  card: WhyGeekonomyItems,
+  bottom: [
+    "Geekonomy integrates all of these factors to form a measured SEO campaign for the business which seeks to improve its organic ranking. We aim to establish a search structure that can hold the business as its progression continues.",
+  ],
+} satisfies IconCardLayout;

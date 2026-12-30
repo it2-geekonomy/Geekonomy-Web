@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -50,3 +51,17 @@ export const flow = [
   "Optimize",
   "Scale",
 ];
+
+export const processContent = {
+  label: "Strategy that Works",
+  heading: "How Our Digital Marketing Strategy Works",
+  intro: [
+    "Successful online marketing and website development begin well in advance of a campaign. We get to grips with where your business is now, where you want to take it to, and what is stopping customers from making the decision to buy.",
+    "The Geekonomy Growth Model. Geekonomy uses a consistent Growth Model that links research, strategy, execution, technology, metrics, and optimization in a continuous, iterative process. Each marketing touchpoint supports that business goal."
+  ],
+  bottom: [
+    "Hence, the result is a system of digital marketing that gets smarter with each iteration and is capable of sustaining business growth as opposed to just increasing traffic temporarily."
+  ],
+  steps: steps,
+  flow: flow
+} satisfies OurProcessContent;

@@ -35,3 +35,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "A Data-Driven Local SEO Strategy for Pompano Beach Businesses",
+  intro: [
+    "Real local SEO goes beyond a handful of on-site improvements. Geekonomy leverages data, search trends, competitor information and performance analysis to craft a plan that can evolve with your business. Each phase is dedicated to identifying opportunities, deploying impactful enhancements and tracking success.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

@@ -5,6 +5,7 @@ import {
   Target,
   Settings,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -43,3 +44,15 @@ export const Items = [
     ]
   },
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "Local Keyword Strategy for Apopka Business",
+  intro: [
+    "Local SEO begins by researching how your ideal customers are already searching for your products and services.Geekonomy will create a cross-section of your keywords that we will use to tie your essential services to potentially self-targeted location searches.",
+  ],
+  card: Items,
+  bottom: [
+    "Geekonomy involves service keywords, location, search intent and other supporting information in order to build a local keyword strategy that can be adapted according to developments within your business and the search environment.",
+  ],
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const types = [
   {
@@ -29,3 +30,15 @@ export const flow = [
   "Sales",
   "Growth",
 ];
+
+export const goalContent = {
+  label: "Business Goal",
+  heading: "Digital Marketing Built Around Your Business Goals",
+  intro: [
+    "Digital marketing performs most effectively when each channel plays a defined part in achieving your business’s tangible goal, particularly when working with a top digital marketing agency in Jaipur. Rather than using SEO, paid advertising, social media, content, and conversion optimization as distinct initiatives, Geekonomy integrates them into a strategy built around how your customers find, consider, and purchase from you.",
+    "The beginning: We seek to comprehend your business model, your target audience, market and competitors, current digital presence, as well as the growth objectives. Then, we determine the opportunities and channels most capable of delivering sensible results, whether it is more qualified website visitors, inquiries, higher conversion rates, or more revenue."
+  ],
+  columns: 2,
+  items: types,
+  flow: flow
+} satisfies ImageCardContent;

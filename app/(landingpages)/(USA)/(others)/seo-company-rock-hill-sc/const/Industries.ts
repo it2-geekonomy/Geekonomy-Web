@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const Lists = [
   {
@@ -31,3 +32,17 @@ export const Lists = [
     desc: "No matter if you own a car dealership, restaurant, general contractor company, online retailer, or other local business, the strategy is adjusted around how your customers search and buy.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies for Rock Hill Industries",
+  intro: [
+    "Various businesses will have different search journeys and attract potential customers in different ways. There might be a homeowner looking for a local supplier or a professional services business that requires trust and authority through educational content and material. Your SEO program should take this into account.",
+    "The Airlock of Your Industry. The benchmarks of search strategy based on your audience, services, competition and buy process."
+  ],
+  bottom: [
+    "The aim is not to employ a generic method. The aim is to develop an SEO plan in accordance with your customers, your business sector and the terms probably to boost your growth."
+  ],
+  columns: 3,
+  items: Lists
+} satisfies ImageCardContent;

@@ -1,4 +1,6 @@
 
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -21,3 +23,17 @@ export const Lists = [
     desc: "Local retailers and specialty businesses can use SEO to connect product and service searches with their physical or online presence. We combine local optimization with relevant website content to help customers discover what your business offers.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO Strategies for Different Fort Walton Beach Industries",
+  intro: [
+    "Every business competes for different searches, customers, and buying decisions. A local contractor may need to generate calls and quote requests, while a hospitality business may focus on bookings and destination-related searches. Your SEO strategy should reflect those differences.",
+    "Geekonomy creates industry-specific strategies based on your services, competition, customers, and geographic reach. Our approach can support businesses such as:",
+  ],
+  items: Lists,
+  columns: 4,
+  bottom: [
+    "As a Fort Walton Beach SEO company, Geekonomy doesn't rely on a one-size-fits-all checklist. We build the campaign around **how your customers search and what actions you want them to take after finding your business**.",
+  ],
+} satisfies ImageCardContent;

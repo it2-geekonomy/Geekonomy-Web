@@ -1,3 +1,4 @@
+import type { ServingNearbyContent } from "@/lib/constants/Landingpagetypes";
 export const jaipurareas = [
   "C-Scheme",
   "Malviya Nagar",
@@ -27,3 +28,21 @@ export const cards = [
         ],
     },
 ];
+
+export const nearbyContent = {
+  label: "Across Jaipur, Rajasthan",
+  heading: "Digital Marketing for Businesses Across Jaipur",
+  intro: [
+    "Jaipur is the place your customers are searching not just for businesses, but for solutions, services and providers! On Google Search and Maps, through paid advertising and social media, every click could be your business's growth and success.",
+    "Geekonomy develops internet marketing campaigns based on the principles of the best digital marketing practices tailored for Rajasthan. research into the locations that your customers are searching, what they look for, and what strategies to customize for your audience. makes businesses grow by leveraging innovative marketing techniques."
+  ],
+  areasIntro: "We can build location-aware strategies for businesses serving areas such as:",
+  image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/jaipur-areas.png",
+  imageAlt: "jaipur areas",
+  bottom: [
+    "This is what the Jaipur digital marketing strategy boils down to: it’s not about the dream of being everywhere, but about being the leading digital marketing provider in the pink city. More Recognizable brands are built through effective website design and development company services., relevant, and competitive where trusted digital marketing solutions are essential.",
+    "Potential Customers are actually more likely to engage with a brand that understands their journey and offers customized solutions. searching for personalized marketing strategies that yield measurable results."
+  ],
+  areas: jaipurareas,
+  detailCards: cards.map(({ title, paragraphs }) => ({ title, desc: paragraphs }))
+} satisfies ServingNearbyContent;

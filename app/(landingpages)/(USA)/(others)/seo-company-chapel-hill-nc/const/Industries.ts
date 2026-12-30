@@ -1,3 +1,4 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
 
 export const Lists = [
   {
@@ -26,3 +27,13 @@ export const Lists = [
     desc: "For e-commerce sites, SEO can also increase visibility for non-branded searches. We work to improve your category and product pages, technical issues, on-site architecture and content to communicate relevancy and product information to Google (and other engines).",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Chapel Hill Businesses",
+  intro: [
+    "No two businesses are alike; we each have unique customers, competitors and search opportunities. Geekonomy recommends SEO actions that are relevant to your business niche, offerings, customer persona and growth objectives, instead of a generic list."
+  ],
+  columns: 3,
+  items: Lists
+} satisfies ImageCardContent;

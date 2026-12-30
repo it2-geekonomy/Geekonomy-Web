@@ -1,19 +1,25 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import WhatWeDo from "./components/Whatwedo";
-import ServiceAreas from "./components/Serviceareas";
-import Howitworks from "./components/Howitworks";
-import YourGoal from "./components/Yourgoal";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import GoogleAds from "./components/Googleads";
-import Industry from "./components/Industry";
-import Measures from "./components/Measurewhatmatters";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import PPCManagment from "./components/PPCmanagmentcost";
-import CTA from "./components/CTA";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { servicesContent } from "./const/Whatwedo";
+import { areasContent } from "./const/Serviceareas";
+import { processContent } from "./const/Howitworks";
+import { goalsContent } from "./const/Yourgoal";
+import { whyContent } from "./const/Whygeekonomy";
+import { googleAdsContent } from "./const/Googleads";
+import { industriesContent } from "./const/Industry";
+import { ctaContent } from "./const/CTA";
+import { measuresContent } from "./const/Measurewhatmatters";
+import { costContent } from "./const/PPCmanagmentcost";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-08-25T08:00:00.000Z";
 
@@ -52,20 +58,20 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <WhatWeDo />
-      <ServiceAreas />
-      <Howitworks />
-      <YourGoal />
-      <WhyGeekonomy />
-      <GoogleAds />
-      <Industry />
-      <CTA />
-      <Measures />
-      <PPCManagment />
-      <FAQ />
+      <Hero content={heroContent} />
+      <CardSection content={servicesContent} />
+      <ServingNearby content={areasContent} />
+      <StepSection content={processContent} />
+      <CardSection content={goalsContent} />
+      <CardSection content={whyContent} />
+      <CardSection content={googleAdsContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={measuresContent} />
+      <CardSection content={costContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="charlotte-ppc-agency" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d208642.48358318326!2d-80.98696795635306!3d35.20550234178583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88541fc4fc381a81%3A0x884650e6bf43d164!2sCharlotte%2C%20NC%2C%20USA!5e0!3m2!1sen!2sin!4v1788843336005!5m2!1sen!2sin" />
+      <LandingPageMap location="charlotte" />
       </main>
   );
 }

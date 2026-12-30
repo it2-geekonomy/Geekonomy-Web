@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   MapPin,
@@ -27,3 +28,12 @@ export const Items = [
     ]
   },
 ];
+
+export const mattersContent = {
+  label: "SEO Matters",
+  heading: "SEO Services Built for Enfield, CT Businesses",
+  intro: [
+    "All good SEO should be designed around how your customers actually search for businesses in your area. Geekonomy offers bespoke SEO campaigns, which enable businesses to build on their visibility within the relevant Google results pages, while simultaneously developing an experience on the website that will convert visitors into new customers."
+  ],
+  card: Items
+} satisfies IconCardLayout;

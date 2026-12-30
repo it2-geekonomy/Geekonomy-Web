@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "How Can an SEO Company in Lakewood Ranch, FL Help My Business?",
@@ -32,3 +34,9 @@ export const faqs = [
     a: ["Geekonomy takes a customized approach that combines technical SEO, local search optimization, content strategy, on-page optimization, and conversion-focused improvements. Rather than treating SEO as a single tactic, the strategy considers how different parts of your website and search presence work together."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

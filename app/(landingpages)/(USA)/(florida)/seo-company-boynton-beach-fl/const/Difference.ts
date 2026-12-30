@@ -4,6 +4,7 @@ import {
   Target,
   BarChart,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,15 @@ export const Items = [
     ]
   }
 ];
+
+export const differenceContent = {
+  label: "Difference",
+  heading: "What Makes Geekonomy Different?",
+  intro: [
+    "When selecting an SEO associate you need to look beyond just rankings and consider how search visibility creates the actual business. Geekonomy creates strategies according to your business objectives, target market, services, and competition.",
+  ],
+  card: Items,
+  bottom: [
+    "With Geekonomy being a **boynton seo company** it balances local search knowledge with a strategic, permanent position of increasing your business‘s online body.",
+  ],
+} satisfies IconCardLayout;

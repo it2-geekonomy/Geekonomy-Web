@@ -1,4 +1,6 @@
 
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const Lists = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/home-service-2.webp",
@@ -41,3 +43,14 @@ export const Lists = [
     desc: "Businesses selling products online or from a physical location can use SEO to improve product, category, informational, and location-based search visibility.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "Local SEO for Different Casselberry Businesses",
+  intro: [
+    "Different businesses attract customers through different search behaviors. A service provider may need visibility for urgent local searches, while a professional practice may depend on service-specific queries, reviews, and location-based discovery. Geekonomy develops SEO strategies around these differences rather than applying the same approach to every business.",
+    "A seo company casselberry Florida strategy can be adapted for businesses such as:",
+  ],
+  items: Lists,
+  columns: 4,
+} satisfies ImageCardContent;

@@ -8,7 +8,6 @@ import Footer from "@/components/shared/Footer";
 import GeekonomyChatWidget from "@/components/chatbot/GeekonomyChatWidget";
 import DisableRightClick from "@/components/shared/DisableRightClick";
 import { NavbarHeightProvider } from "@/contexts/NavbarHeightContext";
-import { getDynamicSEODataFromHeaders } from "@/seoData";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -18,14 +17,9 @@ const poppins = Poppins({
 
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://thegeekonomy.com";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const seoData = await getDynamicSEODataFromHeaders("home");
-
-  return {
+export const metadata: Metadata = {
     metadataBase: new URL(baseUrl),
     applicationName: "Geekonomy",
-    title: seoData.title,
-    description: seoData.description,
     icons: {
       icon: [
         { url: "/Logo.png", sizes: "any" },
@@ -35,30 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
         { url: "/Logo.png", sizes: "180x180", type: "image/png" },
       ],
     },
-    robots: {
-      index: true,
-      follow: true,
-    },
-    alternates: {
-      canonical: seoData.canonical,
-    },
-    openGraph: {
-      title: seoData.title,
-      description: seoData.description,
-      url: seoData.url,
-      siteName: "Geekonomy",
-      type: "website",
-      images: seoData.image ? [{ url: seoData.image }] : [],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: seoData.title,
-      description: seoData.description,
-      images: seoData.image ? [seoData.image] : [],
-      creator: seoData.twitterHandle,
-    },
-  };
-}
+};
 
 export default function RootLayout({
   children,
@@ -107,7 +78,19 @@ fbq('track', 'PageView');`,
             `,
           }}
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+              })(window, document, "clarity", "script", "zrbiafida5");
+            `,
+          }}
+        />
         <meta name="msvalidate.01" content="2C4A40D8C27949A5C618815C1EF6B161" />
+        
       </head>
       <body
         className={`${poppins.variable} antialiased`}

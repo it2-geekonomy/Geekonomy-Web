@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   StickyNote,
@@ -43,3 +44,12 @@ export const Items = [
     ]
   },
 ];
+
+export const strategyContent = {
+  label: "SEO Strategy",
+  heading: "A Complete SEO Strategy for Henderson Businesses",
+  intro: [
+    "To achieve a powerful SEO campaign, keywords alone will not do it. Our SEO Company Henderson NV approach is to utilize a mixture of technical enhancements, quality content, local optimization, and link-building to build up a strong foundation that will result in consistent organic growth."
+  ],
+  card: Items
+} satisfies IconCardLayout;

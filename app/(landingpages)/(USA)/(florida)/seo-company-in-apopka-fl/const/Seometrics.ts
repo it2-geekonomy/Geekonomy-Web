@@ -6,6 +6,7 @@ import {
   TrendingUp,
   Eye
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,15 @@ export const Items = [
     ]
   }
 ];
+
+export const seoMetricsContent = {
+  label: "SEO Metrics",
+  heading: "Measure Your SEO Performance",
+  intro: [
+    "Rankings are just one of many metrics that SEO performance should be measured by. Geekonomy will keep track of many different metrics so you can see how well your website performs in organic search and where further opportunities exist.",
+  ],
+  card: Items,
+  bottom: [
+    "When you track several different areas of search performance, an Apopka FL SEO company can go further than ranking reports to measure the impact of organic search on your overall digital marketing objectives.",
+  ],
+} satisfies IconCardLayout;

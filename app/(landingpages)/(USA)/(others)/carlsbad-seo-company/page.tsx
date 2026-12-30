@@ -1,16 +1,24 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import WhatWeDo from "./components/Whatwedo";
-import Seoservices from "./components/Seoservices";
-import Whyus from "./components/Whyus";
-import CTA from "./components/CTA";
-import Localsearch from "./components/localsearch";
-import Tablesection from "./components/Tablesection";
-import Ourapproach from "./components/Ourapproach";
-import Growth from "./components/Growth";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ServingNearby from "@/components/Landingpage/NearbyArea";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import ComparisonTable from "@/components/Landingpage/ComparisonTable";
+import { heroContent } from "./const/Herosection";
+import { servicesContent } from "./const/Whatwedo";
+import { areasContent } from "./const/Seoservices";
+import { whyContent } from "./const/Whyus";
+import { ctaContent } from "./const/CTA";
+import { localContent } from "./const/Localsearch";
+import { comparisonContent, comparisonButtonText } from "./const/Tablesection";
+import { processContent } from "./const/Ourapproach";
+import { growthContent } from "./const/Growth";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-08-24T08:00:00.000Z";
 
@@ -49,18 +57,19 @@ export default function Home() {
         }}
       />
 
-      <Hero />
-      <WhatWeDo />
-      <Seoservices />
-      <Whyus />
-      <CTA />
-      <Localsearch />
-      <Tablesection />
-      <Ourapproach />
-      <Growth />
-      <FAQ />
+      <Hero content={heroContent} />
+      <CardSection content={servicesContent} />
+      <ServingNearby content={areasContent} />
+      <CardSection content={whyContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={localContent} />
+      <ComparisonTable content={comparisonContent} />
+      <CTAButton text={comparisonButtonText} />
+      <StepSection content={processContent} />
+      <CardSection content={growthContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="carlsbad-seo-company" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53464.376156503786!2d-117.329011005328!3d33.12160865692995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dc73453f3bee59%3A0xa4cb5592fcf65d2f!2sCarlsbad%2C%20CA%2C%20USA!5e0!3m2!1sen!2sin!4v1788843432005!5m2!1sen!2sin" />
+      <LandingPageMap location="carlsbad" />
       </main>
   );
 }

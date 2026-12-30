@@ -6,6 +6,7 @@ import {
   Funnel,
   MapPin,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const WhyGeekonomyItems = [
   {
@@ -51,3 +52,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyGeekonomyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Fort Walton Beach SEO Company?",
+  intro: [
+    "Effective SEO requires more than optimizing a few keywords. It involves understanding your business, target customers, competition, website, and geographic market. Geekonomy develops a strategy around these factors so each part of the campaign supports your business goals.",
+  ],
+  card: WhyGeekonomyItems,
+} satisfies IconCardLayout;

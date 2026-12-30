@@ -35,3 +35,16 @@ export const Items = [
     ]
   }
 ];
+
+export const localSeoContent = {
+  label: "Local SEO Services",
+  heading: "A Local SEO Strategy Built Around Your Business",
+  intro: [
+    "Each business has unique customers, market and competition, services or products offered and development objectives. That is why we don´t offer an individual SEO checklist for all our clients. Our first step is to learn what your customers are looking for.",
+  ],
+  card: Items,
+  bottom: [
+    "The outcome is an SEO strategy to enhance **relevant visibility, qualified traffic, and business growth** not rankings.",
+  ],
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Settings,
@@ -67,3 +68,12 @@ export const Items = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "SEO Services",
+  heading: "Our Enfield SEO Services",
+  intro: [
+    "Geekonomy offers an integrated SEO service to increase your website‘s visibility and content relevance to attract and convert more high-quality prospects. Rather than focusing on one single optimization, Geekonomy works at technical, content, local search optimization and constant tracking level, to strengthen your natural search machine."
+  ],
+  card: Items
+} satisfies IconCardLayout;

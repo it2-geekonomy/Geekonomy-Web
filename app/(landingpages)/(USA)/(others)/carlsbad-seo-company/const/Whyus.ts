@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   MapPin,
   Target,
@@ -39,3 +40,11 @@ export const items = [
     desc: "The way people search is changing via AI Overviews and other AI-led discovery experiences. We organize content and amplify brand and entity signals so modern search systems better understand your business.",
   },
 ];
+
+export const whyContent: IconCardLayout = {
+  label: "WHY GEEKONOMY",
+  heading: "Why Choose Geekonomy as Your Carlsbad SEO Company?",
+  intro: ["SEO isn’t just about ranking at the top of the search results and getting more impressions and rankings. Geekonomy develops search strategies aligned with your business objectives, customers, competitive environment, and revenue opportunities so that organic visibility has a purpose"],
+  card: items,
+  bottom: ["Eager to enhance your search visibility in Carlsbad? Receive a tailor-made SEO plan from Geekonomy."],
+};

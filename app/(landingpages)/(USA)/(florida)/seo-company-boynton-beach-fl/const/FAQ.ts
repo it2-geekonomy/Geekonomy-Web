@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "What does a local SEO company in Boynton Beach, FL do?",
@@ -36,3 +38,9 @@ export const faqs = [
     ]
   }
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

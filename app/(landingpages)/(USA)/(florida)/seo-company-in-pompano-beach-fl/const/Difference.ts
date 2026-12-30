@@ -51,3 +51,13 @@ export const Items = [
     ]
   },
 ];
+
+export const differenceContent = {
+  label: "Difference",
+  heading: "What Makes Our SEO Approach Different?",
+  intro: [
+    "The local SEO campaign is effective when it has a strategy that ties the search results directly to your customers’ needs. We, at Geekonomy, aim at providing a solid foundation for all aspects of your website and local SEO, instead of leaning on one optimization technique.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

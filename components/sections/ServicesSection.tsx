@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Typography } from "@/components/ui/Typography";
-import { SERVICES } from "@/lib/constants";
+import { SERVICES, type Service } from "@/lib/constants";
 
 // Arrow icon component
 function ArrowIcon() {
@@ -30,7 +30,58 @@ const SERVICES_SECTION_LOGOS: string[] = [
   "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/bbef6d8e-166b-4ba9-aaaa-abbdb8131a74-Geekonomy%20Pillar%20Logos%20white-04.png",
   "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/55571d7d-238d-4fe1-ba5d-0ae6b99042fa-Geekonomy%20Pillar%20Logos%20white-05.png",
 ];
- 
+
+function ServiceCardBack({
+  service,
+  flipped,
+}: {
+  service: Service;
+  flipped: boolean;
+}) {
+  return (
+    <>
+      <div className="flex items-start justify-between mb-4 md:mb-5 xl:mb-6">
+        <div className="w-10 h-10 rounded-full flex items-center justify-center">
+          <Typography
+            as="span"
+            variant="body-lg"
+            className="text-white border border-[#69AE44] rounded-full w-8 h-8 font-normal flex items-center justify-center"
+          >
+            {service.number}
+          </Typography>
+        </div>
+        <div
+          className={`transition-colors duration-300 ${
+            flipped ? "text-white" : "text-white/20"
+          }`}
+        >
+          <ArrowIcon />
+        </div>
+      </div>
+
+      <Typography
+        as="h3"
+        variant="h1"
+        className="text-[#69AE44] font-bold mb-3 md:mb-4"
+      >
+        {service.name.split(" ").map((word, wordIndex) => (
+          <span key={wordIndex} className="block leading-[1.1]">
+            {word}
+          </span>
+        ))}
+      </Typography>
+
+      <Typography
+        as="p"
+        variant="body-xl"
+        className="text-white/90 font-normal leading-relaxed break-normal hyphens-none [overflow-wrap:normal] [word-break:normal] text-[15px] sm:text-[16px] md:text-[14px] lg:text-[15px] xl:text-[17px] 2xl:text-[18px]"
+      >
+        {service.description}
+      </Typography>
+    </>
+  );
+}
+
 export default function ServicesSection() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [tappedIndex, setTappedIndex] = useState<number | null>(null);
@@ -74,133 +125,98 @@ export default function ServicesSection() {
           </div>
 
           {/* Services Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-            {SERVICES.map((service, index) => (
-              <div
-                key={service.number}
-                role="button"
-                tabIndex={0}
-                onMouseEnter={() => setHoveredIndex(index)}
-                onMouseLeave={() => {
-                  setHoveredIndex(null);
-                  setTappedIndex(null);
-                }}
-                onClick={() => handleCardClick(index)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    e.preventDefault();
-                    handleCardClick(index);
-                  }
-                }}
-                className={`relative bg-black p-6 lg:p-6 xl:p-8 flex flex-col transition-all duration-300 cursor-pointer touch-manipulation ${
-                  isFlipped(index)
-                    ? "scale-105 z-10"
-                    : hoveredIndex !== null || tappedIndex !== null
-                    ? "opacity-70"
-                    : ""
-                }`}
-                style={{
-                  transform: isFlipped(index) ? "scale(1.05)" : "scale(1)",
-                }}
-              >
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 lg:gap-8 items-stretch">
+            {SERVICES.map((service, index) => {
+              const flipped = isFlipped(index);
+
+              return (
                 <div
-                  className="relative w-full min-h-[280px] md:min-h-[320px]"
-                  style={{
-                    transformStyle: "preserve-3d",
-                    perspective: "1000px",
+                  key={service.number}
+                  role="button"
+                  tabIndex={0}
+                  onMouseEnter={() => setHoveredIndex(index)}
+                  onMouseLeave={() => {
+                    setHoveredIndex(null);
+                    setTappedIndex(null);
                   }}
+                  onClick={() => handleCardClick(index)}
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      e.preventDefault();
+                      handleCardClick(index);
+                    }
+                  }}
+                  className={`relative md:h-full bg-black px-4 py-2 md:p-5 lg:p-6 xl:p-8 flex flex-col transition-opacity duration-300 cursor-pointer touch-manipulation ${
+                    flipped
+                      ? "z-10"
+                      : hoveredIndex !== null || tappedIndex !== null
+                      ? "opacity-70"
+                      : ""
+                  }`}
                 >
-                  {/* Flip inner: right-to-left = rotateY(-180deg) on hover */}
                   <div
-                    className="relative w-full h-full transition-transform duration-500 ease-in-out"
+                    className="relative w-full md:grow min-h-[148px] sm:min-h-[160px] md:min-h-[320px]"
                     style={{
                       transformStyle: "preserve-3d",
-                      transform: isFlipped(index)
-                        ? "rotateY(-180deg)"
-                        : "rotateY(0deg)",
+                      perspective: "1000px",
                     }}
                   >
-                    {/* Front – logo only; hide when flipped (iOS Safari ignores backfaceVisibility) */}
-                    <div
-                      className="absolute inset-0 flex items-center justify-center bg-black"
-                      style={{
-                        backfaceVisibility: "hidden",
-                        WebkitBackfaceVisibility: "hidden",
-                        visibility: isFlipped(index) ? "hidden" : "visible",
-                        opacity: isFlipped(index) ? 0 : 1,
-                      }}
-                    >
-                      <div className="w-40 h-40 sm:w-44 sm:h-44 md:w-60 flex items-center justify-center shrink-0">
-                        <img
-                          src={SERVICES_SECTION_LOGOS[index] ?? SERVICES_SECTION_LOGOS[0]}
-                          alt={service.name}
-                          loading="lazy"
-                          decoding="async"
-                          className="w-full h-full object-contain"
-                        />
+                    {flipped ? (
+                      <div className="invisible pointer-events-none" aria-hidden>
+                        <ServiceCardBack service={service} flipped />
                       </div>
-                    </div>
+                    ) : null}
 
-                    {/* Back – same existing card content; ensure on top on iOS */}
+                    {/* Flip inner: right-to-left = rotateY(-180deg) on hover */}
                     <div
-                      className="absolute inset-0 flex flex-col"
+                      className="absolute inset-0 w-full h-full transition-transform duration-500 ease-in-out"
                       style={{
-                        backfaceVisibility: "hidden",
-                        WebkitBackfaceVisibility: "hidden",
-                        transform: "rotateY(180deg) translateZ(1px)",
-                        visibility: isFlipped(index) ? "visible" : "hidden",
-                        opacity: isFlipped(index) ? 1 : 0,
-                        zIndex: isFlipped(index) ? 1 : 0,
+                        transformStyle: "preserve-3d",
+                        transform: flipped
+                          ? "rotateY(-180deg)"
+                          : "rotateY(0deg)",
                       }}
                     >
-                      <div className="flex items-start justify-between mb-6">
-                        <div className="w-10 h-10 rounded-full flex items-center justify-center">
-                          <Typography
-                            as="span"
-                            variant="body-lg"
-                            className="text-white border border-[#69AE44] rounded-full w-8 h-8 font-normal flex items-center justify-center"
-                          >
-                            {service.number}
-                          </Typography>
-                        </div>
-                        <div
-                          className={`transition-colors duration-300 ${
-                            isFlipped(index)
-                              ? "text-white"
-                              : "text-white/20"
-                          }`}
-                        >
-                          <ArrowIcon />
+                      {/* Front – logo only; hide when flipped (iOS Safari ignores backfaceVisibility) */}
+                      <div
+                        className="absolute inset-0 flex items-center justify-center bg-black"
+                        style={{
+                          backfaceVisibility: "hidden",
+                          WebkitBackfaceVisibility: "hidden",
+                          visibility: flipped ? "hidden" : "visible",
+                          opacity: flipped ? 0 : 1,
+                        }}
+                      >
+                        <div className="w-36 h-36 sm:w-40 sm:h-40 md:w-full md:max-w-60 md:h-auto md:aspect-square flex items-center justify-center shrink min-w-0">
+                          <img
+                            src={SERVICES_SECTION_LOGOS[index] ?? SERVICES_SECTION_LOGOS[0]}
+                            alt={service.name}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-contain"
+                          />
                         </div>
                       </div>
 
-                      <Typography
-                        as="h3"
-                        variant="h1"
-                        className="text-[#69AE44] font-bold mb-4"
+                      {/* Back – same existing card content; ensure on top on iOS */}
+                      <div
+                        className="absolute inset-0 flex flex-col"
+                        style={{
+                          backfaceVisibility: "hidden",
+                          WebkitBackfaceVisibility: "hidden",
+                          transform: "rotateY(180deg) translateZ(1px)",
+                          visibility: flipped ? "visible" : "hidden",
+                          opacity: flipped ? 1 : 0,
+                          zIndex: flipped ? 1 : 0,
+                        }}
                       >
-                        {service.name.split(" ").map((word, wordIndex) => (
-                          <span
-                            key={wordIndex}
-                            className="block leading-[1.1]"
-                          >
-                            {word}
-                          </span>
-                        ))}
-                      </Typography>
-
-                      <Typography
-                        as="p"
-                        variant="body-xl"
-                        className="text-white/90 font-normal"
-                      >
-                        {service.description}
-                      </Typography>
+                        <ServiceCardBack service={service} flipped={flipped} />
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

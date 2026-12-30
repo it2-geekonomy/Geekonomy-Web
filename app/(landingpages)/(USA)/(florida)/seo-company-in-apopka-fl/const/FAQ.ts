@@ -1,3 +1,5 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
+
 export const faqs = [
   {
     q: "How much does SEO cost in Apopka?",
@@ -32,3 +34,9 @@ export const faqs = [
     a: ["Conventional SEO and local SEO. Traditional SEO is generally directed at improving organic visibility in a broad context whereas local SEO additionally targets geographic relevance and searches connected to a local area/lake. Combining these two approaches for a company‘s local customer presence results in a more holistic search approach."]
   },
 ];
+
+export const faqContent = {
+  label: "ANSWERS",
+  heading: "Frequently Asked Questions",
+  faqs,
+} satisfies FAQContent;

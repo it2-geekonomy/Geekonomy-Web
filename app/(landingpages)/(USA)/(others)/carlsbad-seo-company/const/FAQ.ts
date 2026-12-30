@@ -1,3 +1,4 @@
+import type { FAQContent } from "@/lib/constants/Landingpagetypes";
 export const faqs = [
   {
     q: "What does a Carlsbad SEO company do?",
@@ -28,3 +29,10 @@ export const faqs = [
     a: "Start with an SEO strategy or audit for your current capability. Geekonomy can evaluate your search presence and competition, your technical platform, content and local presence and develop a laser-targeted SEO plan for your business.",
   },
 ];
+
+export const faqContent: FAQContent = {
+  label: "ANSWERS",
+  heading: "Carlsbad SEO Company FAQs",
+  intro: ["The questions we hear most from Carlsbad businesses."],
+  faqs: faqs.map(({ q, a }) => ({ q, a: [a] })),
+};

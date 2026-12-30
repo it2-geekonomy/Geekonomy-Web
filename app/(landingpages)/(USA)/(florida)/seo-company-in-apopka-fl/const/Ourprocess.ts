@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -42,3 +44,15 @@ export const steps = [
     ]
   }
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works as Apopka SEO Company",
+  intro: [
+    "An SEO strategy is not something that can be implemented on its own; it involves a process of research, optimization, content, and ongoing analysis. Geekonomy uses a proven, step-by-step process to look for opportunities, optimize your site, and develop your website's comprehensive organic search profile for your company.",
+  ],
+  steps,
+  bottom: [
+    "This way, Geekonomy can also plan the first steps of its SEO campaign based on research and indicators instead of conjecture. Every step is indeed used to enhance and strengthen your business‘s online presence.",
+  ],
+} satisfies OurProcessContent;

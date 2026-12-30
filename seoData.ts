@@ -1,4 +1,5 @@
 import { blogSEOData } from "@/lib/blog/seoData";
+import type { Metadata } from "next";
 
 export interface SEOData {
   title: string;
@@ -7,6 +8,29 @@ export interface SEOData {
   canonical: string;
   image?: string;
   twitterHandle?: string;
+}
+
+export function createPageMetadata(data: SEOData): Metadata {
+  return {
+    title: data.title,
+    description: data.description,
+    alternates: { canonical: data.canonical },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url: data.url,
+      siteName: "Geekonomy",
+      type: "website",
+      images: data.image ? [{ url: data.image }] : [],
+    },
+    twitter: {
+      card: data.image ? "summary_large_image" : "summary",
+      title: data.title,
+      description: data.description,
+      images: data.image ? [data.image] : [],
+      creator: data.twitterHandle,
+    },
+  };
 }
 
 export function getBaseUrl(): string {
@@ -38,12 +62,11 @@ export async function getBaseUrlFromHeaders(): Promise<string> {
 }
 
 export function getDynamicSEOData(key: string): SEOData {
-  return normalizeSeoData(key, getBaseUrl());
+  return normalizeSeoData(key);
 }
 
 export async function getDynamicSEODataFromHeaders(key: string): Promise<SEOData> {
-  const baseUrl = await getBaseUrlFromHeaders();
-  return normalizeSeoData(key, baseUrl);
+  return normalizeSeoData(key);
 }
 
 // Static SEO data (non-blog pages) - triggering deploy
@@ -98,15 +121,6 @@ const seoData: Record<string, SEOData> = {
     twitterHandle: "@Geekonomy",
   },
 
-  "our-work": {
-    title: "Our Work | Portfolio & Case Studies",
-    description:
-      "View Geekonomy's portfolio showcasing innovative branding, digital marketing campaigns, and full-stack development projects.",
-    url: "https://thegeekonomy.com/our-work",
-    canonical: "https://thegeekonomy.com/our-work",
-    image: "https://thegeekonomy.com/assets/og-home.jpg",
-    twitterHandle: "@Geekonomy",
-  },
 
   careers: {
     title: "Careers at Geekonomy | Join Our Team",
@@ -124,7 +138,7 @@ const seoData: Record<string, SEOData> = {
       "Explore expert blogs on web design, SEO, and marketing by Geekonomy. Learn digital strategies to grow your business smarter.",
     url: "https://thegeekonomy.com/blog",
     canonical: "https://thegeekonomy.com/blog",
-    image: "https://thegeekonomy.com/assets/og-blog.jpg",
+    image: "https://thegeekonomy.com/assets/og-home.jpg",
     twitterHandle: "@Geekonomy",
   },
 };
@@ -139,12 +153,14 @@ function getAllSEOData(): Record<string, SEOData> {
   };
 }
 
-export function getStaticSEOData(key: string): SEOData {
-  return getAllSEOData()[key] || getAllSEOData().home;
+export function getStaticSEOData(key: string): SEOData | undefined {
+  return Object.prototype.hasOwnProperty.call(getAllSEOData(), key)
+    ? getAllSEOData()[key]
+    : undefined;
 }
 
 export function getPreferredBaseUrl(): string {
-  return process.env.NEXT_PUBLIC_BASE_URL || "https://thegeekonomy.com";
+  return (process.env.NEXT_PUBLIC_BASE_URL || "https://thegeekonomy.com").replace(/\/+$/, "");
 }
 
 /** Stable pathname from any absolute URL (drops duplicate slashes, bad host data in content files cannot skew canonical). */
@@ -168,16 +184,19 @@ export function getBlogPostCanonicalUrl(slug: string): string {
   return `${getPreferredBaseUrl()}${path}`;
 }
 
-function normalizeSeoData(key: string, baseUrl: string): SEOData {
+function normalizeSeoData(key: string): SEOData {
   const productionBaseUrl = getPreferredBaseUrl();
-  const data = getAllSEOData()[key] || getAllSEOData().home;
+  const data = getStaticSEOData(key);
+  if (!data) {
+    throw new Error(`Missing SEO data for "${key}".`);
+  }
 
   const postSlug = slugFromBlogPostSeoKey(key);
   if (postSlug) {
     const path = "/" + ["blog", postSlug].join("/");
     return {
       ...data,
-      url: `${baseUrl}${path}`,
+      url: `${productionBaseUrl}${path}`,
       canonical: `${productionBaseUrl}${path}`,
     };
   }
@@ -188,7 +207,7 @@ function normalizeSeoData(key: string, baseUrl: string): SEOData {
 
     return {
       ...data,
-      url: `${baseUrl}${urlPath}`,
+      url: `${productionBaseUrl}${urlPath}`,
       canonical: `${productionBaseUrl}${canonicalPath}`,
     };
   } catch (error) {

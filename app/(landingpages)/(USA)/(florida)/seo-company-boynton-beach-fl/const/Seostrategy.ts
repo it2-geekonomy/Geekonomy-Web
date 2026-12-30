@@ -4,6 +4,7 @@ import {
   Compass,
   Target,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -35,3 +36,18 @@ export const Items = [
     ]
   }
 ];
+
+export const seoStrategyContent = {
+  label: "SEO Strategy",
+  heading: "SEO Strategies Built Around Your Boynton Beach Market",
+  intro: [
+    "Each local market is different; different customers, different competitors and different searches. An SEO campaign should therefore be based around the fact you already have services which you offer and therefore you need to optimize for.",
+  ],
+  card: Items,
+  cta: {
+    title: "Not sure where to start?",
+    description:
+      "We help Boynton Beach businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    buttonText: "Get a Free Plan",
+  },
+} satisfies IconCardLayout;

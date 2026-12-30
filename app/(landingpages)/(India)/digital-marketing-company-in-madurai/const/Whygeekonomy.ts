@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Funnel,
   Layers,
@@ -59,3 +60,13 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Businesses Choose Geekonomy for Digital Marketing in Madurai",
+  intro: [
+    "Selecting a digital marketing partner is not just about selecting the best digital marketing agency; it is about choosing a marketing team that will understand your needs. You want a marketing team that understands your business objectives, is able to adapt the strategy to changing market circumstances and concentrates on what really counts.",
+    "In Madurai for a pragmatic, aim oriented execution of digital marketing we integrate the different channels to provide a more seamless journey from discovery to enquiry thereby increasing engagement with the target audience and helping the business sustain."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Search,
@@ -53,3 +54,13 @@ export const WhatWorksItems = [
   },
 
 ];
+
+export const worksContent = {
+  label: "what's working in jaipur",
+  heading: "SEO, Paid Ads & Social Media Working Together",
+  intro: [
+    "Your customers don’t transition directly from those first initial touches to becoming a customer. For example, one individual might search for you to find your business, click on your link, visit your page, then see your brand again on social media before clicking on a paid ad and finally convert after shopping around.",
+    "Hence, Geekonomy perceives digital marketing as an integrative acquisition system. Not as disconnected channels."
+  ],
+  card: WhatWorksItems
+} satisfies IconCardLayout;

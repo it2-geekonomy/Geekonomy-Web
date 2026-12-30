@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import BuiltAround from "./components/Builtaround";
-import SeoServices from "./components/Seoservices";
-import OurProcess from "./components/Ourprocess";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { builtContent } from "./const/Builtaround";
+import { servicesContent } from "./const/Seoservices";
+import { processContent } from "./const/Ourprocess";
+import { industriesContent } from "./const/Industries";
+import { ctaContent } from "./const/CTA";
+import { whyContent } from "./const/Whygeekonomy";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-04T08:00:00.000Z";
 
@@ -47,16 +54,16 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/> 
-      <SeoServices /> 
-      <OurProcess/>
-      <Industries/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ImageContent content={builtContent} />
+      <CardSection content={servicesContent} />
+      <StepSection content={processContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-carmel-indiana" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48927.35321472479!2d-86.1735834471686!3d39.964656493119925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8814ad973033fa1d%3A0x43b9095f5f7b38fc!2sCarmel%2C%20IN%2C%20USA!5e0!3m2!1sen!2sin!4v1788842738789!5m2!1sen!2sin" />
+      <LandingPageMap location="carmel_indiana" />
       </main>
   );
 }

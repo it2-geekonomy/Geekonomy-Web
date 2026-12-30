@@ -1,3 +1,4 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
 
 export const steps = [
   {
@@ -57,3 +58,12 @@ export const steps = [
     ]
   },
 ];
+
+export const processContent = {
+  label: "Our Process",
+  heading: "How Geekonomy Helps You Compete in Local Search",
+  intro: [
+    "To do good SEO, you need a disciplined plan, regular maintenance, and continuous improvement. Geekonomy takes a comprehensive approach, integrating technical SEO, content, local search, and link-building into a cohesive program that will help boost your visibility and generate more leads."
+  ],
+  steps: steps
+} satisfies OurProcessContent;

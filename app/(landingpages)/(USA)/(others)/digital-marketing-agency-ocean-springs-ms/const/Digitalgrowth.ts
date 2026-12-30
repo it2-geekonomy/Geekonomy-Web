@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import {
   Eye,
@@ -52,3 +54,10 @@ export const Items = [
     ]
   },
 ];
+
+export const digitalGrowthContent = {
+  label: "Digital Growth Strategy",
+  heading: "A Local-First Digital Marketing Strategy for Ocean Springs",
+  intro: ["It‘s about what your customers are looking for locally and what they need before they even call you in the first place. If you own a business in Ocean Springs, you‘ll want to develop a local search engine marketing plan but keep your overall business focus and revenue in mind."],
+  card: Items,
+} satisfies IconCardLayout;

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   Search,
   MapPin,
@@ -59,3 +60,17 @@ export const Items = [
     ]
   }
 ];
+
+export const servicesContent = {
+  label: "SEO Services",
+  heading: "SEO Services for Frederick Businesses",
+  intro: [
+    "This is just the beginning of what your SEO plan must involve. Geekonomy tends to encompass the basic index building blocks that will assist in boosting business exposure and bringing customers to your door step."
+  ],
+  cta: {
+    "title": "Not sure where to start?",
+    "description": "We help Frederick, Maryland businesses improve search visibility, attract the right customers, and grow with a tailored SEO strategy.",
+    "buttonText": "Get a Free Plan"
+  },
+  card: Items
+} satisfies IconCardLayout;

@@ -8,9 +8,9 @@ import {
   Percent,
   Layout,
   DollarSign,
-  Search,
   MapPin,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const MetricsItems = [
   {
@@ -77,3 +77,17 @@ export const MetricsItems = [
     ],
   },
 ];
+
+export const seoMetricsContent = {
+  label: "Seo Metrics",
+  heading: "Track the SEO Metrics That Matter to Your Business",
+  intro: [
+    "SEO performance should be measured by more than where a few keywords appear in Google. The most useful metrics show whether your increased visibility is bringing the right audience to your website and creating meaningful business opportunities.",
+    "As a Fort Walton Beach SEO company, Geekonomy tracks performance across the areas that matter most to your campaign, including:",
+  ],
+  card: MetricsItems,
+  bottom: [
+    "Regular measurement also helps us identify what deserves more attention. If a page is receiving impressions but few clicks, we can improve its search presentation. If it attracts traffic but generates few enquiries, we can examine its content and conversion experience.",
+    "The goal is to turn SEO data into actionable decisions so your campaign becomes more effective as it grows.",
+  ],
+} satisfies IconCardLayout;

@@ -26,3 +26,17 @@ export const Lists = [
     desc: "The bigger the website, the more scalable everything needs to be in terms of... technical SEO, category and product optimization, location targeting, internal linking, content structure.",
   },
 ];
+
+export const industriesContent = {
+  label: "Industries",
+  heading: "SEO for Different Types of Coral Springs Businesses",
+  intro: [
+    "The way SEO works is different for every business, depending on what it is that you sell and the way in which your customers search for it. Each business is unique and so we go with the approach to SEO that best suits your business.",
+  ],
+  items: Lists,
+  columns: 3,
+  bottom: [
+    "No matter what your business is, our SEO company in Coral Springs is to bridge the gap between your website and the searches that have the best chance of translating into real business.",
+  ],
+} satisfies ImageCardContent;
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";

@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Eye,
@@ -60,3 +61,12 @@ export const WhyGeekonomyItems = [
     ]
   },
 ];
+
+export const whyContent = {
+  label: "Why Geekonomy",
+  heading: "Why Choose Geekonomy as Your Chapel Hill SEO Company?",
+  intro: [
+    "Partnering with the right local SEO company can be one of the most important decision making factors for your local business. Geekonomy offers a comprehensive approach to local search marketing that takes strategic SEO planning, technical optimization, content creation and local search knowledge into account."
+  ],
+  card: WhyGeekonomyItems
+} satisfies IconCardLayout;

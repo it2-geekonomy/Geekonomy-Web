@@ -1,17 +1,25 @@
 import type { Metadata } from "next";
-import Hero from "./components/Herosection";
-import Industries from "./components/Industries";
-import CTA from "./components/CTA";
-import WhyGeekonomy from "./components/Whygeekonomy";
-import FAQ from "./components/FAQ";
+import Hero from "@/components/Landingpage/Hero";
+import ImageContent from "@/components/Landingpage/Imagecontent";
+import CardSection from "@/components/Landingpage/Iconcardlayout";
+import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
+import StepSection from "@/components/Landingpage/Stepcardlayout";
+import CTA from "@/components/Landingpage/CTA";
+import CTAButton from "@/components/Landingpage/CTAbutton";
+import FAQ from "@/components/Landingpage/FAQ";
 import LandingPageForm from "@/components/forms/LandingPageForm";
-import { LandingPageMap } from "@/components/landingpagemap/Landingpagemap";
-import OurProcess from "./components/Ourprocess";
-import BuiltAround from "./components/Buildaround";
-import SeoServices from "./components/Seoservices";
-import LocalSearch from "./components/Localsearch";
-import SeoResults from "./components/Seoresults";
-import BusinessGrowth from "./components/Businessgrowth";
+import { LandingPageMap } from "@/components/Landingpage/Landingpagemap";
+import { heroContent } from "./const/Herosection";
+import { builtContent } from "./const/Buildaround";
+import { localContent } from "./const/Localsearch";
+import { servicesContent } from "./const/Seoservices";
+import { industriesContent } from "./const/Industries";
+import { growthContent } from "./const/Businessgrowth";
+import { processContent } from "./const/Ourprocess";
+import { ctaContent } from "./const/CTA";
+import { whyContent } from "./const/Whygeekonomy";
+import { resultsContent } from "./const/Seoresults";
+import { faqContent } from "./const/FAQ";
 
 const PUBLISHED_DATE = "2026-09-17T08:00:00.000Z";
 
@@ -50,19 +58,20 @@ export default function Home() {
         }}
       />
 
-      <Hero /> 
-      <BuiltAround/>
-      <LocalSearch/>
-      <SeoServices/>
-      <Industries/>
-      <BusinessGrowth/>
-      <OurProcess/>
-      <CTA/>
-      <WhyGeekonomy/>
-      <SeoResults/>
-      <FAQ />  
+      <Hero content={heroContent} />
+      <ImageContent content={builtContent} />
+      <CardSection content={localContent} />
+      <CardSection content={servicesContent} />
+      <ImageCardSection content={industriesContent} />
+      <CTAButton text="Get Your Free SEO Strategy" />
+      <CardSection content={growthContent} />
+      <StepSection content={processContent} />
+      <CTA content={ctaContent} />
+      <CardSection content={whyContent} />
+      <CardSection content={resultsContent} />
+      <FAQ content={faqContent} />
       <LandingPageForm landingPageSlug="seo-company-in-andover-minnesota" />
-      <LandingPageMap mapSrc= "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d44938.152241430944!2d-93.37730144510962!3d45.25518296556296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52b3162b7c8ec5f1%3A0x7133c5f5ac63120!2sAndover%2C%20MN%2055304%2C%20USA!5e0!3m2!1sen!2sin!4v1789638389158!5m2!1sen!2sin" />
+      <LandingPageMap location="andover_mn" />
       </main>
   );
 }

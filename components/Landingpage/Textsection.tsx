@@ -3,7 +3,7 @@ import { Boldtext } from "./Boldtext";
 import { TextSectionProps } from "@/lib/constants/Landingpagetypes";
 
 export default function TextSection({ content }: Readonly<TextSectionProps>) {
-  const { label, heading, paragraphs, subheading, flow } = content;
+  const { label, heading, paragraphs, subheading, groups, bottom, flow } = content;
 
   return (
     <section id="service" className="flex w-full flex-col items-center bg-black py-6 lg:py-10">
@@ -42,6 +42,40 @@ export default function TextSection({ content }: Readonly<TextSectionProps>) {
             </Typography>
           )}
         </div>
+
+        {!!groups?.length && (
+          <div className="grid w-full grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {groups.map(({ heading: groupHeading, items }) => (
+              <div key={groupHeading} className="flex justify-center md:justify-start">
+                <div className="flex w-full max-w-md flex-col space-y-4 text-white/90">
+                  <Typography variant="h3" as="h3" className="font-semibold text-white">
+                    {groupHeading}
+                  </Typography>
+                  <ul className="space-y-4">
+                    {items.map((item) => (
+                      <li key={item} className="pl-8 flex gap-4">
+                        <span className="mt-2.5 inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-[#69AE44]" />
+                        <Typography variant="body-xl" className="leading-relaxed">
+                          {item}
+                        </Typography>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {!!bottom?.length && (
+          <div className="flex w-full flex-col gap-4">
+            {bottom.map((paragraph, i) => (
+              <Typography key={i} variant="body-xl" className="leading-relaxed text-white/90">
+                {Boldtext(paragraph)}
+              </Typography>
+            ))}
+          </div>
+        )}
 
         {!!flow?.length && (
           <div className="overflow-x-auto rounded-2xl border border-[#69AE44] bg-[#69AE44]/10 p-7 lg:overflow-visible">

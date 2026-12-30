@@ -43,3 +43,16 @@ export const steps = [
     ]
   }
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our Coral Springs SEO Process",
+  intro: [
+    "Good SEO is a continual process of research, optimization, measuring and refining. We tailor each campaign to your business objectives; we then use statistical analysis to identify the next step.",
+  ],
+  steps,
+  bottom: [
+    "This organized method enables us to continue improving your SEO strategy as your business, competitors and search environment evolves.",
+  ],
+} satisfies OurProcessContent;
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";

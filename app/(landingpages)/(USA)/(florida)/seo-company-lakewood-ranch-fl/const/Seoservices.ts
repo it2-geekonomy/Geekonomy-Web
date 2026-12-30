@@ -6,6 +6,7 @@ import {
   Funnel,
   StickyNote,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,16 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our Lakewood Ranch SEO Services",
+  intro: [
+    "Every business has different customers, competitors, services, and growth objectives. That is why Geekonomy develops customized SEO strategies instead of applying the same checklist to every website. Our services cover the key areas needed to build stronger organic and local search visibility.",
+    "As a **Lakewood ranch seo company**, we combine local SEO, on-page optimization, technical SEO, content marketing, link building, and conversion-focused strategies to create a comprehensive search marketing foundation.",
+  ],
+  card: Items,
+  bottom: [
+    "If you are searching for an **seo company lakewood ranch fl** businesses can work with for a comprehensive search strategy, Geekonomy can bring these SEO services together into a customized plan based on your business goals.",
+  ],
+} satisfies IconCardLayout;

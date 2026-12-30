@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 import {
   Building2,
@@ -34,3 +35,16 @@ export const items = [
     desc: "Customer reviews can impact local ranking as well as purchasing decisions. We assist in integrating reputation and review factors into your general local SEO campaign and establish trust with potential clients.",
   },
 ];
+
+export const localContent: IconCardLayout = {
+  label: "Local Search",
+  heading: "Get Found by Customers Searching in Carlsbad",
+  intro: ["When potential customers search for a service in Carlsbad, they’ll tend to look for a business that’s local, related, and trustworthy. Geekonomy’s Carlsbad local SEO services help your business appear for these high-intent local searches on Google Search and Google Maps."],
+  card: items,
+  cta: {
+    title: "Not sure where to start?",
+    description: "We will build a custom strategy around the channels most relevant to your pool business.",
+    buttonText: "Get a Free Plan",
+  },
+  bottom: ["The objective is not necessarily to rank for “Carlsbad SEO” or “SEO near me.” The objective is to get your business on the first page of search results when people in your area are searching for your product or service."],
+};

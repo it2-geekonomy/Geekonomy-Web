@@ -1,3 +1,5 @@
+import type { ImageCardContent } from "@/lib/constants/Landingpagetypes";
+
 export const WhatWeDoItems = [
   {
     image: "https://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/landing-pages/seopaving.png",
@@ -41,3 +43,14 @@ export const WhatWeDoItems = [
     ]
   },
 ];
+
+export const servicesContent = {
+  label: "what we do",
+  heading: "Marketing Services for Paving Contractors",
+  intro: [
+    "An effective online marketing for paving contractors strategy integrates various channels to enable prospects to locate your company, assess your offerings, and proceed to get in touch.",
+    "We tailor our digital marketing services to the process by which paving consumers research and select paving contractors, ensuring alignment with the paving industry standards and helping them find local paving contractors.",
+  ],
+  items: WhatWeDoItems,
+  columns: 3,
+} satisfies ImageCardContent;

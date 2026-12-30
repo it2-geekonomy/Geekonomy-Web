@@ -6,6 +6,7 @@ import {
   Compass,
   Link,
 } from "lucide-react";
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 
 export const Items = [
   {
@@ -51,3 +52,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our Casselberry SEO Services",
+  intro: [
+    "Every business has different customers, competitors, services, and growth objectives. That is why Geekonomy builds SEO campaigns around the specific opportunities available to your business rather than relying on a one-size-fits-all approach.",
+    "Our seo company casselberry Florida services bring together local SEO, technical optimization, keyword research, content development, on-page SEO, authority building, and performance tracking. Each component works together to improve search visibility while creating a better experience for the people who visit your website.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;

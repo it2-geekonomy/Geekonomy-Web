@@ -1,3 +1,5 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
+
 
 import { 
   Rocket,
@@ -76,3 +78,20 @@ export const Items = [
     ]
   },
 ];
+
+export const businessGrowthContent = {
+  label: "Business Growth",
+  heading: "Measure Marketing by Leads and Business Growth",
+  intro: [
+    "The effectiveness of digital marketing is not determined by the number of impressions, followers, or clicks your campaign receives, but by how it benefits your business.",
+    "We set out to link marketing activity to measurable results so you will know who’s getting the results of your marketing investment and where activities are falling short.",
+    "**Track the Metrics That Matter**",
+    "Depending on your goals, we can monitor:",
+  ],
+  card: Items,
+  bottomHeading: "Connect Marketing Activity With Business Outcomes",
+  bottom: [
+    "Just because rankings go up and/or amount of traffic goes up does not mean the campaign is successful. In the larger scheme of things, we examine the full journey from visibility to traffic, to lead, to qualified opportunities and to win customers.",
+    "This allows you to more successfully identify where additional investment in the strategies is required and where modifications made to these strategies would earn an increased return from your marketing spend.",
+  ],
+} satisfies IconCardLayout;

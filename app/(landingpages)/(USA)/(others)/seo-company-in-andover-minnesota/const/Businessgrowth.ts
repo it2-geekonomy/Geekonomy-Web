@@ -1,3 +1,4 @@
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";
 import {
   FileText,
   Target,
@@ -45,3 +46,17 @@ export const Items = [
     ]
   },
 ];
+
+export const growthContent = {
+  label: "Business Growth",
+  heading: "More Than Rankings: SEO Focused on Business Growth",
+  intro: [
+    "Achieving better search visibility is beneficial only if it delivers the right visitors to your site. Geekonomy thrives on linking SEO efforts to business-appropriate activities, including relevant searches, website visits, as well as calls, form fills and customer inquiries."
+  ],
+  flowLabel: "Our approach follows a simple path:",
+  bottom: [
+    "As an **SEO Company Andover**, Geekonomy concentrates on constructing search prominence that leads to a quantifiable customer journey, not just ranks of more keywords in search listings."
+  ],
+  card: Items,
+  flow: flow
+} satisfies IconCardLayout;

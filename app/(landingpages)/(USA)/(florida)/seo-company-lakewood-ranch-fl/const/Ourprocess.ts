@@ -1,3 +1,5 @@
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
+
 export const steps = [
   {
     n: "1",
@@ -42,3 +44,15 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "How Our SEO Process Works",
+  intro: [
+    "A successful SEO campaign starts with understanding your business before making optimization decisions. Geekonomy follows a structured process that combines research, technical improvements, content development, local optimization, and ongoing analysis to build a stronger search presence.",
+  ],
+  steps,
+  bottom: [
+    "With this structured approach, Geekonomy works as an **seo company lakewood ranch fl** businesses can use to build a sustainable search strategy rather than relying on short-term optimization tactics.",
+  ],
+} satisfies OurProcessContent;

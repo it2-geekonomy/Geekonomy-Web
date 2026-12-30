@@ -1,4 +1,54 @@
 export const landingPageSEOPart2 = {
+  seoBoyntonBeachFL: {
+    slug: "seo-company-boynton-beach-fl",
+    title: "SEO Company Boynton Beach, FL | Get Free SEO Audit",
+    description:
+      "Grow your Boynton Beach business with local SEO. Geekonomy helps improve rankings, Google Maps visibility, qualified traffic, and leads.",
+    publishedDate: "2026-09-29T08:00:00.000Z",
+  },
+  seoCasselberryFL: {
+    slug: "seo-company-casselberry-florida",
+    title: "SEO Company Casselberry FL | Local SEO | Get Free Audit",
+    description:
+      "Grow your local visibility with a Casselberry SEO company Florida offering local SEO, technical SEO, content, and lead-focused strategies.",
+    publishedDate: "2026-10-01T08:00:00.000Z",
+    keywords: [
+      "seo company casselberry fl",
+      "casselberry seo company",
+    ],
+  },
+  seoFortWaltonBeachFL: {
+    slug: "seo-company-fort-walton-beach-fl",
+    title: "SEO Company Fort Walton Beach FL | Get Free SEO Audit",
+    description:
+      "Looking for an SEO company in Fort Walton Beach FL? Get local SEO, technical SEO, content, and strategies built to generate qualified leads.",
+    publishedDate: "2026-09-07T08:00:00.000Z",
+    keywords: [
+      "seo company fort walton beach fl",
+      "fort walton beach seo company",
+    ],
+  },
+  seoApopkaFL: {
+    slug: "seo-company-in-apopka-fl",
+    title: "SEO Company in Apopka FL | Local SEO | Get Free Audit",
+    description:
+      "Grow your Apopka business with a trusted SEO company in Apopka Florida. Improve local visibility, organic traffic, rankings, and qualified leads.",
+    publishedDate: "2026-09-26T08:00:00.000Z",
+  },
+  seoCoralSpringsFL: {
+    slug: "seo-company-in-coral-springs-fl",
+    title: "SEO Company in Coral Springs FL | Get Free SEO Audit",
+    description:
+      "Grow your visibility and generate more qualified leads with a results-driven SEO company in Coral Springs Florida. Get a customized SEO strategy today.",
+    publishedDate: "2026-09-09T08:00:00.000Z",
+  },
+  seoLakewoodRanchFL: {
+    slug: "seo-company-lakewood-ranch-fl",
+    title: "SEO Company Lakewood Ranch FL | Local SEO | Get Free Audit",
+    description:
+      "Grow online visibility and generate local leads with Geekonomy, a results-focused SEO company Lakewood Ranch Florida businesses can trust.",
+    publishedDate: "2026-09-22T08:00:00.000Z",
+  },
   seoMiramarFL: {
     slug: "seo-company-miramar-florida",
     title: "SEO Company Miramar FL | Local SEO | Get Free SEO Audit",
@@ -33,6 +83,13 @@ export const landingPageSEOPart2 = {
     description:
       "Choose an SEO Company Palm Harbor FL businesses trust to improve local rankings, search visibility, qualified traffic, and leads.",
     publishedDate: "2026-09-08T08:00:00.000Z",
+  },
+  seoPompanoBeachFL: {
+    slug: "seo-company-in-pompano-beach-fl",
+    title: "SEO Company in Pompano Beach, Florida | Free SEO Audit",
+    description:
+      "Looking for a local SEO company in Pompano Beach, Florida? Geekonomy is a Pompano SEO company helping businesses grow with local SEO.",
+    publishedDate: "2026-09-26T08:00:00.000Z",
   },
   seoPoolerGA: {
     slug: "seo-company-pooler-georgia",

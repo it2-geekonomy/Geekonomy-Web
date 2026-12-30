@@ -59,3 +59,13 @@ export const Items = [
     ]
   },
 ];
+
+export const seoServicesContent = {
+  label: "SEO Services",
+  heading: "Our Local SEO Services in Pompano Beach",
+  intro: [
+    "Geekonomy offers a complete locally oriented SEO strategy that will reinforce your online presence and link your business to the people looking for your services and goods in Pompano Beach. We integrate on-web page optimization, local search techniques, content, technical improvements and continuous analysis to establish a more powerful search presence.",
+  ],
+  card: Items,
+} satisfies IconCardLayout;
+import type { IconCardLayout } from "@/lib/constants/Landingpagetypes";

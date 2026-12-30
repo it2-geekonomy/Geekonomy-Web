@@ -42,3 +42,13 @@ export const steps = [
     ]
   },
 ];
+
+export const ourProcessContent = {
+  label: "Our Process",
+  heading: "Our Local SEO Process",
+  intro: [
+    "A defined process helps identify opportunities, prioritize areas for improvement, and measure results. The Geekonomy local SEO workflow clearly guides you from research to sustainability.",
+  ],
+  steps,
+} satisfies OurProcessContent;
+import type { OurProcessContent } from "@/lib/constants/Landingpagetypes";
