@@ -199,7 +199,7 @@ export const howToUseScreamingFrogToImproveOnPageSEOSEO = {
     "Learn how to use Screaming Frog to improve on-page SEO. Audit pages, fix issues, optimise content, and boost rankings with this powerful SEO tool.",
   url: "https://thegeekonomy.com/blog/how-to-use-screaming-frog-to-improve-on-page-seo",
   canonical: "https://thegeekonomy.com/blog/how-to-use-screaming-frog-to-improve-on-page-seo",
-  image: "https://thegeekonomy.com/blog%20image/How%20to%20Use%20Screaming%20Frog%20to%20Improve%20On-Page%20SEO/How%20to%20Use%20Screaming%20Frog%20to%20Improve%20On-Page%20SEO%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

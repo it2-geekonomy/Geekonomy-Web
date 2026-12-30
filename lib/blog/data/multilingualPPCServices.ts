@@ -130,7 +130,7 @@ export const multilingualPPCServicesSEO = {
   description: "Multilingual PPC services help businesses reach global audiences, increase conversions, and run targeted ads in multiple languages for maximum ROI.",
   url: "https://thegeekonomy.com/blog/multilingual-ppc-services-reach-global-customers-faster",
   canonical: "https://thegeekonomy.com/blog/multilingual-ppc-services-reach-global-customers-faster",
-  image: "https://thegeekonomy.com/blog%20image/Multilingual%20PPC%20Services/Multilingual%20PPC%20Services%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

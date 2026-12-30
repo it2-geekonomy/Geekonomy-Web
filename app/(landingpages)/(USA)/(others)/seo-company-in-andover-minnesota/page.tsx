@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
@@ -21,27 +23,10 @@ import { whyContent } from "./const/Whygeekonomy";
 import { resultsContent } from "./const/Seoresults";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-17T08:00:00.000Z";
+const pageSEO = landingPageSEO.andoverSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company in Andover Minnesota | Get Free SEO Audit",
-  description:
-    "Looking for an SEO company in Andover Minnesota? Geekonomy provides local SEO, technical SEO, content, and strategies built to grow your visibility.",
-  alternates: {
-    canonical: "/seo-company-in-andover-minnesota",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company in Andover Minnesota | Get Free SEO Audit",
-    description:
-      "Looking for an SEO company in Andover Minnesota? Geekonomy provides local SEO, technical SEO, content, and strategies built to grow your visibility.",
-    url: "https://thegeekonomy.com/seo-company-in-andover-minnesota",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -52,8 +37,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company in Andover Minnesota | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -70,7 +55,7 @@ export default function Home() {
       <CardSection content={whyContent} />
       <CardSection content={resultsContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-in-andover-minnesota" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="andover_mn" />
       </main>
   );

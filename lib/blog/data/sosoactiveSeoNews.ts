@@ -184,7 +184,7 @@ export const sosoactiveSeoNewsSEO = {
     "Explore Sosoactive SEO News, digital marketing trends, community building, and how it transforms digital engagement for creators and marketers.",
   url: "https://thegeekonomy.com/blog/sosoactive-seo-news-digital-marketing-trends-future-lifestyle",
   canonical: "https://thegeekonomy.com/blog/sosoactive-seo-news-digital-marketing-trends-future-lifestyle",
-  image: "https://thegeekonomy.com/blog%20image/Sosoactive%20SEO%20News/Sosoactive%20SEO%20News%20new.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

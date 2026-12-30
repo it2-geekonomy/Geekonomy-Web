@@ -30,7 +30,7 @@ import LocationList from "@/components/landingpagelocations/Locationlist";
 const pageSEO = landingPageSEO.seoLynchburgVA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

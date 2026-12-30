@@ -159,7 +159,7 @@ export const seoForAddictionTreatmentCentersSEO = {
     "Complete guide to SEO for addiction treatment centers to boost online visibility, attract patients, increase leads, and build trust effectively.",
   url: "https://thegeekonomy.com/blog/seo-for-addiction-treatment-centers-complete-guide",
   canonical: "https://thegeekonomy.com/blog/seo-for-addiction-treatment-centers-complete-guide",
-  image: "https://thegeekonomy.com/blog%20image/SEO%20for%20Addiction%20Treatment%20Centers/SEO%20for%20Addiction%20Treatment%20Centers%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

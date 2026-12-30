@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { landingPageSEOPart2 } from "./LandingPageSEOData";
+import { landingPageSEOPart3 } from "./LandingPageSEO3";
 
 type LandingPageSEO = {
   slug: string;
@@ -203,9 +204,10 @@ export const landingPageSEO = {
     publishedDate: "2026-10-23T08:00:00.000Z",
   },
   ...landingPageSEOPart2,
+  ...landingPageSEOPart3,
 } as const satisfies Record<string, LandingPageSEO>;
 
-export function createLandingPageMetadata(page: LandingPageSEO): Metadata {
+export function createLandingPageMetadata(page: LandingPageSEO, heroImage: string): Metadata {
   const canonicalPath = `/${page.slug}`;
 
   return {
@@ -220,12 +222,14 @@ export function createLandingPageMetadata(page: LandingPageSEO): Metadata {
       title: page.title,
       description: page.description,
       url: `https://thegeekonomy.com${canonicalPath}`,
+      images: [{ url: heroImage, alt: page.title }],
       publishedTime: page.publishedDate,
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: page.title,
       description: page.description,
+      images: [{ url: heroImage, alt: page.title }],
     },
     other: {
       "article:published_time": page.publishedDate,

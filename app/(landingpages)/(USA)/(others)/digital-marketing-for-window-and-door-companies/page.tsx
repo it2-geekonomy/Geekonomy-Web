@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -17,27 +19,10 @@ import { whyContent } from "./const/Whygeekonomy";
 import { ctaContent } from "./const/CTA";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-08-31T08:00:00.000Z";
+const pageSEO = landingPageSEO.windowDoorSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing for Window & Door Companies | Free Plan",
-  description:
-    "Get more qualified customers with digital marketing for window and door companies, including SEO, PPC, and local strategies that drive estimates and sales.",
-  alternates: {
-    canonical: "/digital-marketing-for-window-and-door-companies",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing for Window & Door Companies | Free Plan",
-    description:
-      "Get more qualified customers with digital marketing for window and door companies, including SEO, PPC, and local strategies that drive estimates and sales.",
-    url: "https://thegeekonomy.com/digital-marketing-for-window-and-door-companies",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -48,8 +33,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing for Window & Door Companies | Free Plan",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -63,7 +48,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-for-window-and-door-companies" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="usa" />
       </main>
   );

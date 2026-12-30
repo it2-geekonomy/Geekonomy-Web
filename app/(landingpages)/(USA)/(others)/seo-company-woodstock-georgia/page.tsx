@@ -21,7 +21,7 @@ import { GrowBusiness } from "./const/Growbusiness";
 const pageSEO = landingPageSEO.seoWoodstockGA;
 const MODIFIED_DATE = getLandingUpdatedDate(heroContent.updatedDateSlug).iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

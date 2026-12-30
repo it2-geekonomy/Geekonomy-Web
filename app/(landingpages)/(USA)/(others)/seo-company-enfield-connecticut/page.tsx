@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import StepSection from "@/components/Landingpage/Stepcardlayout";
@@ -19,27 +21,10 @@ import { ctaContent } from "./const/CTA";
 import { whyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-23T08:00:00.000Z";
+const pageSEO = landingPageSEO.enfieldSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Enfield, Connecticut | Get Free SEO Audit",
-  description:
-    "Grow your online visibility and attract more local customers with Geekonomy, a results-focused SEO company in Enfield, Connecticut.",
-  alternates: {
-    canonical: "/seo-company-enfield-connecticut",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Enfield, Connecticut | Get Free SEO Audit",
-    description:
-      "Grow your online visibility and attract more local customers with Geekonomy, a results-focused SEO company in Enfield, Connecticut.",
-    url: "https://thegeekonomy.com/seo-company-enfield-connecticut",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -50,8 +35,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Enfield, Connecticut | Get Free SEO Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -67,7 +52,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-enfield-connecticut" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="enfield_ct" />
       </main>
   );

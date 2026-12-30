@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import ImageCardSection from "@/components/Landingpage/Imagecardlayout";
@@ -21,27 +23,10 @@ import { metricsContent } from "./const/Whatmatters";
 import { whyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-01T08:00:00.000Z";
+const pageSEO = landingPageSEO.pavingSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing for Paving Companies | Get Free Audit",
-  description:
-    "Get more paving leads with digital marketing for paving companies. Attract local customers, increase estimate requests, and grow your paving business.",
-  alternates: {
-    canonical: "/digital-marketing-for-paving-companies",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing for Paving Companies | Get Free Audit",
-    description:
-      "Get more paving leads with digital marketing for paving companies. Attract local customers, increase estimate requests, and grow your paving business.",
-    url: "https://thegeekonomy.com/digital-marketing-for-paving-companies",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -52,8 +37,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing for Paving Companies | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -69,7 +54,7 @@ export default function Home() {
       <CardSection content={metricsContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-for-paving-companies" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="usa" />
       </main>
   );

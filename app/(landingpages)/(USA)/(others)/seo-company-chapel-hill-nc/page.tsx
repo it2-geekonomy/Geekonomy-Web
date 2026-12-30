@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import StepSection from "@/components/Landingpage/Stepcardlayout";
@@ -21,27 +23,10 @@ import { ctaContent } from "./const/CTA";
 import { whyContent } from "./const/Whygeekonomy";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-16T08:00:00.000Z";
+const pageSEO = landingPageSEO.chapelHillSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "SEO Company Chapel Hill NC | Local SEO | Get Free Audit",
-  description:
-    "Grow your local visibility with a SEO Company Chapel Hill North Carolina focused on qualified traffic, stronger rankings, and more leads for your business.",
-  alternates: {
-    canonical: "/seo-company-chapel-hill-nc",
-  },
-  openGraph: {
-    type: "article",
-    title: "SEO Company Chapel Hill NC | Local SEO | Get Free Audit",
-    description:
-      "Grow your local visibility with a SEO Company Chapel Hill North Carolina focused on qualified traffic, stronger rankings, and more leads for your business.",
-    url: "https://thegeekonomy.com/seo-company-chapel-hill-nc",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -52,8 +37,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "SEO Company Chapel Hill NC | Local SEO | Get Free Audit",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -70,7 +55,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={whyContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="seo-company-chapel-hill-nc" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="chapel_hill_nc" />
       </main>
   );

@@ -166,7 +166,7 @@ export const howToRankNationallyInSEOSEO = {
     "Discover How to rank nationally in SEO with proven strategies for keywords, content, backlinks, technical optimization, and scalable growth.",
   url: "https://thegeekonomy.com/blog/how-to-rank-nationally-in-seo",
   canonical: "https://thegeekonomy.com/blog/how-to-rank-nationally-in-seo",
-  image: "https://thegeekonomy.com/blog%20image/How%20to%20Rank%20Nationally%20in%20SEO/How%20to%20Rank%20Nationally%20in%20SEO%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

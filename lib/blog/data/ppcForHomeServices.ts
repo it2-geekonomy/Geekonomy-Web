@@ -189,6 +189,6 @@ export const ppcForHomeServicesSEO = {
   description: "PPC for home services helps you reach high-intent customers, increase leads, and boost conversions with targeted ads designed for local service businesses.",
   url: "https://thegeekonomy.com/blog/ppc-home-services-complete-guide",
   canonical: "https://thegeekonomy.com/blog/ppc-home-services-complete-guide",
-  image: "https://thegeekonomy.com/blog%20image/PPC%20for%20Home%20Services/PPC%20for%20Home%20Services%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

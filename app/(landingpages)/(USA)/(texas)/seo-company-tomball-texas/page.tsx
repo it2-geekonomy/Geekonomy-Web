@@ -28,7 +28,7 @@ import { faqContent } from "./const/FAQ";
 const pageSEO = landingPageSEO.seoTomballTX;
 const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = createLandingPageMetadata(pageSEO);
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (

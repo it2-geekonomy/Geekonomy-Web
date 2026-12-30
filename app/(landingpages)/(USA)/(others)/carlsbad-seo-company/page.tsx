@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
 import ServingNearby from "@/components/Landingpage/NearbyArea";
@@ -20,27 +22,10 @@ import { processContent } from "./const/Ourapproach";
 import { growthContent } from "./const/Growth";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-08-24T08:00:00.000Z";
+const pageSEO = landingPageSEO.carlsbadSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Carlsbad SEO Company That Turns Searches Into Customer",
-  description:
-    "Grow your business with Carlsbad SEO company that drives qualified traffic, improves local rankings, and turns high-intent searches into customers.",
-  alternates: {
-    canonical: "/carlsbad-seo-company",
-  },
-  openGraph: {
-    type: "article",
-    title: "Carlsbad SEO Company That Turns Searches Into Customer",
-    description:
-      "Grow your business with Carlsbad SEO company that drives qualified traffic, improves local rankings, and turns high-intent searches into customers.",
-    url: "https://thegeekonomy.com/carlsbad-seo-company",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -51,8 +36,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Carlsbad SEO Company That Turns Searches Into Customer",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -68,7 +53,7 @@ export default function Home() {
       <StepSection content={processContent} />
       <CardSection content={growthContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="carlsbad-seo-company" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="carlsbad" />
       </main>
   );

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { createLandingPageMetadata, landingPageSEO } from "@/lib/landingpage/LandingPageSEO";
+import { getLandingUpdatedDate } from "@/lib/landingpage/LandingUpdatedDates";
 import Hero from "@/components/Landingpage/Hero";
 import ImageContent from "@/components/Landingpage/Imagecontent";
 import CardSection from "@/components/Landingpage/Iconcardlayout";
@@ -22,27 +24,10 @@ import { ctaContent } from "./const/CTA";
 import { businessGrowthContent } from "./const/Businessgrowth";
 import { faqContent } from "./const/FAQ";
 
-const PUBLISHED_DATE = "2026-09-03T08:00:00.000Z";
+const pageSEO = landingPageSEO.oceanSpringsSEO;
+const MODIFIED_DATE = getLandingUpdatedDate(pageSEO.slug).iso;
 
-export const metadata: Metadata = {
-  title: "Digital Marketing Agency in Ocean Springs, MS | Free Plan",
-  description:
-    "Grow your Ocean Springs business with SEO, PPC, local search, social media and digital marketing ocean springs strategies built to generate customers.",
-  alternates: {
-    canonical: "/digital-marketing-agency-ocean-springs-ms",
-  },
-  openGraph: {
-    type: "article",
-    title: "Digital Marketing Agency in Ocean Springs, MS | Free Plan",
-    description:
-      "Grow your Ocean Springs business with SEO, PPC, local search, social media and digital marketing ocean springs strategies built to generate customers.",
-    url: "https://thegeekonomy.com/digital-marketing-agency-ocean-springs-ms",
-    publishedTime: PUBLISHED_DATE,
-  },
-  other: {
-    "article:published_time": PUBLISHED_DATE,
-  },
-};
+export const metadata: Metadata = createLandingPageMetadata(pageSEO, heroContent.image);
 
 export default function Home() {
   return (
@@ -53,8 +38,8 @@ export default function Home() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            headline: "Digital Marketing Agency in Ocean Springs, MS | Free Plan",
-            datePublished: PUBLISHED_DATE,
+            headline: pageSEO.title,
+            dateModified: MODIFIED_DATE,
           }),
         }}
       />
@@ -73,7 +58,7 @@ export default function Home() {
       <CTA content={ctaContent} />
       <CardSection content={businessGrowthContent} />
       <FAQ content={faqContent} />
-      <LandingPageForm landingPageSlug="digital-marketing-agency-ocean-springs-ms" />
+      <LandingPageForm landingPageSlug={pageSEO.slug} />
       <LandingPageMap location="ocean_springs" />
       </main>
   );

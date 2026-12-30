@@ -161,7 +161,7 @@ export const internationalSEORapidURLIndexerSEO = {
   description: "Can international SEO efforts be enhanced with rapid URL indexer? Learn how faster indexing can improve global rankings and website visibility.",
   url: "https://thegeekonomy.com/blog/can-international-seo-efforts-be-enhanced-with-rapid-url-indexer",
   canonical: "https://thegeekonomy.com/blog/can-international-seo-efforts-be-enhanced-with-rapid-url-indexer",
-  image: "https://thegeekonomy.com/blog%20image/International%20Seo%20Efforts/International%20Seo%20Efforts%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 
