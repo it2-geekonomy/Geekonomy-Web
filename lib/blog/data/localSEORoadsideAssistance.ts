@@ -177,7 +177,7 @@ export const localSEORoadsideAssistanceSEO = {
   description: "Grow your roadside assistance business with local SEO. Rank higher, get more emergency calls, and attract nearby drivers fast.",
   url: "https://thegeekonomy.com/blog/local-seo-for-roadside-assistance-providers-best-strategies",
   canonical: "https://thegeekonomy.com/blog/local-seo-for-roadside-assistance-providers-best-strategies",
-  image: "https://thegeekonomy.com/Local%20SEO%20for%20Roadside%20Assistance%20Providers/Local%20SEO%20for%20Roadside%20Assistance%20Providers.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

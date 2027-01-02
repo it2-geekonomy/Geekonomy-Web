@@ -161,7 +161,7 @@ export const seoForPhysiotherapistsSEO = {
     "Improve your clinic's online visibility with effective SEO for physiotherapists. Rank higher, attract local patients, and grow your practice.",
   url: "https://thegeekonomy.com/blog/seo-for-physiotherapists-rank-higher",
   canonical: "https://thegeekonomy.com/blog/seo-for-physiotherapists-rank-higher",
-  image: "https://thegeekonomy.com/SEO%20for%20Physiotherapists/SEO%20for%20Physiotherapists.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

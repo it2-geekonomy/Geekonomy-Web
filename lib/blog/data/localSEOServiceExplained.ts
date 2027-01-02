@@ -132,7 +132,7 @@ export const localSEOServiceExplainedSEO = {
   description: "This Local SEO services guide explains how to rank higher on Google, optimize listings, and generate more local leads for your business.",
   url: "https://thegeekonomy.com/blog/local-seo-service-explained",
   canonical: "https://thegeekonomy.com/blog/local-seo-service-explained",
-  image: "https://thegeekonomy.com/Local%20SEO%20Service%20Explained/Local%20SEO%20Service%20Explained.main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

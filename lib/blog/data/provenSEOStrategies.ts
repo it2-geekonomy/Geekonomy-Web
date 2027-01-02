@@ -119,7 +119,7 @@ export const provenSEOStrategiesSEO = {
     "Discover 10 Proven SEO Strategies to Boost SEO & Organic Traffic. Improve rankings, increase visibility, and drive consistent growth.",
   url: "https://thegeekonomy.com/blog/10-proven-seo-strategies-to-boost-seo-organic-traffic",
   canonical: "https://thegeekonomy.com/blog/10-proven-seo-strategies-to-boost-seo-organic-traffic",
-  image: "https://thegeekonomy.com/10%20Proven%20SEO%20Strategies%20to%20Boost%20SEO/10%20Proven%20SEO%20Strategies%20to%20Boost%20SEO%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

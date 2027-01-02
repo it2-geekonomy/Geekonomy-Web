@@ -138,7 +138,7 @@ export const localSEOForHotelsSEO = {
   description: "Boost your hotel's visibility with local SEO. Rank higher locally, attract more guests, and increase bookings with proven optimization strategies.",
   url: "https://thegeekonomy.com/blog/local-seo-for-hotels-boost-visibility",
   canonical: "https://thegeekonomy.com/blog/local-seo-for-hotels-boost-visibility",
-  image: "https://thegeekonomy.com/Local%20SEO%20for%20Hotels/SEO%20for%20Hotels%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

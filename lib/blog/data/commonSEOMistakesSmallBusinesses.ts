@@ -166,7 +166,7 @@ export const commonSEOMistakesSmallBusinessesSEO = {
   description: "Discover common SEO mistakes small businesses make and how to fix them to improve rankings, boost traffic, and grow online visibility.",
   url: "https://thegeekonomy.com/blog/common-seo-mistakes-small-businesses-make",
   canonical: "https://thegeekonomy.com/blog/common-seo-mistakes-small-businesses-make",
-  image: "https://thegeekonomy.com/Common%20SEO%20Mistakes%20Small%20Businesses/Common%20SEO%20Mistakes%20Small%20Businesses.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

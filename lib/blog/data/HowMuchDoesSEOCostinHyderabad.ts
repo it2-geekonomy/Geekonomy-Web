@@ -229,7 +229,7 @@ export const howMuchDoesSEOCostInHyderabadSEO = {
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-hyderabad",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-hyderabad",
     image:
-        "https://thegeekonomy.com/How Much Does SEO Cost in Hyderabad/How Much Does SEO Cost in Hyderabad main image.webp",
+        coverImage,
     twitterHandle: "@Geekonomy",
 };
 

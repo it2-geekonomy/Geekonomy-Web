@@ -135,7 +135,7 @@ export const bespokeWebsiteDevelopmentSEO = {
   description: "Discover the benefits of bespoke website development, including better performance, tailored features, improved UX, and scalable growth for your business.",
   url: "https://thegeekonomy.com/blog/benefits-of-bespoke-website-development",
   canonical: "https://thegeekonomy.com/blog/benefits-of-bespoke-website-development",
-  image: "https://thegeekonomy.com/Bespoke%20Website%20Development/Bespoke%20Website%20Development%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

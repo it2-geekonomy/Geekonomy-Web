@@ -140,7 +140,7 @@ export const localSEOForOrthodontistsSEO = {
     "Increase patient bookings with local SEO for orthodontists. Rank higher on Google, target nearby patients, and grow your orthodontic practice.",
   url: "https://thegeekonomy.com/blog/local-seo-for-orthodontists-best-strategies",
   canonical: "https://thegeekonomy.com/blog/local-seo-for-orthodontists-best-strategies",
-  image: "https://thegeekonomy.com/Local%20SEO%20for%20Orthodontists/Local%20SEO%20for%20Orthodontists.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

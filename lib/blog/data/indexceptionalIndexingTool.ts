@@ -160,7 +160,7 @@ export const indexceptionalIndexingToolSEO = {
   description: "Discover why Indexceptional is the best website indexing tool for SEO. Improve crawlability, speed indexing, and boost rankings effortlessly.",
   url: "https://thegeekonomy.com/blog/why-indexceptional-is-the-best-website-indexing-tool-for-seo",
   canonical: "https://thegeekonomy.com/blog/why-indexceptional-is-the-best-website-indexing-tool-for-seo",
-  image: "https://thegeekonomy.com/Indexceptional%20is%20the%20Best%20Website/Indexceptional%20is%20the%20Best%20Website.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

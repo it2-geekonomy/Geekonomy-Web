@@ -236,6 +236,6 @@ export const howMuchDoesSEOCostInManchesterSEO = {
     "Discover SEO pricing and costs for Manchester businesses. Learn about packages to boost your online visibility and rankings.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-manchester",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-manchester",
-  image: "https://thegeekonomy.com/How%20Much%20Does%20SEO%20Cost%20in%20Manchester/How%20Much%20Does%20SEO%20Cost%20in%20Manchester%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

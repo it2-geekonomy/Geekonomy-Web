@@ -182,7 +182,7 @@ export const whiteLabelPPCUSASEO = {
   description: "Discover how white label PPC services help U.S. agencies scale faster, cut costs, and deliver expert ad results. Learn pricing, benefits, and more.",
   url: "https://thegeekonomy.com/blog/white-label-ppc-services-usa",
   canonical: "https://thegeekonomy.com/blog/white-label-ppc-services-usa",
-  image: "https://thegeekonomy.com/images/ppc.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

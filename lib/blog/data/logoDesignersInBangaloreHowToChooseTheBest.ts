@@ -232,6 +232,6 @@ export const logoDesignersInBangaloreHowToChooseTheBestSEO = {
   canonical:
     "https://thegeekonomy.com/blog/logo-designers-in-bangalore-how-to-choose-the-best",
   image:
-    "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/Logo-Designers-in-Bangalore/Logo-Designers-in-Bangalore.webp",
+    coverImage,
   twitterHandle: "@Geekonomy",
 };

@@ -156,7 +156,7 @@ export const whyYourWebsiteIsNotRankingOnGoogleSEO = {
   canonical:
     "https://thegeekonomy.com/blog/why-your-website-is-not-ranking-on-google",
   image:
-    "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/10-Reasons-Why-Your-Website-is-Not-Ranking-on-Google/10-Reasons-Why-Your-Website-is-Not-Ranking-on-Google.webp",
+    coverImage,
   twitterHandle: "@Geekonomy",
 };
 

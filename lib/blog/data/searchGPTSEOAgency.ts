@@ -160,7 +160,7 @@ export const searchGPTSEOAgencySEO = {
     "Discover why choosing the best SearchGPT SEO agency matters. Get smarter optimization, better rankings, and faster growth with AI-powered SEO strategies.",
   url: "https://thegeekonomy.com/blog/choose-the-best-searchgpt-seo-agency",
   canonical: "https://thegeekonomy.com/blog/choose-the-best-searchgpt-seo-agency",
-  image: "https://thegeekonomy.com/Why%20Choose%20the%20Best%20SearchGPT%20SEO%20Agency%20in%202026/Why%20Choose%20the%20Best%20SearchGPT%20SEO%20Agency%20in%202026.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -220,7 +220,7 @@ export const websiteCostUKSEO = {
   description: "Discover smart, practical ways to reduce website costs in the UK — from planning and design to outsourcing and maintenance.",
   url: "https://thegeekonomy.com/blog/how-to-reduce-website-cost-uk",
   canonical: "https://thegeekonomy.com/blog/how-to-reduce-website-cost-uk",
-  image: "https://thegeekonomy.com/how%20to%20reduce%20cost%20in%20the%20uk/how%20to%20reduce%20cost%20in%20the%20uk%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

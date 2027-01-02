@@ -137,7 +137,7 @@ export const localSEOForEstateAgentsSEO = {
   description: "Rank higher locally and attract more clients with proven Local SEO strategies for estate agents. Get found and grow your leads today!",
   url: "https://thegeekonomy.com/blog/local-seo-for-estate-agents",
   canonical: "https://thegeekonomy.com/blog/local-seo-for-estate-agents",
-  image: "https://thegeekonomy.com/Local%20SEO%20for%20Estate%20Agents/Local%20SEO%20for%20Estate%20Agents%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

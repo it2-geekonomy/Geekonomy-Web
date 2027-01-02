@@ -192,7 +192,7 @@ export const technicalSEOMistakesThatKillGoogleRankingsSEO = {
     "Learn the most common technical SEO mistakes that hurt Google rankings. Fix indexing, speed, crawl errors, and site structure to improve visibility.",
   url: "https://thegeekonomy.com/blog/technical-seo-mistakes-that-kill-google-rankings",
   canonical: "https://thegeekonomy.com/blog/technical-seo-mistakes-that-kill-google-rankings",
-  image: "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/Technical-SEO-Mistakes-That-Kill-Google-Rankings/Technical-SEO-Mistakes-That-Kill-Google-Rankings.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

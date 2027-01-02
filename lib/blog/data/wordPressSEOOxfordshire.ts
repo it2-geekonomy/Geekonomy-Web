@@ -178,7 +178,7 @@ export const wordPressSEOOxfordshireSEO = {
   description: "Boost your Oxfordshire WordPress site's SEO. Improve rankings, attract local visitors, and grow traffic with proven optimization strategies.",
   url: "https://thegeekonomy.com/blog/how-to-improve-wordpress-seo-for-oxfordshire-sites",
   canonical: "https://thegeekonomy.com/blog/how-to-improve-wordpress-seo-for-oxfordshire-sites",
-  image: "https://thegeekonomy.com/How to Improve WordPress SEO for Oxfordshire Sites/SEO for Oxfordshire Sites main image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

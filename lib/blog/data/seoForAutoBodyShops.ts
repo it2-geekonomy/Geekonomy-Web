@@ -184,6 +184,6 @@ export const seoForAutoBodyShopsSEO = {
     "Boost your auto body shop's visibility with local SEO. Rank higher on Google, attract nearby customers, and increase repair bookings.",
   url: "https://thegeekonomy.com/blog/seo-for-auto-body-shops-strategies-to-boost-local-seo",
   canonical: "https://thegeekonomy.com/blog/seo-for-auto-body-shops-strategies-to-boost-local-seo",
-  image: "https://thegeekonomy.com/SEO%20for%20Auto%20Body%20Shops/SEO%20for%20Auto%20Body%20Shops%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

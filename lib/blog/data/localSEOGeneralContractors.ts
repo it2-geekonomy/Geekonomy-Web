@@ -165,7 +165,7 @@ export const localSEOGeneralContractorsSEO = {
   description: "Grow your construction business with the best local SEO strategies for general contractors. Rank higher, attract local clients, and boost project leads.",
   url: "https://thegeekonomy.com/blog/best-local-seo-strategies-for-general-contractors",
   canonical: "https://thegeekonomy.com/blog/best-local-seo-strategies-for-general-contractors",
-  image: "https://thegeekonomy.com/Best Local SEO Strategies for General Contractors 2026/main image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

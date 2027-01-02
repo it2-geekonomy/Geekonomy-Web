@@ -207,7 +207,7 @@ export const howMuchDoesSEOCostInSanFranciscoSEO = {
     "Learn about SEO pricing and service costs for San Francisco businesses. Discover SEO packages and pricing models to boost your online visibility.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-san-francisco",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-san-francisco",
-  image: "https://thegeekonomy.com/How%20Much%20Does%20SEO%20Cost%20in%20San%20Francisco/How%20Much%20Does%20SEO%20Cost%20in%20San%20Francisco%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

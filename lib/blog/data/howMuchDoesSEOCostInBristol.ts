@@ -172,7 +172,7 @@ export const howMuchDoesSEOCostInBristolSEO = {
         "Learn how much SEO costs in Bristol. Discover average pricing, factors affecting SEO costs, and what Bristol businesses should expect to pay.",
     url: "https://thegeekonomy.com/blog/seo-cost-in-bristol",
     canonical: "https://thegeekonomy.com/blog/seo-cost-in-bristol",
-    image: "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/How-Much-Does-SEO-Cost-in-Bristol/How-Much-Does-SEO-Cost-in-Bristol.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

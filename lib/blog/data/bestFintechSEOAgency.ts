@@ -136,7 +136,7 @@ export const bestFintechSEOAgencySEO = {
   description: "Learn how the best fintech SEO agency boosts rankings, increases visibility, drives qualified leads, and helps your fintech brand grow faster.",
   url: "https://thegeekonomy.com/blog/how-the-best-fintech-seo-agency-help-you-rank",
   canonical: "https://thegeekonomy.com/blog/how-the-best-fintech-seo-agency-help-you-rank",
-  image: "https://thegeekonomy.com/How%20the%20Best%20Fintech%20SEO%20Agency%20Helps%20You%20Rank/Best%20Fintech%20SEO%20Agency%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

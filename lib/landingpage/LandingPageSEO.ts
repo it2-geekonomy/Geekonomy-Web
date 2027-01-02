@@ -79,9 +79,9 @@ export const landingPageSEO = {
       "Grow your local visibility, attract more qualified traffic, and generate leads with a Bexley SEO Company Ohio focused on measurable results.",
     publishedDate: "2026-10-05T08:00:00.000Z",
     keywords: [
-      "seo company bexley ga",
+      "seo company bexley oh",
       "bexley seo company",
-      "seo company in bexley georgia",
+      "seo company in bexley ohio",
     ],
   },
   seoBrentwoodCA: {

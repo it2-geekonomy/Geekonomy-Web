@@ -144,7 +144,7 @@ export const howWordPressSEOServicesImproveTrafficSEO = {
     "Learn how WordPress SEO services boost rankings, increase website traffic, improve visibility, and help businesses grow with targeted optimization.",
   url: "https://thegeekonomy.com/blog/how-wordpress-seo-services-improve-traffic",
   canonical: "https://thegeekonomy.com/blog/how-wordpress-seo-services-improve-traffic",
-  image: "https://thegeekonomy.com/WordPress%20SEO%20Services/WordPress%20SEO%20Services%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 
