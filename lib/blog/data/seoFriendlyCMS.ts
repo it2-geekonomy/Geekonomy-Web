@@ -167,7 +167,7 @@ export const seoFriendlyCMSSEO = {
   description: "Discover the 10 best SEO-friendly CMS platforms. Compare features and performance to choose the best CMS for your website needs.",
   url: "https://thegeekonomy.com/blog/seo-friendly-cms-find-the-best",
   canonical: "https://thegeekonomy.com/blog/seo-friendly-cms-find-the-best",
-  image: "https://thegeekonomy.com/10%20Best%20SEO%20Friendly%20CMS/10%20Best%20SEO%20Friendly%20.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

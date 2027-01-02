@@ -155,7 +155,7 @@ export const seoForImmigrationAttorneysSEO = {
   description: "Boost your law firm's visibility with SEO for immigration attorneys. Rank higher, attract more clients, and grow your practice with proven strategies.",
   url: "https://thegeekonomy.com/blog/seo-for-immigration-attorneys-get-more-clients",
   canonical: "https://thegeekonomy.com/blog/seo-for-immigration-attorneys-get-more-clients",
-  image: "https://thegeekonomy.com/SEO%20for%20Immigration%20Attorneys/SEO%20for%20Immigration%20Attorneys%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -159,7 +159,7 @@ export const seoForBanksSEO = {
     "Improve online visibility with SEO for banks. Rank higher, build trust, attract more clients, and grow your financial institution with proven tactics.",
   url: "https://thegeekonomy.com/blog/seo-for-banks-proven-tactics",
   canonical: "https://thegeekonomy.com/blog/seo-for-banks-proven-tactics",
-  image: "https://thegeekonomy.com/SEO%20for%20Banks/SeoforBanks.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -230,7 +230,7 @@ export const howMuchDoesSEOCostInSeattleSEO = {
     "Discover SEO pricing and service costs for Seattle businesses. Learn about SEO packages and pricing models to boost your online visibility and rankings.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-seattle",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-seattle",
-  image: "https://thegeekonomy.com/How%20Much%20Does%20SEO%20Cost%20in%20Seattle/How%20Much%20Does%20SEO%20Cost%20in%20Seattle%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

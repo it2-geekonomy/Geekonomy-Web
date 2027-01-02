@@ -158,7 +158,7 @@ export const seoAuditServicesSEO = {
   description: "SEO audit services identify website issues, fix technical errors, improve content, and boost rankings to drive better traffic and conversions.",
   url: "https://thegeekonomy.com/blog/how-seo-audit-services-improve-seo",
   canonical: "https://thegeekonomy.com/blog/how-seo-audit-services-improve-seo",
-  image: "https://thegeekonomy.com/Audit%20Services%20Improve%20SEO/Audit%20Services%20Improve%20SEO.main%20image%20new.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

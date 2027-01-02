@@ -150,7 +150,7 @@ export const pythonNLPSEO = {
     "Learn how to use Python for NLP and semantic SEO. Automate keyword research, optimize content, improve rankings, and boost search relevance.",
   url: "https://thegeekonomy.com/blog/how-to-use-python-for-nlp-and-semantic-seo",
   canonical: "https://thegeekonomy.com/blog/how-to-use-python-for-nlp-and-semantic-seo",
-  image: "https://thegeekonomy.com/How%20to%20Use%20Python%20for%20NLP%20and%20Semantic%20SEO/How%20to%20Use%20Python%20for%20NLP%20and%20Semantic%20SEO.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

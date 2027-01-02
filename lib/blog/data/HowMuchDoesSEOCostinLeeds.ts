@@ -214,7 +214,7 @@ export const howMuchDoesSEOCostInLeedsSEO = {
   url: "https://thegeekonomy.com/blog/seo-cost-in-leeds",
   canonical: "https://thegeekonomy.com/blog/seo-cost-in-leeds",
   image:
-    "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/How-Much-Does-SEO-Cost-in-Leeds/How-Much-Does-SEO-Cost-in-Leeds.webp",
+    coverImage,
   twitterHandle: "@Geekonomy",
 };
 

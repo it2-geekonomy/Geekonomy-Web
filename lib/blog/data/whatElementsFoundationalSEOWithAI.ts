@@ -161,7 +161,7 @@ export const whatElementsFoundationalSEOWithAISEO = {
     "Discover the key elements needed to build strong SEO with AI. Learn how automation, data insights, and smart optimization improve rankings.",
   url: "https://thegeekonomy.com/blog/what-elements-are-foundational-for-seo-with-ai",
   canonical: "https://thegeekonomy.com/blog/what-elements-are-foundational-for-seo-with-ai",
-  image: "https://thegeekonomy.com/seo%20with%20AI/seo%20with%20AI%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

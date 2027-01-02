@@ -168,7 +168,7 @@ export const technicalSEOContentSEOAuditsSEO = {
   description: "Understand the difference between technical SEO and content SEO audits. Learn how each fixes issues and boosts overall search performance.",
   url: "https://thegeekonomy.com/blog/difference-between-technical-seo-and-content-seo-audits",
   canonical: "https://thegeekonomy.com/blog/difference-between-technical-seo-and-content-seo-audits",
-  image: "https://thegeekonomy.com/Difference Between Technical SEO And Content SEO Audits/Difference Between Technical SEO And Content SEO Audits.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

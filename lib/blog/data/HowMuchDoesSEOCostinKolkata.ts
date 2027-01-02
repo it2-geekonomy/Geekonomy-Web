@@ -221,7 +221,7 @@ export const howMuchDoesSEOCostInKolkataSEO = {
         "Discover premium SEO services in Kolkata. Explore SEO packages, pricing, and strategies to boost your website's Google ranking effectively.",
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-kolkata",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-kolkata",
-    image: "https://thegeekonomy.com/How Much Does SEO Cost in Kolkata/How Much Does SEO Cost in Kolkata main image.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

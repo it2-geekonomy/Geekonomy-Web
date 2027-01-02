@@ -212,7 +212,7 @@ export const howMuchDoesSEOCostInAhmedabadSEO = {
         "Discover premium SEO services in Ahmedabad. Explore SEO packages, pricing, and strategies to boost your website's Google ranking effectively.",
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-ahmedabad",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-ahmedabad",
-    image: "https://thegeekonomy.com/How Much Does SEO Cost in Ahmedabad/How Much Does SEO Cost in Ahmedabad main image.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

@@ -288,7 +288,7 @@ export const howMuchDoesSEOCostInDelhiNCRSEO = {
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-delhi-ncr",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-delhi-ncr",
     image:
-        "https://thegeekonomy.com/How Much Does SEO Cost in Delhi NCR/How Much Does SEO Cost in Delhi NCR main image.webp",
+        coverImage,
     twitterHandle: "@Geekonomy",
 };
 

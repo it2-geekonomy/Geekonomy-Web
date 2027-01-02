@@ -244,7 +244,7 @@ export const brandingCostUKSEO = {
   description: "Discover branding costs in the UK for 2026. Learn average prices, small business packages, and how to choose the right branding agency.",
   url: "https://thegeekonomy.com/blog/how-much-does-branding-cost-in-the-uk",
   canonical: "https://thegeekonomy.com/blog/how-much-does-branding-cost-in-the-uk",
-  image: "https://thegeekonomy.com/branding cost UK/main image of branding cost uk.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

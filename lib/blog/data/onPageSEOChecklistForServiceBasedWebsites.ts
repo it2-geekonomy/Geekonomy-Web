@@ -258,6 +258,6 @@ export const onPageSEOChecklistForServiceBasedWebsitesSEO = {
     " Complete on-page SEO checklist for service-based websites to improve rankings, boost visibility, and attract more qualified leads from search engines.",
   url: "https://thegeekonomy.com/blog/on-page-seo-checklist-for-service-based-websites",
   canonical: "https://thegeekonomy.com/blog/on-page-seo-checklist-for-service-based-websites",
-  image: "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/On-Page-SEO-Checklist-for-Service-Based-Websites/On-Page-SEO-Checklist-for-Service-Based-Websites.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

@@ -129,7 +129,7 @@ export const bestFoundationRepairSEOStrategiesSEO = {
     "Grow your business with proven foundation repair SEO strategies. Rank higher, attract local homeowners, and generate more service calls and leads.",
   url: "https://thegeekonomy.com/blog/best-foundation-repair-seo-strategies",
   canonical: "https://thegeekonomy.com/blog/best-foundation-repair-seo-strategies",
-  image: "https://thegeekonomy.com/Best%20Foundation%20Repair%20SEO%20Strategies%20for%20Growth%202026/Best%20Foundation%20Repair%20SEO%20Strategies%20for%20Growth%202026%20.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

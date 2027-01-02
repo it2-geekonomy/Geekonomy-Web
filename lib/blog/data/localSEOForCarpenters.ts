@@ -152,7 +152,7 @@ export const localSEOForCarpentersSEO = {
     "Boost local visibility with SEO for carpenters. Rank higher in search, attract nearby clients, and grow your carpentry business.",
   url: "https://thegeekonomy.com/blog/local-seo-for-carpenters-complete-guide",
   canonical: "https://thegeekonomy.com/blog/local-seo-for-carpenters-complete-guide",
-  image: "https://thegeekonomy.com/Local%20SEO%20for%20Carpenters/Local%20SEO%20for%20Carpenters%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

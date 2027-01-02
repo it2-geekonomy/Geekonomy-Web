@@ -195,7 +195,7 @@ export const howMuchDoesSEOCostInBirminghamSEO = {
     "Discover SEO pricing and costs for Birmingham businesses. Learn about packages to boost your online visibility and rankings.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-birmingham",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-birmingham",
-  image: "https://thegeekonomy.com/How%20Much%20Does%20SEO%20Cost%20in%20Birmingham/How%20Much%20Does%20SEO%20Cost%20in%20Birmingham%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

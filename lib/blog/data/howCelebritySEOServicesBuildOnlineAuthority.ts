@@ -165,7 +165,7 @@ export const howCelebritySEOServicesBuildOnlineAuthoritySEO = {
   description: "Discover how celebrity SEO services build online authority, boost visibility, protect reputation, and help public figures grow their digital presence.",
   url: "https://thegeekonomy.com/blog/how-celebrity-seo-servies-build-online-authority",
   canonical: "https://thegeekonomy.com/blog/how-celebrity-seo-servies-build-online-authority",
-  image: "https://thegeekonomy.com/How%20Celebrity%20SEO%20Services%20Build%20Online%20Authority/How%20Celebrity%20SEO%20Services%20Build%20Online%20Authority%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

@@ -154,7 +154,7 @@ export const automotiveSEOForCarDealershipsSEO = {
   description: "Boost sales with Automotive SEO for car dealerships. Improve search rankings, get more leads, and turn online car shoppers into ready-to-buy customers.",
   url: "https://thegeekonomy.com/blog/automotive-seo-for-car-dealerships",
   canonical: "https://thegeekonomy.com/blog/automotive-seo-for-car-dealerships",
-  image: "https://thegeekonomy.com/SEO%20for%20Car%20Dealerships/SEO%20for%20Car%20Dealerships.main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

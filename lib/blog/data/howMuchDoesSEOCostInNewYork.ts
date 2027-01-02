@@ -247,6 +247,6 @@ export const howMuchDoesSEOCostInNewYorkSEO = {
     "Discover SEO pricing and costs for New York businesses. Learn about packages to boost your online visibility and rankings.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-new-york",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-new-york",
-  image: "https://thegeekonomy.com/How%20Much%20Does%20SEO%20Cost%20in%20New%20York/How%20Much%20Does%20SEO%20Cost%20in%20New%20York%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };

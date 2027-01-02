@@ -556,7 +556,7 @@ export const uxUIDesignSEO = {
   description: "A simple guide explaining UX/UI design for UK business owners. Learn how good design improves user experience, conversions, and business growth.",
   url: "https://thegeekonomy.com/blog/ux-ui-design-explained-for-uk-business-owners",
   canonical: "https://thegeekonomy.com/blog/ux-ui-design-explained-for-uk-business-owners",
-  image: "https://thegeekonomy.com/UXUI%20Design%20UK/UXUI%20Design%20UK%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

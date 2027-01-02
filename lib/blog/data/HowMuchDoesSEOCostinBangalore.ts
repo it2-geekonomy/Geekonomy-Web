@@ -265,7 +265,7 @@ export const howMuchDoesSEOCostInBangaloreSEO = {
     "Discover premium SEO services in Bangalore. Explore SEO packages, pricing, and strategies to boost your website's Google ranking effectively.",
   url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-bangalore",
   canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-bangalore",
-  image: "https://thegeekonomy.com/How Much Does SEO Cost in Bangalore/How Much Does SEO Cost in Bangalore main image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

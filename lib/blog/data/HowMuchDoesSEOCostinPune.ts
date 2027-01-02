@@ -191,7 +191,7 @@ export const howMuchDoesSEOCostInPuneSEO = {
         "Discover premium SEO services in Pune. Explore SEO packages, pricing, and strategies to boost your website's Google ranking effectively.",
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-pune",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-pune",
-    image: "https://thegeekonomy.comhttps://pub-67a4c50822e240c78b2f040321a1da26.r2.dev/blog-image/How-Much-Does-SEO-Cost-in-Pune/How-Much-Does-SEO-Cost-in-Pune-main-image.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

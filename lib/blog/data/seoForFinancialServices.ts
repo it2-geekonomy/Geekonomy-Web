@@ -133,7 +133,7 @@ export const seoForFinancialServicesSEO = {
   description: "SEO for financial services helps improve visibility, build trust, and attract qualified leads. Learn proven strategies to rank higher and grow online.",
   url: "https://thegeekonomy.com/blog/seo-for-financial-services-strategies",
   canonical: "https://thegeekonomy.com/blog/seo-for-financial-services-strategies",
-  image: "https://thegeekonomy.com/SEO%20for%20Financial%20Services/SEO%20for%20Financial%20Services%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

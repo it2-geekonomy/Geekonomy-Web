@@ -251,7 +251,7 @@ export const howMuchDoesSEOCostInHoustonSEO = {
     "Discover SEO pricing and service costs for Houston businesses. Learn about SEO packages and pricing models to boost your online visibility.",
   url: "https://thegeekonomy.com/blog/how-much-do-seo-services-cost-in-houston",
   canonical: "https://thegeekonomy.com/blog/how-much-do-seo-services-cost-in-houston",
-  image: "https://thegeekonomy.com/How%20Much%20Do%20SEO%20Services%20Cost%20In%20Houston/How%20Much%20Do%20SEO%20Services%20Cost%20In%20Houston%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

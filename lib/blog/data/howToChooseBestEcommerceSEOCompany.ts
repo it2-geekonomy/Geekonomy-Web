@@ -210,7 +210,7 @@ export const howToChooseBestEcommerceSEOCompanySEO = {
   description: "Learn how to choose the best ecommerce SEO company by comparing expertise, pricing, strategy, and results to help boost traffic, sales, and rankings.",
   url: "https://thegeekonomy.com/blog/how-to-choose-the-best-ecommerce-seo-company",
   canonical: "https://thegeekonomy.com/blog/how-to-choose-the-best-ecommerce-seo-company",
-  image: "https://thegeekonomy.com/Ecommerce%20SEO/Ecommerce%20SEO%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

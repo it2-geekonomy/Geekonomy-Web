@@ -219,7 +219,7 @@ export const seoForStartupsSEO = {
     "Learn effective SEO strategies for startups, including keyword research, technical SEO, and growth tactics to boost online visibility.",
   url: "https://thegeekonomy.com/blog/seo-for-startups-a-step-by-step-growth-strategy",
   canonical: "https://thegeekonomy.com/blog/seo-for-startups-a-step-by-step-growth-strategy",
-  image: "https://thegeekonomy.com/SEO%20for%20Startups/SEO%20for%20Startups%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 

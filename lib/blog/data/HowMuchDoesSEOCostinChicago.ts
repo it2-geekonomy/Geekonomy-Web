@@ -261,7 +261,7 @@ export const howMuchDoesSEOCostInChicagoSEO = {
         "Discover SEO pricing in Chicago. Learn about SEO packages, cost factors, and how to choose the right SEO services for your business in the United States.",
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-chicago",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-chicago",
-    image: "https://thegeekonomy.com/How Much Does SEO Cost in Chicago/How Much Does SEO Cost in Chicago main image.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

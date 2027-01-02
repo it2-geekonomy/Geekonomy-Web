@@ -259,7 +259,7 @@ export const howMuchDoesSEOCostInLosAngelesSEO = {
         "Learn about SEO pricing and service costs for Los Angeles businesses. Discover SEO packages and pricing models to boost your online visibility.",
     url: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-los-angeles",
     canonical: "https://thegeekonomy.com/blog/how-much-does-seo-cost-in-los-angeles",
-    image: "https://thegeekonomy.com/How Much Does SEO Cost in Los Angeles/How Much Does SEO Cost in Los Angeles main image.webp",
+    image: coverImage,
     twitterHandle: "@Geekonomy",
 };
 

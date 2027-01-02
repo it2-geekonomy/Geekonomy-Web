@@ -473,7 +473,7 @@ export const goodBusinessWebsiteUKSEO = {
   description: "Discover the key elements every UK business website needs, from speed and security to legal compliance, UX, and conversions.",
   url: "https://thegeekonomy.com/blog/what-makes-a-good-business-website-in-the-uk",
   canonical: "https://thegeekonomy.com/blog/what-makes-a-good-business-website-in-the-uk",
-  image: "https://thegeekonomy.com/business%20website%20in%20UK/business%20website%20in%20UK%20main%20image.webp",
+  image: coverImage,
   twitterHandle: "@Geekonomy",
 };
 
